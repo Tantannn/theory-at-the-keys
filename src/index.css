@@ -1,0 +1,117 @@
+@import 'tailwindcss';
+
+/* Room for side-by-side columns. A phone held sideways is wide but too short, so it keeps the phone layout. */
+@custom-variant roomy (@media (width >= 48rem) and (height >= 32rem));
+
+/* Dark studio. Rose always means "home note"; sky marks every other chord or scale note. */
+@theme {
+  --color-bg: #0b0d12;
+  --color-panel: #121620;
+  --color-raised: #181d2a;
+  --color-raised-more: #1f2636;
+  --color-ink: #f1f5f9;
+  --color-muted: #94a3b8;
+  --color-line: rgb(255 255 255 / 0.1);
+  --color-felt: #f43f5e;
+  --color-felt-deep: #e11d48;
+  --color-felt-soft: #fda4af;
+  --color-on-felt: #ffffff;
+  --color-tone: #38bdf8;
+  --color-good: #34d399;
+  --color-bad: #fbbf24;
+
+  /* Instruments */
+  --color-ivory-ink: #475569;
+  --color-ebony-ink: #cbd5e1;
+  --color-neck: #1a1516;
+  --color-fret: rgb(255 255 255 / 0.22);
+  --color-string: #94a3b8;
+  --color-mark-home: #e11d48;
+  --color-mark-tone: #0369a1;
+  --color-mark-good: #047857;
+  --color-mark-bad: #b45309;
+
+  --font-body: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  --font-display: var(--font-body);
+  --font-mono: 'JetBrains Mono Variable', monospace;
+
+  --animate-rise: rise 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+  }
+}
+
+:root {
+  color-scheme: dark;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font: 16px/1.55 var(--font-body);
+}
+h1,
+h2,
+h3 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(255 255 255 / 0.18) transparent;
+  }
+}
+
+@utility studio-glow {
+  background-image:
+    radial-gradient(ellipse 60% 45% at 55% 0%, rgb(244 63 94 / 0.08), transparent 70%),
+    radial-gradient(ellipse 45% 40% at 85% 25%, rgb(56 189 248 / 0.06), transparent 70%);
+}
+
+/* The note being played on a song sheet. */
+.sheet-now {
+  scroll-margin-block: 60px 150px;
+  color: var(--color-felt);
+  fill: var(--color-felt);
+}
+/* The bar that runs along the sheet. */
+.sheet-playhead {
+  stroke: var(--color-tone);
+}
+/* Tapping a rhythm: on time, or not. */
+.sheet-good {
+  color: var(--color-good);
+  fill: var(--color-good);
+}
+.sheet-bad {
+  color: var(--color-bad);
+  fill: var(--color-bad);
+}
+/* A press that matches no note: a hollow dot. */
+.sheet-extra {
+  color: var(--color-bad);
+  fill: none;
+}
+button:not(:disabled) {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--color-tone);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none;
+    transition: none;
+  }
+}
