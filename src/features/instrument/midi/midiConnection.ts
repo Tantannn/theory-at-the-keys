@@ -1,7 +1,7 @@
 import { z } from 'zod'
 import { createPersistedStore } from '@/core/state/persistedStore'
 import { createStore } from '@/core/state/store'
-import { pressKey, releaseKey } from '../playing/engine'
+import { pressKey, releaseAllKeys, releaseKey, setPedal } from '../playing/engine'
 import { readMidiMessage } from './midiMessage'
 
 export type MidiStatus =
@@ -15,11 +15,16 @@ export const midiSoundStore = createPersistedStore('midi-sound', z.boolean(), tr
 const handleMessage = ({ data }: MIDIMessageEvent) => {
   const message = data && readMidiMessage(data)
   if (!message) return
-  if (message.kind === 'up') {
-    releaseKey(message.midi)
-    return
+  switch (message.kind) {
+    case 'up':
+      releaseKey(message.midi)
+      return
+    case 'pedal':
+      setPedal(message.isDown)
+      return
+    case 'down':
+      pressKey(message.midi, { source: 'hardware', velocity: message.velocity, isSilent: !midiSoundStore.get() })
   }
-  pressKey(message.midi, { source: 'hardware', velocity: message.velocity, isSilent: !midiSoundStore.get() })
 }
 
 const refreshInputs = (access: MIDIAccess) => {
@@ -27,6 +32,11 @@ const refreshInputs = (access: MIDIAccess) => {
   inputs.forEach((input) => {
     input.onmidimessage = handleMessage
   })
+  if (inputs.length === 0) {
+    // An unplugged piano never says that its keys and pedal came up.
+    setPedal(false)
+    releaseAllKeys()
+  }
   const names = inputs.map((input) => input.name ?? 'Piano')
   midiStatusStore.update(() => (names.length > 0 ? { kind: 'connected', names } : { kind: 'noPiano' }))
 }

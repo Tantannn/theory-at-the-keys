@@ -10,6 +10,7 @@ import {
   askHint,
   isComplete,
   isFound,
+  isTooLow,
   marksForProgress,
   NEW_PROGRESS,
   playKey,
@@ -31,7 +32,7 @@ export const PlayTask = ({ step, onSolved }: PlayTaskProps) => {
 
   const [progress, setProgress] = useState(NEW_PROGRESS)
 
-  const task = readTask(step.want)
+  const task = readTask(step.want, step.isRising)
   const isDone = isComplete(task, progress)
   const marks = marksForProgress(task, progress, step.home)
   const hint = task.anyOrder && task.notes.length > 1 ? TASK_TEXT.showNotes : TASK_TEXT.showNextNote
@@ -40,7 +41,8 @@ export const PlayTask = ({ step, onSolved }: PlayTaskProps) => {
     if (isDone) return { tone: 'good', text: `${t(TASK_TEXT.right)} ${t(step.explain)}` }
     if (progress.wrongKey === null) return null
     const played = prettyName(nameOfPitch(progress.wrongKey, task.notes.map(({ name }) => name)))
-    return { tone: 'bad', text: t(wrongNoteText(played, step.whyWrong?.(progress.wrongKey, progress.found.length))) }
+    const why = isTooLow(task, progress) ? TASK_TEXT.goHigher : step.whyWrong?.(progress.wrongKey, progress.found.length)
+    return { tone: 'bad', text: t(wrongNoteText(played, why)) }
   }
 
   const save = (next: PlayProgress) => {
@@ -75,7 +77,7 @@ export const PlayTask = ({ step, onSolved }: PlayTaskProps) => {
         {isDone ? (
           <Button onClick={() => playMusic(parseMusic(step.want))}>{t(TASK_TEXT.hearIt)}</Button>
         ) : (
-          <Button onClick={() => save(askHint(latest.current))}>{t(hint)}</Button>
+          <Button onClick={() => save(askHint(task, latest.current))}>{t(hint)}</Button>
         )}
       </div>
     </div>

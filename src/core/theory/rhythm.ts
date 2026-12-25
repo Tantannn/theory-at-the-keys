@@ -3,6 +3,33 @@ import type { Translated } from '../i18n/text'
 /** Lengths are counted in eighth notes: 2 = a quarter note = one beat. */
 export const EIGHTHS_PER_BEAT = 2
 
+/** How a bar is counted. The time signature, the beams and the clicks all come from this. */
+export interface Meter {
+  readonly beatsPerBar: number
+  /** 2 = a quarter note (the default), 3 = a dotted quarter as in 6/8, 1 = an eighth as in 7/8. */
+  readonly eighthsPerBeat?: 1 | 2 | 3 | undefined
+  /** Beats felt together in uneven bars: [2, 2, 3] in 7/8. */
+  readonly beatGroups?: readonly number[] | undefined
+}
+
+export const eighthsPerBeatOf = ({ eighthsPerBeat = EIGHTHS_PER_BEAT }: Meter) => eighthsPerBeat
+
+/** '4/4', '6/8' */
+export const timeSignature = (meter: Meter) => {
+  const eighths = eighthsPerBeatOf(meter)
+  return eighths === EIGHTHS_PER_BEAT ? `${meter.beatsPerBar}/4` : `${meter.beatsPerBar * eighths}/8`
+}
+
+/** Where each group of beats starts in the bar, in beats: [0, 2, 4] for 2 + 2 + 3. */
+export const strongBeats = ({ beatGroups = [] }: Meter) =>
+  [0, ...beatGroups.slice(0, -1)].map((_, i) => beatGroups.slice(0, i).reduce((sum, beats) => sum + beats, 0))
+
+/** Which beam an eighth note belongs to, by its place in the bar. */
+export const beamAt = (meter: Meter, eighthsIntoBar: number) => {
+  const beat = Math.floor(eighthsIntoBar / eighthsPerBeatOf(meter))
+  return meter.beatGroups ? strongBeats(meter).findLastIndex((start) => start <= beat) : beat
+}
+
 export interface RhythmNote {
   /** Eighth notes since the start. */
   readonly at: number

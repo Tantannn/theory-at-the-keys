@@ -14,7 +14,10 @@ export type CourseProgress = z.infer<typeof courseProgressSchema>
 
 export const NEW_COURSE: CourseProgress = { lessonId: '', stepId: '', solved: {} }
 
-export const courseStore = createPersistedStore('course', courseProgressSchema, NEW_COURSE)
+export const courseStore = createPersistedStore('course', courseProgressSchema, NEW_COURSE, {
+  // Each tab stays on its own step, but they share what is solved.
+  mergeFromOtherTab: ({ lessonId, stepId }, { solved }) => ({ lessonId, stepId, solved }),
+})
 
 export const isSolved = ({ solved }: CourseProgress, lessonId: string, stepId: string) =>
   solved[lessonId]?.includes(stepId) ?? false

@@ -1,23 +1,22 @@
 import { useState } from 'react'
 import { useTranslate } from '@/core/i18n/locale'
-import { homeChordOf } from '@/core/theory/chords'
 import type { MusicKey } from '@/core/theory/scales'
 import { CircleOfFifths } from '@/features/notation'
-import { playMusic, useInstrument, useStopMusicOnLeave, voiceChord } from '@/features/instrument'
+import { playMusic, useStopMusicOnLeave } from '@/features/instrument'
 import { Card, Page } from '@/ui'
 import { EXPLORE_TEXT } from './exploreText'
 import { KeyExplorer } from './KeyExplorer'
+import { homeChordNotesOf } from './keyNotes'
 
 export const ExplorePage = () => {
   const t = useTranslate()
-  const instrument = useInstrument()
   useStopMusicOnLeave()
 
   const [musicKey, setMusicKey] = useState<MusicKey>({ root: 'C', mode: 'major' })
 
   const pick = (next: MusicKey) => {
     setMusicKey(next)
-    playMusic([voiceChord(instrument, homeChordOf(next))])
+    playMusic([homeChordNotesOf(next)])
   }
 
   return (

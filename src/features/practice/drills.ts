@@ -1,10 +1,12 @@
 import type { Text, Translated } from '@/core/i18n/text'
 import { itemAt, pickRandom } from '@/core/listUtils'
-import { chordName, chordsInKey, spellChord, type ChordQuality, type NamedChord } from '@/core/theory/chords'
+import { chordName, chordsFromRomans, chordsInKey, chordSymbol, spellChord, type ChordQuality, type NamedChord } from '@/core/theory/chords'
 import { formatChord, formatMelody, parseMusic } from '@/core/theory/musicText'
 import { makeNote, nameOfPitch, prettyName, riseFrom, type NoteName } from '@/core/theory/pitch'
 import { CIRCLE_OF_FIFTHS, keyName, spellScale, type Mode } from '@/core/theory/scales'
+import { voiceProgression } from '@/core/theory/voicing'
 import type { Clef } from '@/features/notation'
+import type { Instrument } from '@/features/instrument'
 import type { TaskStep } from '@/features/step'
 import { tapRhythm } from './rhythmQuestion'
 import {
@@ -20,7 +22,7 @@ export interface Drill {
   /** Saved scores point at this id: never reuse or rename one. */
   readonly id: string
   readonly title: Text
-  readonly makeQuestion: () => TaskStep
+  readonly makeQuestion: (instrument: Instrument) => TaskStep
 }
 
 const MIDDLE_C = 60
@@ -29,7 +31,8 @@ const READING_NOTES: Record<Clef, readonly string[]> = {
   treble: ['C4', 'D4', 'E4', 'F4', 'G4', 'A4', 'B4', 'C5', 'D5', 'E5', 'F5', 'G5'],
   bass: ['C3', 'D3', 'E3', 'F3', 'G3', 'A3', 'B3', 'C4'],
 }
-const CLEFS: readonly Clef[] = ['treble', 'bass']
+/** Guitar music never uses the bass clef. */
+const CLEFS: Record<Instrument, readonly Clef[]> = { piano: ['treble', 'bass'], guitar: ['treble'] }
 const MAJOR_ROOTS = CIRCLE_OF_FIFTHS.map((spot) => spot.major)
 /** D♭ minor contains F♭, so players write it as C♯ minor instead. */
 const CHORD_ROOTS = MAJOR_ROOTS.filter((root) => root !== 'Db')
@@ -68,8 +71,8 @@ const explainChord = (chord: NamedChord, names: readonly NoteName[]): Text => ({
   vi: `${chordName(chord).vi}: ${listNames(names)}.`,
 })
 
-const readNote = (): TaskStep => {
-  const clef = pickRandom(CLEFS)
+const readNote = (instrument: Instrument): TaskStep => {
+  const clef = pickRandom(CLEFS[instrument])
   const want = pickRandom(READING_NOTES[clef])
   const note = itemAt(parseMusic(want).flat(), 0)
   return {
@@ -176,6 +179,53 @@ const hearInterval = (): TaskStep => {
   }
 }
 
+const EAR_COLORS: readonly { readonly quality: ChordQuality; readonly name: Translated }[] = [
+  { quality: 'major', name: { en: 'Major', vi: 'Trưởng' } },
+  { quality: 'minor', name: { en: 'Minor', vi: 'Thứ' } },
+  { quality: 'diminished', name: { en: 'Diminished', vi: 'Giảm' } },
+  { quality: 'augmented', name: { en: 'Augmented', vi: 'Tăng' } },
+  { quality: 'seventh', name: { en: 'Seventh (7)', vi: 'Bảy (7)' } },
+  { quality: 'majorSeventh', name: { en: 'Major seventh (maj7)', vi: 'Trưởng bảy (maj7)' } },
+  { quality: 'minorSeventh', name: { en: 'Minor seventh (m7)', vi: 'Thứ bảy (m7)' } },
+]
+
+const hearColor = (): TaskStep => {
+  const color = pickRandom(EAR_COLORS)
+  const chord = { root: pickRandom(EASY_ROOTS), quality: color.quality }
+  const names = spellChord(chord)
+  const choices = EAR_COLORS.map(({ name }) => name)
+  return {
+    id: 'hear-color',
+    kind: 'quiz',
+    title: { en: 'What kind of chord is this?', vi: 'Đây là loại hợp âm nào?' },
+    ear: formatChord(riseFrom(names, EAR_LOWEST)),
+    answer: color.name,
+    others: choices.filter((name) => name !== color.name),
+    fixedOrder: choices,
+    explain: explainChord(chord, names),
+  }
+}
+
+const EAR_PROGRESSIONS = ['I IV V I', 'I V vi IV', 'I vi IV V', 'ii V I'] as const
+const EAR_KEYS: readonly NoteName[] = ['C', 'D', 'F', 'G']
+
+const hearProgression = (): TaskStep => {
+  const answer = pickRandom(EAR_PROGRESSIONS)
+  const root = pickRandom(EAR_KEYS)
+  const chords = chordsFromRomans({ root, mode: 'major' }, answer)
+  return {
+    id: 'hear-progression',
+    kind: 'quiz',
+    title: { en: 'Which chords do you hear?', vi: 'Bạn nghe thấy vòng hợp âm nào?' },
+    text: { en: 'Follow the lowest notes, and listen for the moment it gets home.', vi: 'Nghe theo các nốt thấp nhất, và để ý lúc nào thì về đến nhà.' },
+    ear: voiceProgression(chords).map(formatChord).join(' '),
+    answer,
+    others: EAR_PROGRESSIONS.filter((romans) => romans !== answer),
+    fixedOrder: EAR_PROGRESSIONS,
+    explain: `${answer}: ${chords.map(chordSymbol).join(' ')}.`,
+  }
+}
+
 /** A new drill = one question maker + one line here. */
 export const DRILLS: readonly Drill[] = [
   { id: 'read', title: { en: 'Read a note', vi: 'Đọc nốt' }, makeQuestion: readNote },
@@ -185,4 +235,6 @@ export const DRILLS: readonly Drill[] = [
   { id: 'number', title: { en: 'Chord by number', vi: 'Hợp âm theo số bậc' }, makeQuestion: chordByNumber },
   { id: 'ear-chord', title: { en: 'Hear major or minor', vi: 'Nghe trưởng hay thứ' }, makeQuestion: hearQuality },
   { id: 'ear-interval', title: { en: 'Hear an interval', vi: 'Nghe quãng' }, makeQuestion: hearInterval },
+  { id: 'ear-color', title: { en: 'Hear chord types', vi: 'Nghe loại hợp âm' }, makeQuestion: hearColor },
+  { id: 'ear-progression', title: { en: 'Hear a progression', vi: 'Nghe vòng hợp âm' }, makeQuestion: hearProgression },
 ]

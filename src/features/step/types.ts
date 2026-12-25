@@ -1,5 +1,6 @@
 import type { Text } from '@/core/i18n/text'
 import type { NoteName } from '@/core/theory/pitch'
+import type { Meter } from '@/core/theory/rhythm'
 import type { Clef } from '@/features/notation'
 import type { Instrument, Tempo } from '@/features/instrument'
 
@@ -54,6 +55,8 @@ export interface LearnStep extends StepBase {
 export interface PlayStep extends StepBase {
   readonly kind: 'play'
   readonly want: string
+  /** Every note must be higher than the one before, for tasks about which note is at the bottom. */
+  readonly isRising?: boolean
   readonly explain: Text
   /** Why this key is wrong, after `found` right notes. */
   readonly whyWrong?: (midi: number, found: number) => Text
@@ -72,11 +75,12 @@ export interface QuizStep extends StepBase {
 }
 
 /** `rhythm` uses `parseRhythm` text: lengths in eighth notes, `r` for a rest. */
-interface Rhythm {
+interface Rhythm extends Meter {
   readonly rhythm: string
-  readonly beatsPerBar: 3 | 4
   readonly bpm?: number
 }
+
+export const meterOf = ({ beatsPerBar, eighthsPerBeat, beatGroups }: Meter): Meter => ({ beatsPerBar, eighthsPerBeat, beatGroups })
 
 /** See and hear a rhythm over the metronome. */
 export interface RhythmStep extends StepBase, Rhythm {

@@ -1,11 +1,12 @@
 import type { Hands } from '@/core/theory/abcText'
 import { EIGHTHS_PER_BEAT } from '@/core/theory/rhythm'
-import { parsePedal, parseSheet, type PedalSpan, type SheetNote } from '@/core/theory/scoreText'
+import { parsePedal, parseSheet, type Dynamic, type PedalSpan, type SheetNote } from '@/core/theory/scoreText'
 import { beatLengthMs, type MusicEvent } from '@/features/instrument'
 import type { ScoreText } from '../types'
 
 const VELOCITY = 0.65
-const ACCENT_VELOCITY = 0.95
+const VELOCITIES: Record<Dynamic, number> = { pp: 0.15, p: 0.3, mp: 0.45, mf: 0.6, f: 0.85, ff: 1 }
+const ACCENT_BOOST = 0.3
 /** Staccato: let go before half the length is over. */
 const STACCATO_RATIO = 0.45
 
@@ -49,11 +50,14 @@ const handEvents = (hand: readonly SheetNote[], { bpm, pedal, isMuted }: PlayOpt
       midis: isSilent ? [] : note.chord.map(({ midi }) => midi),
       atMs: note.at * eighthMs,
       lengthMs: (pedalled ?? held) * eighthMs,
-      velocity: note.isAccented ? ACCENT_VELOCITY : VELOCITY,
+      velocity: velocityOf(note),
       isPedalled: pedalled !== null,
     }
   })
 }
+
+const velocityOf = ({ dynamic, isAccented }: SheetNote) =>
+  Math.min(1, (dynamic === null ? VELOCITY : VELOCITIES[dynamic]) + (isAccented ? ACCENT_BOOST : 0))
 
 /** One event per note of the right hand, then of the left, rests included. */
 export const scoreEvents = (score: ScoreText, bpm: number, hand: HandChoice = 'both'): MusicEvent[] => {

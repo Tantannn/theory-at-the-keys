@@ -23,6 +23,15 @@ export const QUALITIES = {
   diminishedSeventh: { halfSteps: [0, 3, 6, 9], letterSteps: [0, 2, 4, 6], label: { en: 'diminished seventh', vi: 'giảm bảy' }, suffix: '°7' },
   suspendedFourth: { halfSteps: [0, 5, 7], letterSteps: [0, 3, 4], label: { en: 'suspended fourth', vi: 'sus4 (treo quãng 4)' }, suffix: 'sus4' },
   suspendedSecond: { halfSteps: [0, 2, 7], letterSteps: [0, 1, 4], label: { en: 'suspended second', vi: 'sus2 (treo quãng 2)' }, suffix: 'sus2' },
+  addedNinth: { halfSteps: [0, 2, 4, 7], letterSteps: [0, 1, 2, 4], label: { en: 'added ninth', vi: 'thêm quãng 9 (add9)' }, suffix: 'add9' },
+  augmentedSeventh: { halfSteps: [0, 4, 8, 10], letterSteps: [0, 2, 4, 6], label: { en: 'augmented seventh', vi: 'tăng bảy' }, suffix: '7♯5' },
+  ninth: { halfSteps: [0, 2, 4, 7, 10], letterSteps: [0, 1, 2, 4, 6], label: { en: 'ninth', vi: 'chín' }, suffix: '9' },
+  majorNinth: { halfSteps: [0, 2, 4, 7, 11], letterSteps: [0, 1, 2, 4, 6], label: { en: 'major ninth', vi: 'trưởng chín' }, suffix: 'maj9' },
+  minorNinth: { halfSteps: [0, 2, 3, 7, 10], letterSteps: [0, 1, 2, 4, 6], label: { en: 'minor ninth', vi: 'thứ chín' }, suffix: 'm9' },
+  seventhFlatNinth: { halfSteps: [0, 1, 4, 7, 10], letterSteps: [0, 1, 2, 4, 6], label: { en: 'seventh, flat ninth', vi: 'bảy, giáng chín' }, suffix: '7♭9' },
+  seventhSharpNinth: { halfSteps: [0, 3, 4, 7, 10], letterSteps: [0, 1, 2, 4, 6], label: { en: 'seventh, sharp ninth', vi: 'bảy, thăng chín' }, suffix: '7♯9' },
+  minorEleventh: { halfSteps: [0, 2, 3, 5, 7, 10], letterSteps: [0, 1, 2, 3, 4, 6], label: { en: 'minor eleventh', vi: 'thứ mười một' }, suffix: 'm11' },
+  thirteenth: { halfSteps: [0, 2, 4, 7, 9, 10], letterSteps: [0, 1, 2, 4, 5, 6], label: { en: 'thirteenth', vi: 'mười ba' }, suffix: '13' },
 } as const satisfies Record<string, QualityShape>
 
 export type ChordQuality = keyof typeof QUALITIES

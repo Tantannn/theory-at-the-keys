@@ -2,6 +2,7 @@
 import { cleanup, render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
+import { setLocale } from '@/core/i18n/locale'
 import { App } from '../App'
 
 const chime = vi.hoisted(() => vi.fn())
@@ -14,8 +15,15 @@ beforeEach(() => {
 })
 afterEach(cleanup)
 
+it('opens in Vietnamese on a first visit', () => {
+  render(<App />)
+  expect(screen.getByRole('link', { name: 'Luyện tập' })).toBeTruthy()
+  expect(document.documentElement.lang).toBe('vi')
+})
+
 it('solves a play task after a wrong note, and remembers it', async () => {
   const user = userEvent.setup()
+  setLocale('en')
   render(<App />)
 
   for (let step = 1; step < 4; step += 1) await user.click(screen.getByRole('button', { name: 'Next →' }))
@@ -34,8 +42,22 @@ it('solves a play task after a wrong note, and remembers it', async () => {
   expect(localStorage.getItem('theory-at-the-keys:course')).toContain('how-far-is-b-to-c')
 })
 
+it('hides the instrument, remembers it, and shows it again', async () => {
+  const user = userEvent.setup()
+  setLocale('en')
+  render(<App />)
+
+  const [hide] = screen.getAllByRole('button', { name: 'Hide', expanded: true })
+  await user.click(hide!)
+  expect(localStorage.getItem('theory-at-the-keys:dock')).toContain('"isHidden":true')
+  const [show] = screen.getAllByRole('button', { name: 'Show instrument', expanded: false })
+  await user.click(show!)
+  expect(localStorage.getItem('theory-at-the-keys:dock')).toContain('"isHidden":false')
+})
+
 it('names a chord picked on the screen piano', async () => {
   const user = userEvent.setup()
+  setLocale('en')
   window.location.hash = 'explore'
   render(<App />)
 
@@ -46,6 +68,7 @@ it('names a chord picked on the screen piano', async () => {
 
 it('switches language and instrument, and remembers both', async () => {
   const user = userEvent.setup()
+  setLocale('en')
   render(<App />)
 
   await user.click(screen.getByRole('button', { name: 'Tiếng Việt' }))

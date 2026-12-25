@@ -1,0 +1,86 @@
+import type { Lesson } from '../types'
+
+export const tuning: Lesson = {
+  id: 'tuning',
+  title: { en: 'Overtones and tuning', vi: 'Bồi âm và cách lên dây' },
+  steps: [
+    {
+      id: 'one-note-is-many',
+      kind: 'learn',
+      title: { en: 'One low note contains many higher ones', vi: 'Một nốt trầm chứa nhiều nốt cao hơn' },
+      text: {
+        en: 'A string swings as a whole, in halves, in thirds and so on, all at once. From a low C the series runs C, C, G, C, E, G and a slightly low B♭. How strong each one is shapes the tone color.',
+        vi: 'Một sợi dây rung cả dây, theo nửa dây, theo một phần ba… cùng một lúc. Từ một nốt C trầm, chuỗi này là C, C, G, C, E, G và một B♭ hơi thấp. Độ mạnh của từng âm tạo nên âm sắc.',
+      },
+      music: 'C3 C4 G4 C5 E5 G5 Bb5',
+      home: 'C',
+    },
+    {
+      id: 'the-major-chord-is-in-nature',
+      kind: 'quiz',
+      title: { en: 'Numbers 4, 5 and 6 of that series are C, E, G. Which chord is that?', vi: 'Âm số 4, 5 và 6 của chuỗi đó là C, E, G. Đó là hợp âm gì?' },
+      ear: 'C5+E5+G5',
+      answer: { en: 'A major chord', vi: 'Hợp âm trưởng' },
+      others: [
+        { en: 'A minor chord', vi: 'Hợp âm thứ' },
+        { en: 'A diminished chord', vi: 'Hợp âm giảm' },
+      ],
+      explain: {
+        en: 'This is often given as one reason major sounds so settled.',
+        vi: 'Đây thường được xem là một lý do khiến hợp âm trưởng nghe ổn định.',
+      },
+    },
+    {
+      id: 'octaves-double',
+      kind: 'quiz',
+      title: { en: 'A4 vibrates 440 times a second. What about A5?', vi: 'A4 rung 440 lần mỗi giây. Còn A5?' },
+      ear: 'A4 A5',
+      answer: '880',
+      others: ['660', '452'],
+      explain: {
+        en: 'An octave doubles the speed, 2:1. A pure fifth is 3:2, so 660 is a pure E5.',
+        vi: 'Lên một quãng 8 thì tốc độ gấp đôi, 2:1. Quãng 5 thuần là 3:2, nên 660 là E5 thuần.',
+      },
+    },
+    {
+      id: 'pure-or-equal',
+      kind: 'learn',
+      title: { en: 'Pianos and guitars are slightly out of tune, on purpose', vi: 'Piano và guitar hơi lệch, và đó là cố ý' },
+      text: {
+        en: 'Just intonation uses pure ratios: sweet in one key, sour in others. Equal temperament makes all 12 half steps the same, so every key works. The cost: major thirds are 14 hundredths of a half step too wide. Fifths are almost pure.',
+        vi: 'Lên dây thuần dùng tỉ lệ nguyên: êm ở một giọng, chua ở giọng khác. Bình quân luật chia 12 nửa cung bằng nhau, nên giọng nào cũng dùng được. Cái giá: quãng 3 trưởng rộng hơn 14 phần trăm nửa cung. Quãng 5 thì gần như thuần.',
+      },
+      music: 'C4+G4 C4+E4 C4+E4+G4',
+      home: 'C',
+      tempoMs: 1500,
+    },
+    {
+      id: 'why-equal-temperament',
+      kind: 'quiz',
+      title: { en: 'Why do pianos and guitars use equal temperament?', vi: 'Vì sao piano và guitar dùng bình quân luật?' },
+      answer: { en: 'So every key is equally usable', vi: 'Để giọng nào cũng dùng được như nhau' },
+      others: [
+        { en: 'So every chord is perfectly pure', vi: 'Để mọi hợp âm thuần tuyệt đối' },
+        { en: 'So the strings last longer', vi: 'Để dây đàn bền hơn' },
+      ],
+      explain: {
+        en: 'Choirs and string players can bend each chord toward pure tuning as they go.',
+        vi: 'Hợp xướng và người chơi đàn dây có thể chỉnh từng hợp âm về gần thuần ngay khi biểu diễn.',
+      },
+    },
+    {
+      id: 'between-the-keys',
+      kind: 'quiz',
+      title: { en: 'Microtonal music uses notes between the half steps. What is a quarter tone?', vi: 'Nhạc vi cung dùng các nốt nằm giữa các nửa cung. Một phần tư cung là gì?' },
+      answer: { en: 'Half of a half step', vi: 'Một nửa của nửa cung' },
+      others: [
+        { en: 'Four half steps', vi: 'Bốn nửa cung' },
+        { en: 'A quarter note', vi: 'Một nốt đen' },
+      ],
+      explain: {
+        en: 'Arabic and Turkish music use steps smaller than a half step. This app can only play the 12 equal notes.',
+        vi: 'Nhạc Ả Rập và Thổ Nhĩ Kỳ dùng những bước nhỏ hơn nửa cung. Ứng dụng này chỉ chơi được 12 nốt chia đều.',
+      },
+    },
+  ],
+}

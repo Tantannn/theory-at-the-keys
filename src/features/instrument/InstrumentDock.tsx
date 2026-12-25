@@ -1,7 +1,10 @@
 import { useEffect } from 'react'
 import { listenHeldHotkeys } from '@/core/hotkeys'
+import { useStore } from '@/core/state/store'
+import { dockSettingsStore } from './dockSettings'
 import { DockToolbar } from './DockToolbar'
 import { Guitar } from './guitar/Guitar'
+import { HideToggle } from './HideToggle'
 import { useInstrument } from './instrumentStore'
 import { COMPUTER_KEYS } from './piano/keyboardLayout'
 import { Piano } from './piano/Piano'
@@ -28,13 +31,21 @@ const listenToComputerKeys = () => {
 
 export const InstrumentDock = () => {
   const instrument = useInstrument()
+  const { isHidden } = useStore(dockSettingsStore)
 
   useEffect(listenToComputerKeys, [])
 
   return (
     <footer className="border-t border-line bg-linear-to-b from-raised to-bg pb-[env(safe-area-inset-bottom)] shadow-[0_-12px_32px_rgb(0_0_0/0.55)]">
       <DockToolbar />
-      {instrument === 'guitar' ? <Guitar /> : <Piano />}
+      <div className="flex items-center">
+        {/* A phone on its side has no toolbar, so the button sits next to the keys. */}
+        <HideToggle className={`m-1.5 shrink-0 [@media(height>=32rem)]:hidden ${isHidden ? 'ml-auto' : ''}`} />
+        {/* The key mounts it again when shown, so it scrolls to the dots it missed. */}
+        <div key={String(isHidden)} className={`min-w-0 flex-1 ${isHidden ? 'hidden roomy:block' : ''}`}>
+          {instrument === 'guitar' ? <Guitar /> : <Piano />}
+        </div>
+      </div>
     </footer>
   )
 }

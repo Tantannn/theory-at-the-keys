@@ -11,8 +11,13 @@ describe('readMidiMessage', () => {
     expect(readMidiMessage(Uint8Array.of(0x80, 60, 64))).toEqual({ kind: 'up', midi: 60 })
   })
 
-  it('ignores pedal and clock messages', () => {
-    expect(readMidiMessage(Uint8Array.of(0xb0, 64, 127))).toBeNull()
+  it('reads the right pedal', () => {
+    expect(readMidiMessage(Uint8Array.of(0xb0, 64, 127))).toEqual({ kind: 'pedal', isDown: true })
+    expect(readMidiMessage(Uint8Array.of(0xb2, 64, 0))).toEqual({ kind: 'pedal', isDown: false })
+  })
+
+  it('ignores other controls and clock messages', () => {
+    expect(readMidiMessage(Uint8Array.of(0xb0, 1, 127))).toBeNull()
     expect(readMidiMessage(Uint8Array.of(0xf8))).toBeNull()
   })
 })

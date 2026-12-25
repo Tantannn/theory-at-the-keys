@@ -1,3 +1,4 @@
+import { strongBeats, type Meter } from '@/core/theory/rhythm'
 import { scheduleClick, wakeSound } from './engine'
 
 /** Time between starting and the first click, so sound is ready and nobody is caught out. */
@@ -7,9 +8,8 @@ const CHECK_EVERY_MS = 25
 /** A sleeping tab wakes up late: skip the beats it missed instead of playing them all at once. */
 const TOO_LATE_MS = 50
 
-export interface MetronomeOptions {
+export interface MetronomeOptions extends Meter {
   readonly bpm: number
-  readonly beatsPerBar: number
 }
 
 export interface RunningMetronome {
@@ -21,10 +21,11 @@ export interface RunningMetronome {
 export const beatLengthMs = (bpm: number) => 60_000 / bpm
 
 /** Timers drift, so they only look ahead; the audio clock places each click exactly. */
-export const startMetronome = ({ bpm, beatsPerBar }: MetronomeOptions, onBeat: (beat: number) => void): RunningMetronome => {
+export const startMetronome = ({ bpm, ...meter }: MetronomeOptions, onBeat: (beat: number) => void): RunningMetronome => {
   wakeSound()
   const startMs = performance.now() + METRONOME_LEAD_MS
   const pending = new Set<number>()
+  const accents = new Set(strongBeats(meter))
   let nextBeat = 0
 
   const announce = (beat: number, inMs: number) => {
@@ -40,7 +41,7 @@ export const startMetronome = ({ bpm, beatsPerBar }: MetronomeOptions, onBeat: (
     for (; startMs + nextBeat * beatLengthMs(bpm) < now + LOOK_AHEAD_MS; nextBeat += 1) {
       const inMs = startMs + nextBeat * beatLengthMs(bpm) - now
       if (inMs > -TOO_LATE_MS) {
-        scheduleClick(Math.max(0, inMs), nextBeat % beatsPerBar === 0)
+        scheduleClick(Math.max(0, inMs), accents.has(nextBeat % meter.beatsPerBar))
         announce(nextBeat, inMs)
       }
     }

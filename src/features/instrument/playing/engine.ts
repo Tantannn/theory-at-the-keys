@@ -23,8 +23,10 @@ export type Placements = ReadonlyMap<number, FretPosition | null>
 
 const synth = createSynth()
 const listeners = new Set<NoteListener>()
-/** Released, but held by the sustain switch. */
+/** Released, but held by the sustain switch or the pedal. */
 const ringing = new Set<number>()
+/** The pedal of a connected piano. Not saved, unlike the switch. */
+let isPedalDown = false
 
 export const wakeSound = synth.wake
 export const scheduleClick = synth.click
@@ -88,19 +90,30 @@ export const pressKey = (midi: number, { source, velocity, isSilent = false, at 
   listeners.forEach((listener) => listener(midi, source))
 }
 
+const isSustaining = () => isPedalDown || dockSettingsStore.get().sustain
+
 export const releaseKey = (midi: number) => {
   if (!heldStore.get().has(midi)) return
-  if (dockSettingsStore.get().sustain) ringing.add(midi)
+  if (isSustaining()) ringing.add(midi)
   else synth.noteOff(midi)
   heldStore.update((keys) => new Set([...keys].filter((key) => key !== midi)))
+}
+
+const dampRinging = () => {
+  if (isSustaining()) return
+  ringing.forEach(synth.noteOff)
+  ringing.clear()
 }
 
 /** Like the right pedal: released notes ring until it goes up. */
 export const setSustain = (sustain: boolean) => {
   dockSettingsStore.update((settings) => ({ ...settings, sustain }))
-  if (sustain) return
-  ringing.forEach(synth.noteOff)
-  ringing.clear()
+  dampRinging()
+}
+
+export const setPedal = (isDown: boolean) => {
+  isPedalDown = isDown
+  dampRinging()
 }
 
 const TAP_MS = 150

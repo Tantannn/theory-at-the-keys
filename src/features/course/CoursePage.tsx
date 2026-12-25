@@ -8,7 +8,7 @@ import { locate, type CoursePlace } from './courseNavigation'
 import { courseStore, isSolved, markSolved } from './courseProgress'
 import { COURSE_TEXT } from './courseText'
 import { LessonList } from './LessonList'
-import { lessonsFor } from './lessons/catalog'
+import { LESSONS, lessonsFor, stagesFor } from './lessons/catalog'
 import { StepProgress } from './StepProgress'
 
 interface CoursePageProps {
@@ -25,7 +25,7 @@ export const CoursePage = ({ onFinish }: CoursePageProps) => {
   const [hasMoved, setHasMoved] = useState(false)
 
   const lessons = lessonsFor(instrument)
-  const { here, previous, next } = locate(lessons, progress.lessonId, progress.stepId)
+  const { here, previous, next } = locate(lessons, LESSONS, progress.lessonId, progress.stepId)
   const { lesson, step, stepNumber } = here
   const isPassed = !isTask(step) || isSolved(progress, lesson.id, step.id)
 
@@ -44,7 +44,7 @@ export const CoursePage = ({ onFinish }: CoursePageProps) => {
 
   return (
     <div className="h-full overflow-y-auto roomy:flex roomy:overflow-hidden">
-      <LessonList lessons={lessons} currentId={lesson.id} progress={progress} onOpen={(lessonId) => goTo(lessonId)} />
+      <LessonList stages={stagesFor(instrument)} currentId={lesson.id} progress={progress} onOpen={(lessonId) => goTo(lessonId)} />
       <div className="min-w-0 flex-1 p-3 roomy:min-h-0 roomy:px-5 roomy:py-3">
       <StepView
         key={`${instrument}/${lesson.id}/${step.id}`}

@@ -3,7 +3,7 @@ import { useTranslate } from '@/core/i18n/locale'
 import type { Text } from '@/core/i18n/text'
 import { useStore } from '@/core/state/store'
 import { parseMusic } from '@/core/theory/musicText'
-import { playMusic, stopMusic } from '@/features/instrument'
+import { playMusic, stopMusic, type Instrument } from '@/features/instrument'
 import { StepView } from '@/features/step'
 import { Button, Card } from '@/ui'
 import type { Drill } from './drills'
@@ -15,18 +15,19 @@ const SKIP: Text = { en: 'Skip', vi: 'Bỏ qua' }
 
 interface DrillViewProps {
   readonly drill: Drill
+  readonly instrument: Instrument
 }
 
-export const DrillView = ({ drill }: DrillViewProps) => {
+export const DrillView = ({ drill, instrument }: DrillViewProps) => {
   const t = useTranslate()
   const scores = useStore(scoresStore)
 
-  const [round, setRound] = useState(() => ({ number: 1, question: drill.makeQuestion(), isAnswered: false }))
+  const [round, setRound] = useState(() => ({ number: 1, question: drill.makeQuestion(instrument), isAnswered: false }))
   /** Right on the first try, one after another, since this drill was opened. */
   const [streak, setStreak] = useState(0)
 
   const askNext = () => {
-    const question = drill.makeQuestion()
+    const question = drill.makeQuestion(instrument)
     stopMusic()
     setRound({ number: round.number + 1, question, isAnswered: false })
     if (question.kind === 'quiz' && question.ear !== undefined) playMusic(parseMusic(question.ear))

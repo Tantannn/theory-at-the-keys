@@ -25,6 +25,7 @@ export const inversions: Lesson = {
         vi: 'Chơi từ dưới lên, từng nốt một.',
       },
       want: 'E4 G4 C5',
+      isRising: true,
       home: 'C',
       explain: { en: 'First inversion. Still C major.', vi: 'Thể đảo một. Vẫn là C trưởng.' },
     },
@@ -69,6 +70,29 @@ export const inversions: Lesson = {
       want: 'C4+F4+A4',
       home: 'F',
       explain: { en: 'Restacked it is F A C, so the root is F.', vi: 'Xếp lại là F A C, nên nốt gốc là F.' },
+    },
+    {
+      id: 'slash-chords-name-the-bottom-note',
+      kind: 'learn',
+      title: { en: 'C/E means: C major with E at the bottom', vi: 'C/E nghĩa là: C trưởng với E ở dưới cùng' },
+      text: {
+        en: 'Chord sheets write an inversion with a slash: chord first, lowest note second. Here C, G/B, Am: the bottom walks down C, B, A.',
+        vi: 'Bản hợp âm ghi thể đảo bằng dấu gạch chéo: hợp âm trước, nốt thấp nhất sau. Ở đây là C, G/B, Am: nốt trầm đi xuống C, B, A.',
+      },
+      music: 'C4+E4+G4 B3+D4+G4 A3+C4+E4',
+      home: 'C',
+      tempoMs: 1000,
+    },
+    {
+      id: 'what-does-d-slash-f-sharp-mean',
+      kind: 'quiz',
+      title: { en: 'What does D/F♯ tell you to play?', vi: 'D/F♯ bảo bạn chơi gì?' },
+      answer: { en: 'D major with F♯ at the bottom', vi: 'D trưởng với F♯ ở dưới cùng' },
+      others: [
+        { en: 'D major, then F♯ major', vi: 'D trưởng, rồi F♯ trưởng' },
+        { en: 'F♯ major with D at the bottom', vi: 'F♯ trưởng với D ở dưới cùng' },
+      ],
+      explain: { en: 'The chord comes before the slash, the lowest note after it.', vi: 'Hợp âm đứng trước dấu gạch, nốt thấp nhất đứng sau.' },
     },
   ],
 }

@@ -1,5 +1,9 @@
 import { parseMusic, type Chord } from './musicText'
 
+/** From very soft to very loud. */
+export const DYNAMICS = ['pp', 'p', 'mp', 'mf', 'f', 'ff'] as const
+export type Dynamic = (typeof DYNAMICS)[number]
+
 /** One note, chord or rest of one hand, timed in eighth notes. */
 export interface SheetNote {
   readonly at: number
@@ -15,6 +19,10 @@ export interface SheetNote {
   readonly closesSlur: boolean
   /** Under an 8va sign: written an octave lower than it sounds. */
   readonly isOctaveUp: boolean
+  /** The last loudness sign, or null before any. */
+  readonly dynamic: Dynamic | null
+  /** The sign is written at this very note. */
+  readonly isDynamicNew: boolean
   /** 1 = thumb … 5 = little finger. */
   readonly finger: number | null
 }
@@ -36,14 +44,23 @@ const snapToGrid = (at: number) => Math.round(at * 12) / 12
 /**
  * 'C4:2 E4+G4:1.5 r:0.5 | A4:t' → notes: pitch as it sounds, then length in eighths. `r` = rest, `t` = triplet eighth.
  * After the length: `s` staccato, `a` accent, `-` tie, `^1` finger. `(` and `)` around a slur, `8va[` and `]` around high notes.
+ * A loudness sign on its own (`p`, `mf`, `f`) counts from the next note on.
  */
 export const parseSheet = (text: string): SheetNote[] => {
   let at = 0
   let isOctaveUp = false
+  let dynamic: Dynamic | null = null
+  let isDynamicNew = false
   return text.split(' ').flatMap((token) => {
     if (token === '|') return []
     if (token === OCTAVE_START || token === OCTAVE_END) {
       isOctaveUp = token === OCTAVE_START
+      return []
+    }
+    const sign = DYNAMICS.find((name) => name === token)
+    if (sign) {
+      dynamic = sign
+      isDynamicNew = true
       return []
     }
     const [, open = '', pitch = '', length = '', signs = '', finger, close = ''] = TOKEN.exec(token) ?? []
@@ -60,9 +77,12 @@ export const parseSheet = (text: string): SheetNote[] => {
       opensSlur: open !== '',
       closesSlur: close !== '',
       isOctaveUp,
+      dynamic,
+      isDynamicNew,
       finger: finger === undefined ? null : Number(finger),
     }
     at = snapToGrid(at + note.eighths)
+    isDynamicNew = false
     return [note]
   })
 }

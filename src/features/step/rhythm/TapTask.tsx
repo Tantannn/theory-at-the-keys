@@ -6,7 +6,7 @@ import type { SheetMark } from '@/features/notation'
 import { Button, Row } from '@/ui'
 import { Feedback, type FeedbackMessage } from '../tasks/Feedback'
 import { TASK_TEXT } from '../tasks/taskText'
-import type { TapStep } from '../types'
+import { meterOf, type TapStep } from '../types'
 import { RhythmSheet } from './RhythmSheet'
 import { chooseBpm, toggleBar, useRhythmSettings } from './rhythmSettings'
 import { SpeedControl } from './SpeedControl'
@@ -44,13 +44,14 @@ export const TapTask = ({ step, onSolved }: TapTaskProps) => {
   const [failures, setFailures] = useState(0)
   const [isSolved, setIsSolved] = useState(false)
 
-  const { beatsPerBar, bpm: suggestedBpm = DEFAULT_BPM } = step
+  const { bpm: suggestedBpm = DEFAULT_BPM } = step
+  const meter = meterOf(step)
   const { bpm, showsBar } = useRhythmSettings(suggestedBpm)
   const notes = parseRhythm(step.rhythm)
-  const demo = useRhythmDemo({ notes, beatsPerBar, bpm })
+  const demo = useRhythmDemo({ notes, meter, bpm })
   const attempt = useTapAttempt({
     notes,
-    beatsPerBar,
+    meter,
     bpm,
     onJudged: ({ isPassed }) => {
       if (!isPassed) setFailures(failures + 1)
@@ -101,7 +102,7 @@ export const TapTask = ({ step, onSolved }: TapTaskProps) => {
 
   return (
     <div className="flex flex-col gap-3">
-      <RhythmSheet notes={notes} beatsPerBar={beatsPerBar} marks={sheetMarks()} captions={captionsFor(notes, reviewed)}
+      <RhythmSheet notes={notes} meter={meter} marks={sheetMarks()} captions={captionsFor(notes, reviewed)}
         run={run}
         review={reviewed && { bpm, presses: pressesFor(reviewed) }}
       />
@@ -111,7 +112,7 @@ export const TapTask = ({ step, onSolved }: TapTaskProps) => {
           {t(attempt.isRunning ? TASK_TEXT.stop : TASK_TEXT.start)}
         </Button>
         <Button onClick={demo.isPlaying ? demo.stop : hear}>{t(demo.isPlaying ? TASK_TEXT.stop : TASK_TEXT.hearIt)}</Button>
-        <BeatLights beatsPerBar={beatsPerBar} beat={attempt.beat ?? demo.beat} />
+        <BeatLights beatsPerBar={meter.beatsPerBar} beat={attempt.beat ?? demo.beat} />
         <SpeedControl bpm={bpm} onChange={changeSpeed} />
         <Button aria-pressed={showsBar} onClick={toggleBar}>
           {t(TASK_TEXT.movingBar)}

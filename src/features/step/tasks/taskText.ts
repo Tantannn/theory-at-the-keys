@@ -18,6 +18,7 @@ export const TASK_TEXT = {
   tryIt: { en: 'Then try it yourself below.', vi: 'Rồi tự chơi thử bên dưới.' },
   showNotes: { en: 'Show me the notes', vi: 'Chỉ cho tôi các nốt' },
   showNextNote: { en: 'Show me the next note', vi: 'Chỉ cho tôi nốt tiếp theo' },
+  goHigher: { en: 'Right name, but it must be higher than the last note.', vi: 'Đúng tên nốt, nhưng phải cao hơn nốt trước.' },
   right: { en: 'Right.', vi: 'Đúng rồi.' },
   tryAnother: { en: 'Not that one. Try another.', vi: 'Chưa đúng. Thử đáp án khác nhé.' },
   notThatOne: { en: 'Not that one.', vi: 'Chưa đúng.' },

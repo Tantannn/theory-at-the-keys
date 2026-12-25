@@ -119,7 +119,8 @@ export const createSynth = (): Synth => {
   /** Browsers only allow sound after a user gesture, so the graph is built on the first note. */
   const openGraph = () => {
     graph ??= createGraph()
-    if (graph.context.state === 'suspended') void graph.context.resume()
+    // iPhones say 'interrupted' after a call or a locked screen. If waking fails, the next note tries again.
+    if (graph.context.state !== 'running') graph.context.resume().catch(() => {})
     return graph
   }
 

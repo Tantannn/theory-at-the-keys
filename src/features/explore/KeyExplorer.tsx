@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useTranslate } from '@/core/i18n/locale'
 import { chordsFromRomans, chordsInKey, chordSymbol, type KeyChord } from '@/core/theory/chords'
-import { makeNote, nameOfPitch, prettyName, riseFrom, type Note, type NoteName } from '@/core/theory/pitch'
+import { makeNote, nameOfPitch, prettyName, type Note, type NoteName } from '@/core/theory/pitch'
 import { describeSignature, keyName, signatureOf, spellScale, type MusicKey } from '@/core/theory/scales'
 import { RomanNumeralHelp, Staff } from '@/features/notation'
 import {
@@ -17,9 +17,9 @@ import {
 import { Button, Card } from '@/ui'
 import { describeKeys } from './chordNamer'
 import { EXPLORE_TEXT } from './exploreText'
+import { scaleNotesOf } from './keyNotes'
 import { PROGRESSIONS } from './progressions'
 
-const MIDDLE_C = 60
 const CHORD_MS = 1300
 const PROGRESSION_MS = 1000
 
@@ -51,7 +51,7 @@ export const KeyExplorer = ({ musicKey }: KeyExplorerProps) => {
 
   const { root, mode } = musicKey
   const scale = spellScale(musicKey)
-  const scaleNotes = riseFrom([...scale, root], MIDDLE_C)
+  const scaleNotes = scaleNotesOf(musicKey)
   const signature = signatureOf(musicKey)
   const shown: ShownNotes = example ?? { notes: scaleNotes, home: root }
   const pickedNotes = [...picked].map((midi) => makeNote(nameOfPitch(midi, scale), midi))

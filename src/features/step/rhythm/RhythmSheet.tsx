@@ -1,7 +1,7 @@
 import { useTranslate } from '@/core/i18n/locale'
 import type { Text } from '@/core/i18n/text'
 import { writeAbc } from '@/core/theory/abcText'
-import { EIGHTHS_PER_BEAT, type RhythmNote } from '@/core/theory/rhythm'
+import { eighthsPerBeatOf, type Meter, type RhythmNote } from '@/core/theory/rhythm'
 import { useMediaQuery } from '@/core/useMediaQuery'
 import { beatLengthMs } from '@/features/instrument'
 import { SheetMusic, type SheetMark, type SheetPresses, type SheetTimeline } from '@/features/notation'
@@ -16,9 +16,9 @@ export interface RhythmRun {
   readonly bpm: number
 }
 
-const timelineFor = (notes: readonly RhythmNote[], bpm: number): SheetTimeline => {
+const timelineFor = (notes: readonly RhythmNote[], meter: Meter, bpm: number): SheetTimeline => {
   const beatMs = beatLengthMs(bpm)
-  const eighthMs = beatMs / EIGHTHS_PER_BEAT
+  const eighthMs = beatMs / eighthsPerBeatOf(meter)
   return {
     timesMs: notes.map(({ at }) => at * eighthMs),
     endMs: notes.reduce((sum, { eighths }) => sum + eighths, 0) * eighthMs,
@@ -33,7 +33,7 @@ export interface RhythmReview {
 
 interface RhythmSheetProps {
   readonly notes: readonly RhythmNote[]
-  readonly beatsPerBar: number
+  readonly meter: Meter
   readonly marks: ReadonlyMap<number, SheetMark>
   readonly captions?: ReadonlyMap<number, string>
   /** Shows the moving bar. */
@@ -42,13 +42,13 @@ interface RhythmSheetProps {
   readonly review?: RhythmReview | null
 }
 
-export const RhythmSheet = ({ notes, beatsPerBar, marks, captions, run = null, review = null }: RhythmSheetProps) => {
+export const RhythmSheet = ({ notes, meter, marks, captions, run = null, review = null }: RhythmSheetProps) => {
   const t = useTranslate()
   const isNarrow = useMediaQuery('(width < 40rem)')
 
   const abc = writeAbc(
     notes.map((note) => ({ ...note, pitch: ON_THE_LINE })),
-    { beatsPerBar, key: ONE_LINE_STAFF, barsPerLine: 2 },
+    { ...meter, key: ONE_LINE_STAFF, barsPerLine: 2 },
   )
 
   return (
@@ -57,8 +57,8 @@ export const RhythmSheet = ({ notes, beatsPerBar, marks, captions, run = null, r
       label={t(LABEL)}
       staffWidth={isNarrow ? 440 : 560}
       captions={captions}
-      playhead={run && { ...timelineFor(notes, run.bpm), startMs: run.startMs }}
-      presses={review && { timeline: timelineFor(notes, review.bpm), presses: review.presses }}
+      playhead={run && { ...timelineFor(notes, meter, run.bpm), startMs: run.startMs }}
+      presses={review && { timeline: timelineFor(notes, meter, review.bpm), presses: review.presses }}
       marks={marks}
     />
   )

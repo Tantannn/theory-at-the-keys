@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest'
 import { parseMusic } from '@/core/theory/musicText'
-import { parseRhythm } from '@/core/theory/rhythm'
+import { eighthsPerBeatOf, parseRhythm } from '@/core/theory/rhythm'
 import { spellScale } from '@/core/theory/scales'
 import { parsePedal, parseSheet } from '@/core/theory/scoreText'
 import { GUITAR_RANGE, PIANO_KEYS } from '@/features/instrument'
 import { stepFor, type Step } from '@/features/step'
 import { locate } from '../courseNavigation'
 import { countSolved, markSolved, NEW_COURSE } from '../courseProgress'
-import { LESSONS } from '../lessons/catalog'
+import { LESSONS, lessonsFor } from '../lessons/catalog'
 
 const musicOf = (step: Step) => {
   switch (step.kind) {
@@ -57,7 +57,7 @@ describe('lesson content', () => {
     if (step.kind === 'learn' && Array.isArray(step.tempoMs)) expect(step.tempoMs).toHaveLength(music.length)
     if (step.kind === 'learn' && step.fingers) expect(step.fingers.split(' ')).toHaveLength(new Set(music.flat().map(({ midi }) => midi)).size)
     if (step.kind === 'quiz') expect(step.others).not.toContain(step.answer)
-    if (step.kind === 'rhythm' || step.kind === 'tap') expect(barTotals(step.rhythm)).toEqual(barTotals(step.rhythm).map(() => step.beatsPerBar * 2))
+    if (step.kind === 'rhythm' || step.kind === 'tap') expect(barTotals(step.rhythm)).toEqual(barTotals(step.rhythm).map(() => step.beatsPerBar * eighthsPerBeatOf(step)))
   })
 })
 
@@ -80,13 +80,19 @@ describe('sheet music in lessons', () => {
 
 describe('locate', () => {
   it('falls back when saved ids no longer exist', () => {
-    expect(locate(LESSONS, '', '').here.lesson).toBe(LESSONS[0])
-    expect(locate(LESSONS, 'triads', 'removed-step').here).toMatchObject({ lesson: { id: 'triads' }, stepNumber: 1 })
+    expect(locate(LESSONS, LESSONS, '', '').here.lesson).toBe(LESSONS[0])
+    expect(locate(LESSONS, LESSONS, 'triads', 'removed-step').here).toMatchObject({ lesson: { id: 'triads' }, stepNumber: 1 })
+  })
+
+  it('stays near a lesson the other instrument skips', () => {
+    const onGuitar = (lessonId: string) => locate(lessonsFor('guitar'), LESSONS, lessonId, '').here.lesson.id
+    expect(onGuitar('pedal')).toBe('interval-quality')
+    expect(onGuitar('hand-position')).toBe('staff')
   })
 
   it('crosses from one lesson to the next', () => {
     const [first, second] = LESSONS
-    expect(locate(LESSONS, first!.id, first!.steps.at(-1)!.id).next?.lesson).toBe(second)
+    expect(locate(LESSONS, LESSONS, first!.id, first!.steps.at(-1)!.id).next?.lesson).toBe(second)
   })
 })
 

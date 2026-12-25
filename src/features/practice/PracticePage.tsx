@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useTranslate } from '@/core/i18n/locale'
 import type { Text } from '@/core/i18n/text'
 import { itemAt } from '@/core/listUtils'
-import { stopMusic, useStopMusicOnLeave } from '@/features/instrument'
+import { stopMusic, useInstrument, useStopMusicOnLeave } from '@/features/instrument'
 import { Choice, Page } from '@/ui'
 import { DRILLS, type Drill } from './drills'
 import { Metronome } from './Metronome'
@@ -14,6 +14,7 @@ const METRONOME: Text = { en: 'Metronome', vi: 'Máy đếm nhịp' }
 
 export const PracticePage = () => {
   const t = useTranslate()
+  const instrument = useInstrument()
   useStopMusicOnLeave()
 
   /** null = the metronome */
@@ -34,7 +35,7 @@ export const PracticePage = () => {
           options={[...DRILLS.map((value) => ({ value, name: t(value.title) })), { value: null, name: t(METRONOME) }]}
           onChange={open}
         />
-        {drill ? <DrillView key={drill.id} drill={drill} /> : <Metronome />}
+        {drill ? <DrillView key={`${instrument}/${drill.id}`} drill={drill} instrument={instrument} /> : <Metronome />}
       </div>
     </Page>
   )

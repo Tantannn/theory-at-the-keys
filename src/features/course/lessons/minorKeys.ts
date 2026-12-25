@@ -89,26 +89,5 @@ export const minorKeys: Lesson = {
       others: [{ en: 'D minor', vi: 'D thứ' }, { en: 'G minor', vi: 'G thứ' }],
       explain: { en: 'The sixth note of G major is E.', vi: 'Nốt thứ sáu của gam G trưởng là E.' },
     },
-    {
-      id: 'minor-often-borrows-a-stronger-pull',
-      kind: 'learn',
-      title: { en: 'Minor often borrows a stronger pull', vi: 'Giọng thứ hay mượn một lực hút mạnh hơn' },
-      text: {
-        en: 'Raising the seventh note, G to G♯, puts a half step below home. The V chord turns major and pulls harder. This is harmonic minor.',
-        vi: 'Nâng nốt thứ bảy, từ G lên G♯, để có một nốt thấp hơn nốt chủ nửa cung. Hợp âm V thành trưởng và hút mạnh hơn. Đây là gam thứ hòa thanh.',
-      },
-      music: 'A3 B3 C4 D4 E4 F4 G#4 A4',
-      home: 'A',
-      picture: { kind: 'ruler' },
-    },
-    {
-      id: 'play-v-in-a-minor-with-the',
-      kind: 'play',
-      title: { en: 'Play V in A minor, with the raised note', vi: 'Chơi V của A thứ, với nốt đã nâng' },
-      text: { en: 'Build a major chord on E.', vi: 'Dựng hợp âm trưởng trên E.' },
-      want: 'E4+G#4+B4',
-      home: 'E',
-      explain: { en: 'E G♯ B. The G♯ leans up to A.', vi: 'E G♯ B. Nốt G♯ bị hút lên A.' },
-    },
   ],
 }

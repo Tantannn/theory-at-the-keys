@@ -1,0 +1,96 @@
+import type { Lesson } from '../types'
+
+export const threeMinors: Lesson = {
+  id: 'three-minors',
+  title: { en: 'Three kinds of minor', vi: 'Ba loại gam thứ' },
+  steps: [
+    {
+      id: 'natural-minor-again',
+      kind: 'learn',
+      title: { en: 'Natural minor: the plain one', vi: 'Thứ tự nhiên: loại cơ bản' },
+      text: {
+        en: 'All three kinds share the first five notes. Only the sixth and seventh change. Here both are low: F and G.',
+        vi: 'Cả ba loại có chung năm nốt đầu. Chỉ nốt thứ sáu và thứ bảy thay đổi. Ở đây cả hai đều thấp: F và G.',
+      },
+      music: 'A3 B3 C4 D4 E4 F4 G4 A4',
+      home: 'A',
+      picture: { kind: 'ruler' },
+    },
+    {
+      id: 'harmonic-minor-raises-the-seventh',
+      kind: 'learn',
+      title: { en: 'Harmonic minor: raise the seventh', vi: 'Thứ hòa thanh: nâng nốt thứ bảy' },
+      text: {
+        en: 'G♯ sits a half step below A and pulls up to it. The V chord turns major and pulls harder too. The price is a wide jump of 3 half steps, F to G♯. That jump is its special color.',
+        vi: 'G♯ thấp hơn A nửa cung nên bị hút lên A. Hợp âm V cũng thành trưởng và hút mạnh hơn. Đổi lại có một bước rộng 3 nửa cung, từ F đến G♯. Bước rộng đó là màu sắc riêng của gam này.',
+      },
+      music: 'A3 B3 C4 D4 E4 F4 G#4 A4',
+      home: 'A',
+      picture: { kind: 'ruler' },
+    },
+    {
+      id: 'play-v-in-a-minor-with-the',
+      kind: 'play',
+      title: { en: 'Play V in A minor, with the raised note', vi: 'Chơi V của A thứ, với nốt đã nâng' },
+      text: { en: 'Build a major chord on E.', vi: 'Dựng hợp âm trưởng trên E.' },
+      want: 'E4+G#4+B4',
+      home: 'E',
+      explain: { en: 'E G♯ B. The G♯ leans up to A.', vi: 'E G♯ B. Nốt G♯ bị hút lên A.' },
+    },
+    {
+      id: 'melodic-minor-raises-both',
+      kind: 'learn',
+      title: { en: 'Melodic minor: raise the sixth too', vi: 'Thứ giai điệu: nâng cả nốt thứ sáu' },
+      text: {
+        en: 'F♯ closes the wide gap, so a tune can climb smoothly to A.',
+        vi: 'F♯ lấp khoảng rộng đó, nên giai điệu đi lên A thật mượt.',
+      },
+      music: 'A3 B3 C4 D4 E4 F#4 G#4 A4',
+      home: 'A',
+      picture: { kind: 'ruler' },
+    },
+    {
+      id: 'melodic-minor-comes-down-natural',
+      kind: 'learn',
+      title: { en: 'Going down, the pull is not needed', vi: 'Khi đi xuống thì không cần lực hút nữa' },
+      text: {
+        en: 'In classical music melodic minor climbs with F♯ G♯ and comes down as natural minor, G F. Jazz players keep the raised notes both ways.',
+        vi: 'Trong nhạc cổ điển, gam thứ giai điệu đi lên với F♯ G♯ và đi xuống như thứ tự nhiên, G F. Nhạc jazz thì giữ hai nốt nâng ở cả hai chiều.',
+      },
+      music: 'A3 B3 C4 D4 E4 F#4 G#4 A4 G4 F4 E4 D4 C4 B3 A3',
+      home: 'A',
+      tempoMs: 360,
+    },
+    {
+      id: 'play-a-harmonic-minor',
+      kind: 'play',
+      title: { en: 'Play A harmonic minor, going up', vi: 'Chơi gam A thứ hòa thanh đi lên' },
+      text: { en: 'A minor with only the seventh raised.', vi: 'Gam A thứ, chỉ nâng nốt thứ bảy.' },
+      want: 'A3 B3 C4 D4 E4 F4 G#4 A4',
+      home: 'A',
+      explain: { en: 'F to G♯ is the wide step.', vi: 'F đến G♯ là bước rộng.' },
+    },
+    {
+      id: 'play-a-melodic-minor',
+      kind: 'play',
+      title: { en: 'Play A melodic minor, going up', vi: 'Chơi gam A thứ giai điệu đi lên' },
+      text: { en: 'Raise the sixth and the seventh.', vi: 'Nâng nốt thứ sáu và thứ bảy.' },
+      want: 'A3 B3 C4 D4 E4 F#4 G#4 A4',
+      home: 'A',
+      explain: { en: 'Only the third, C, still says minor.', vi: 'Chỉ còn nốt thứ ba, C, cho biết đây là thứ.' },
+    },
+    {
+      id: 'which-minor-is-this',
+      kind: 'quiz',
+      title: { en: 'Which minor scale is this?', vi: 'Đây là gam thứ nào?' },
+      text: { en: 'Listen for a wide step near the top.', vi: 'Chú ý xem gần cuối có bước rộng không.' },
+      ear: 'D4 E4 F4 G4 A4 Bb4 C#5 D5',
+      answer: { en: 'Harmonic', vi: 'Hòa thanh' },
+      others: [
+        { en: 'Natural', vi: 'Tự nhiên' },
+        { en: 'Melodic', vi: 'Giai điệu' },
+      ],
+      explain: { en: 'D harmonic minor. B♭ to C♯ is the wide step.', vi: 'D thứ hòa thanh. B♭ đến C♯ là bước rộng.' },
+    },
+  ],
+}

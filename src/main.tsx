@@ -13,3 +13,8 @@ createRoot(root).render(
     <App />
   </StrictMode>,
 )
+
+// Makes the app open without internet. `sw.js` exists only in a build, see `build/offlineWorker.ts`.
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  void navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`)
+}

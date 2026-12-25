@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { EIGHTHS_PER_BEAT, type RhythmNote } from '@/core/theory/rhythm'
+import { eighthsPerBeatOf, type Meter, type RhythmNote } from '@/core/theory/rhythm'
 import { beatLengthMs, stopMusic, useMetronome, useNoteInput } from '@/features/instrument'
 import { judgeTaps, type TapJudgement } from './tapLogic'
 
@@ -7,13 +7,13 @@ const LAST_TAP_GRACE_MS = 250
 
 interface TapAttemptInput {
   readonly notes: readonly RhythmNote[]
-  readonly beatsPerBar: number
+  readonly meter: Meter
   readonly bpm: number
   readonly onJudged: (judgement: TapJudgement) => void
 }
 
 /** One bar of count-in, then record taps from any key, fret or the pad until the rhythm ends. */
-export const useTapAttempt = ({ notes, beatsPerBar, bpm, onJudged }: TapAttemptInput) => {
+export const useTapAttempt = ({ notes, meter, bpm, onJudged }: TapAttemptInput) => {
   const metronome = useMetronome()
   const taps = useRef<number[]>([])
   const endTimer = useRef<number | undefined>(undefined)
@@ -32,8 +32,8 @@ export const useTapAttempt = ({ notes, beatsPerBar, bpm, onJudged }: TapAttemptI
     stopMusic()
     setJudgement(null)
     taps.current = []
-    const eighthMs = beatLengthMs(bpm) / EIGHTHS_PER_BEAT
-    const rhythmStart = metronome.start({ bpm, beatsPerBar }) + beatsPerBar * beatLengthMs(bpm)
+    const eighthMs = beatLengthMs(bpm) / eighthsPerBeatOf(meter)
+    const rhythmStart = metronome.start({ bpm, ...meter }) + meter.beatsPerBar * beatLengthMs(bpm)
     setStartMs(rhythmStart)
     const length = notes.reduce((sum, { eighths }) => sum + eighths, 0) * eighthMs
     const noteTimes = notes.filter(({ isRest }) => !isRest).map(({ at }) => at * eighthMs)
@@ -63,7 +63,7 @@ export const useTapAttempt = ({ notes, beatsPerBar, bpm, onJudged }: TapAttemptI
   return {
     isRunning: metronome.isOn,
     beat: metronome.beat,
-    isCountIn: metronome.isOn && (metronome.beat ?? 0) < beatsPerBar,
+    isCountIn: metronome.isOn && (metronome.beat ?? 0) < meter.beatsPerBar,
     startMs,
     judgement,
     start,
