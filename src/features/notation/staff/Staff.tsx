@@ -29,9 +29,11 @@ interface StaffProps {
   readonly home?: NoteName | undefined
   /** For reading exercises: draw the notes without giving the answer away. */
   readonly hideNames?: boolean
+  /** Place in the music of what is sounding. */
+  readonly nowIndex?: number | null
 }
 
-export const Staff = ({ music, clef, signature = 0, home, hideNames = false }: StaffProps) => {
+export const Staff = ({ music, clef, signature = 0, home, hideNames = false, nowIndex = null }: StaffProps) => {
   const t = useTranslate()
 
   const signs = signaturePositions(signature, clef)
@@ -79,6 +81,7 @@ export const Staff = ({ music, clef, signature = 0, home, hideNames = false }: S
                   clef={clef}
                   signature={signature}
                   isHome={home !== undefined && pitchClassOf(home) === mod12(note.midi)}
+                  isNow={i === nowIndex}
                 />
               ))}
               {!hideNames && first && chord.length === 1 && (

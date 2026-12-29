@@ -10,9 +10,15 @@ interface StaffNoteProps {
   readonly clef: Clef
   readonly signature: number
   readonly isHome: boolean
+  readonly isNow: boolean
 }
 
-export const StaffNote = ({ note, x, clef, signature, isHome }: StaffNoteProps) => {
+const headLook = (isHome: boolean, isNow: boolean) => {
+  if (isHome) return 'fill-felt'
+  return isNow ? 'fill-tone' : 'fill-ink'
+}
+
+export const StaffNote = ({ note, x, clef, signature, isHome, isNow }: StaffNoteProps) => {
   const y = yOf(note.position, clef)
   const needsSign = note.accidental !== accidentalInSignature(note.letter, signature)
 
@@ -32,10 +38,11 @@ export const StaffNote = ({ note, x, clef, signature, isHome }: StaffNoteProps) 
       <ellipse
         cx={x}
         cy={y}
-        rx={7.6}
-        ry={5.4}
+        rx={isNow ? 9.6 : 7.6}
+        ry={isNow ? 6.8 : 5.4}
+        strokeWidth={isNow ? 2 : 0}
         transform={`rotate(-20 ${x} ${y})`}
-        className={isHome ? 'fill-felt' : 'fill-ink'}
+        className={`stroke-ink ${headLook(isHome, isNow)}`}
       />
     </>
   )

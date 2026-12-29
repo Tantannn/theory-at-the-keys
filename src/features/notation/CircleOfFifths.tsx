@@ -19,7 +19,7 @@ const placeOnCircle = (index: number, radius: number) => {
 }
 
 interface CircleOfFifthsProps {
-  readonly selected?: MusicKey
+  readonly selected?: MusicKey | undefined
   readonly onPick: (key: MusicKey) => void
 }
 

@@ -7,13 +7,18 @@ import { Button, Panel } from '@/ui'
 
 const HINT: Text = { en: 'Press a chord to hear it', vi: 'Nhấn vào từng hợp âm để nghe' }
 
+const FIFTH = 7
+
 /** 'V' for G major at home in C. A chord of the major key wins over the same chord in minor. */
 const romanOf = (root: NoteName, quality: string, home: NoteName | undefined) => {
   if (home === undefined) return undefined
   const keys = [{ root: home, mode: 'major' } as const, { root: home, mode: 'minor' } as const]
-  return keys
+  const inKey = keys
     .flatMap(chordsInKey)
-    .find((chord) => pitchClassOf(chord.root) === pitchClassOf(root) && chord.quality === quality)?.roman
+    .find((chord) => pitchClassOf(chord.root) === pitchClassOf(root) && chord.quality === quality)
+  if (inKey) return inKey.roman
+  // Minor keys list only the raised V, but the plain scale gives a minor v.
+  return quality === 'minor' && pitchClassOf(root) === mod12(pitchClassOf(home) + FIFTH) ? 'v' : undefined
 }
 
 const describeChord = (chord: Chord, home: NoteName | undefined) => {

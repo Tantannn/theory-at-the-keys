@@ -1,4 +1,4 @@
-import { useEffect, useRef, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { useTranslate } from '@/core/i18n/locale'
 import { playChime } from '@/features/instrument'
 import { Card } from '@/ui'
@@ -11,15 +11,20 @@ import { PlayTask } from './tasks/PlayTask'
 import { QuizTask } from './tasks/QuizTask'
 import type { Step } from './types'
 
-interface StepTaskProps {
+interface SolvableStep {
   readonly step: Step
   readonly onSolved: (isClean: boolean) => void
 }
 
-const StepTask = ({ step, onSolved }: StepTaskProps) => {
+interface StepTaskProps extends SolvableStep {
+  readonly nowIndex: number | null
+  readonly onNow: (index: number | null) => void
+}
+
+const StepTask = ({ step, onSolved, nowIndex, onNow }: StepTaskProps) => {
   switch (step.kind) {
     case 'learn':
-      return <LearnTask step={step} />
+      return <LearnTask step={step} nowIndex={nowIndex} onNow={onNow} />
     case 'rhythm':
       return <RhythmTask step={step} />
     case 'score':
@@ -33,7 +38,7 @@ const StepTask = ({ step, onSolved }: StepTaskProps) => {
   }
 }
 
-interface StepViewProps extends StepTaskProps {
+interface StepViewProps extends SolvableStep {
   /** Above the card: where you are, or your score. */
   readonly header: ReactNode
   /** Move focus to the title, after the person asked for this step. */
@@ -46,6 +51,9 @@ export const StepView = ({ step, onSolved, header, focusTitle, actions }: StepVi
   const t = useTranslate()
 
   const titleRef = useRef<HTMLHeadingElement>(null)
+
+  /** Place in a learn step's music of what is sounding, so the picture and the keys light up together. */
+  const [nowIndex, setNowIndex] = useState<number | null>(null)
 
   useEffect(() => {
     if (focusTitle) titleRef.current?.focus()
@@ -65,8 +73,8 @@ export const StepView = ({ step, onSolved, header, focusTitle, actions }: StepVi
             {t(step.title)}
           </h2>
           {step.text && <p className="max-w-[64ch] text-ink/85">{t(step.text)}</p>}
-          <StepPictureView step={step} />
-          <StepTask step={step} onSolved={celebrate} />
+          <StepPictureView step={step} nowIndex={nowIndex} />
+          <StepTask step={step} onSolved={celebrate} nowIndex={nowIndex} onNow={setNowIndex} />
         </div>
         <div className="bottom-0 flex gap-2.5 rounded-b-2xl border-t border-line bg-panel px-4 py-2 sm:px-6 roomy:static [@media(height>=32rem)]:sticky">
           {actions}

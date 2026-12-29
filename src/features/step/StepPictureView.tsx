@@ -1,7 +1,6 @@
-import { homeChordOf } from '@/core/theory/chords'
 import { parseMusic } from '@/core/theory/musicText'
-import { CircleOfFifths, HandShape, NoteValueLegend, Staff, StepRuler } from '@/features/notation'
-import { playMusic, useInstrument, voiceChord } from '@/features/instrument'
+import { HandShape, NoteValueLegend, Staff, StepRuler } from '@/features/notation'
+import { CirclePicture } from './CirclePicture'
 import { ScoreSheet } from './score/ScoreSheet'
 import type { Step } from './types'
 
@@ -22,19 +21,22 @@ const musicOf = (step: Step) => {
 
 interface StepPictureViewProps {
   readonly step: Step
+  /** Place in the music of what is sounding. */
+  readonly nowIndex: number | null
 }
 
-export const StepPictureView = ({ step }: StepPictureViewProps) => {
-  const instrument = useInstrument()
-
+export const StepPictureView = ({ step, nowIndex }: StepPictureViewProps) => {
   const { picture, home } = step
   if (!picture) return null
 
+  const music = musicOf(step)
+  const now = nowIndex === null ? undefined : music[nowIndex]
+
   switch (picture.kind) {
     case 'ruler':
-      return <StepRuler music={musicOf(step)} home={home} />
+      return <StepRuler music={music} home={home} now={now} />
     case 'circle':
-      return <CircleOfFifths onPick={(key) => playMusic([voiceChord(instrument, homeChordOf(key))])} />
+      return <CirclePicture now={now} />
     case 'handShape':
       return <HandShape />
     case 'noteValues':
@@ -44,7 +46,8 @@ export const StepPictureView = ({ step }: StepPictureViewProps) => {
     case 'staff':
       return (
         <Staff
-          music={musicOf(step)}
+          music={music}
+          nowIndex={nowIndex}
           clef={picture.clef}
           signature={picture.signature ?? 0}
           home={home}

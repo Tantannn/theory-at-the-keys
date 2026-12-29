@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import { useTranslate } from '@/core/i18n/locale'
 import { parseMusic } from '@/core/theory/musicText'
 import { withFingers, marksForNotes, playMusic, stopMusic, useHeldName, useKeyMarks } from '@/features/instrument'
@@ -11,28 +10,30 @@ const NOTES_IN_CHORD = 3
 
 interface LearnTaskProps {
   readonly step: LearnStep
+  /** Place in the music of what is sounding. */
+  readonly nowIndex: number | null
+  readonly onNow: (index: number | null) => void
 }
 
-export const LearnTask = ({ step }: LearnTaskProps) => {
+export const LearnTask = ({ step, nowIndex, onNow }: LearnTaskProps) => {
   const t = useTranslate()
   const heldName = useHeldName()
 
-  /** Place in the music of what is sounding. */
-  const [nowIndex, setNowIndex] = useState<number | null>(null)
-
   const music = parseMusic(step.music)
   const isProgression = music.length > 1 && music.every((chord) => chord.length >= NOTES_IN_CHORD)
+  /** Marking every note at once would mix up the chord with the notes around it. */
+  const marksFollowSound = music.length > 1 && music.some((chord) => chord.length >= NOTES_IN_CHORD)
   const now = nowIndex === null ? undefined : music[nowIndex]
-  const noteMarks = marksForNotes(isProgression && now ? now : music.flat(), step.home)
+  const noteMarks = marksForNotes(marksFollowSound && now ? now : music.flat(), step.home)
   const marks = step.fingers === undefined ? noteMarks : withFingers(noteMarks, step.fingers.split(' '))
 
-  const hear = () => playMusic(music, step.tempoMs, { onEvent: setNowIndex, onStop: () => setNowIndex(null) })
+  const hear = () => playMusic(music, step.tempoMs, { onEvent: onNow, onStop: () => onNow(null) })
   const hearOne = (index: number) => {
-    playMusic(music.slice(index, index + 1), undefined, { onStop: () => setNowIndex(null) })
-    setNowIndex(index)
+    playMusic(music.slice(index, index + 1), undefined, { onStop: () => onNow(null) })
+    onNow(index)
   }
 
-  useKeyMarks(marks, music.length === 1 || (isProgression && now !== undefined))
+  useKeyMarks(marks, music.length === 1 || (marksFollowSound && now !== undefined && now.length >= NOTES_IN_CHORD))
 
   return (
     <>

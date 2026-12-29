@@ -14,10 +14,22 @@ const LINE_Y = 78
 interface StepRulerProps {
   readonly music: readonly Chord[]
   readonly home?: NoteName | undefined
+  /** What is sounding. */
+  readonly now?: Chord | undefined
+}
+
+const dotLook = (isHome: boolean, isNow: boolean) => {
+  if (isNow) return isHome ? 'fill-felt stroke-ink' : 'fill-tone stroke-ink'
+  return isHome ? 'fill-felt stroke-felt' : 'fill-panel stroke-ink'
+}
+
+const nameLook = (isHome: boolean, isNow: boolean) => {
+  if (isHome) return 'fill-on-felt'
+  return isNow ? 'fill-bg' : 'fill-ink'
 }
 
 /** Notes on a ruler whose ticks are half steps, so distances are drawn to scale. */
-export const StepRuler = ({ music, home }: StepRulerProps) => {
+export const StepRuler = ({ music, home, now }: StepRulerProps) => {
   const t = useTranslate()
 
   const notes = [...new Map(music.flat().map((note) => [note.midi, note])).values()].sort((a, b) => a.midi - b.midi)
@@ -68,20 +80,21 @@ export const StepRuler = ({ music, home }: StepRulerProps) => {
         })}
         {notes.map((note) => {
           const isHome = home !== undefined && pitchClassOf(home) === mod12(note.midi)
+          const isNow = now?.some(({ midi }) => midi === note.midi) ?? false
           return (
             <g key={note.midi}>
               <circle
                 cx={xOf(note.midi)}
                 cy={LINE_Y}
-                r={16}
-                strokeWidth={1.5}
-                className={isHome ? 'fill-felt stroke-felt' : 'fill-panel stroke-ink'}
+                r={isNow ? 18 : 16}
+                strokeWidth={isNow ? 3 : 1.5}
+                className={dotLook(isHome, isNow)}
               />
               <text
                 x={xOf(note.midi)}
                 y={LINE_Y + 6}
                 textAnchor="middle"
-                className={`text-[16px] font-bold ${isHome ? 'fill-on-felt' : 'fill-ink'}`}
+                className={`text-[16px] font-bold ${nameLook(isHome, isNow)}`}
               >
                 {prettyName(note.name)}
               </text>

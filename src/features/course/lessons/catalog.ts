@@ -24,6 +24,7 @@ import { ledgerLines } from './ledgerLines'
 import { loudAndSoft } from './loudAndSoft'
 import { majorScale } from './majorScale'
 import { meters } from './meters'
+import { minorKeyChords } from './minorKeyChords'
 import { minorKeys } from './minorKeys'
 import { modes } from './modes'
 import { modulation } from './modulation'
@@ -92,6 +93,7 @@ const STAGES: readonly Stage[] = [
       intervalQuality,
       dimAug,
       threeMinors,
+      minorKeyChords,
       cadences,
       seventhChords,
       susAdd,
