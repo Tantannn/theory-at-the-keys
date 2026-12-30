@@ -21,7 +21,7 @@ export const technique: Lesson = {
     {
       id: 'scale-up-and-down',
       kind: 'score',
-      title: { en: 'Scales: smooth over the thumb', vi: 'Chạy gam: qua ngón cái thật êm' },
+      title: { en: '[Scales](scale): smooth over the thumb', vi: 'Chạy [gam](scale): qua ngón cái thật êm' },
       text: {
         en: 'Nobody should hear where the thumb passes under. Start slowly, one hand at a time, every note the same loudness.',
         vi: 'Người nghe không được nhận ra chỗ luồn ngón cái. Bắt đầu chậm, từng tay một, mọi nốt to bằng nhau.',
@@ -34,10 +34,10 @@ export const technique: Lesson = {
     {
       id: 'arpeggio',
       kind: 'score',
-      title: { en: 'Arpeggios: a chord, one note at a time', vi: 'Arpeggio (rải): hợp âm chơi từng nốt' },
+      title: { en: 'Arpeggios: a [chord](chord), one note at a time', vi: 'Arpeggio (rải): [hợp âm](chord) chơi từng nốt' },
       text: {
-        en: 'The jumps are wider than in a scale, so let the whole arm travel sideways with the hand instead of stretching.',
-        vi: 'Khoảng cách rộng hơn chạy gam, nên hãy để cả cánh tay đi ngang theo bàn tay thay vì cố với ngón.',
+        en: 'The jumps are wider than in a [scale](scale), so let the whole arm travel sideways with the hand instead of stretching.',
+        vi: 'Khoảng cách rộng hơn chạy [gam](scale), nên hãy để cả cánh tay đi ngang theo bàn tay thay vì cố với ngón.',
       },
       score: {
         right: 'C4:1^1 E4:1^2 G4:1^3 C5:1^1 E5:1^2 G5:1^3 E5:1^2 C5:1^1 | G4:1^3 E4:1^2 C4:2^1 r:4',
@@ -47,7 +47,7 @@ export const technique: Lesson = {
     {
       id: 'alberti-bass',
       kind: 'score',
-      title: { en: 'Alberti bass: low, high, middle, high', vi: 'Bass Alberti: thấp, cao, giữa, cao' },
+      title: { en: 'Alberti [bass](bass): low, high, middle, high', vi: '[Bass](bass) Alberti: thấp, cao, giữa, cao' },
       text: {
         en: 'A left-hand pattern Mozart used all the time. Rock the wrist gently, and keep it quieter than the tune. Try the left hand alone first.',
         vi: 'Mẫu tay trái mà Mozart dùng rất nhiều. Lắc nhẹ cổ tay, và chơi nhỏ hơn giai điệu. Thử riêng tay trái trước.',

@@ -7,10 +7,10 @@ export const susAdd: Lesson = {
     {
       id: 'sus4-waits',
       kind: 'learn',
-      title: { en: 'sus4: the third is replaced by the fourth', vi: 'sus4: thay nốt thứ ba bằng nốt thứ tư' },
+      title: { en: '[sus4](sus): the [third](third) is replaced by the [fourth](fourth)', vi: '[sus4](sus): thay [nốt thứ ba](third) bằng [nốt thứ tư](fourth)' },
       text: {
-        en: 'Sus means suspended: with no third, the chord is not major or minor. F hangs over C, then drops to E.',
-        vi: 'Sus là viết tắt của suspended, treo: không có nốt thứ ba nên hợp âm không trưởng cũng không thứ. F lơ lửng trên C, rồi rơi xuống E.',
+        en: 'Sus means suspended: with no third, the [chord](chord) is not [major](major) or [minor](minor). F hangs over C, then drops to E.',
+        vi: 'Sus là viết tắt của suspended, treo: không có nốt thứ ba nên [hợp âm](chord) không [trưởng](major) cũng không [thứ](minor). F lơ lửng trên C, rồi rơi xuống E.',
       },
       music: 'C4+F4+G4 C4+E4+G4',
       home: 'C',
@@ -19,7 +19,7 @@ export const susAdd: Lesson = {
     {
       id: 'sus2-is-open',
       kind: 'learn',
-      title: { en: 'sus2: the third is replaced by the second', vi: 'sus2: thay nốt thứ ba bằng nốt thứ hai' },
+      title: { en: '[sus2](sus): the [third](third) is replaced by the [second](second)', vi: '[sus2](sus): thay [nốt thứ ba](third) bằng [nốt thứ hai](second)' },
       text: { en: 'Lighter and more open than sus4. It can stay there without needing to move.', vi: 'Nhẹ và thoáng hơn sus4. Nó có thể đứng yên mà không cần chuyển tiếp.' },
       music: 'C4+D4+G4 C4+E4+G4',
       home: 'C',
@@ -29,7 +29,7 @@ export const susAdd: Lesson = {
       id: 'build-dsus4',
       kind: 'play',
       title: { en: 'Build Dsus4', vi: 'Dựng hợp âm Dsus4' },
-      text: { en: 'D major is D F♯ A. Swap the third for the fourth.', vi: 'D trưởng là D F♯ A. Đổi nốt thứ ba thành nốt thứ tư.' },
+      text: { en: 'D [major](major) is D F♯ A. Swap the [third](third) for the [fourth](fourth).', vi: 'D [trưởng](major) là D F♯ A. Đổi [nốt thứ ba](third) thành [nốt thứ tư](fourth).' },
       want: 'D4+G4+A4',
       home: 'D',
       explain: { en: 'D G A. Move G down to F♯ and it settles.', vi: 'D G A. Hạ G xuống F♯ là nghe ổn định lại.' },
@@ -37,10 +37,10 @@ export const susAdd: Lesson = {
     {
       id: 'add9-keeps-the-third',
       kind: 'learn',
-      title: { en: 'add9 keeps the third and adds a sparkle', vi: 'add9 giữ nốt thứ ba và thêm chút lấp lánh' },
+      title: { en: 'add9 keeps the [third](third) and adds a sparkle', vi: 'add9 giữ [nốt thứ ba](third) và thêm chút lấp lánh' },
       text: {
-        en: 'The ninth is the second, one octave up. Cadd9 is C E G plus D. Pop ballads love it.',
-        vi: 'Nốt thứ chín chính là nốt thứ hai, cao hơn một quãng 8. Cadd9 là C E G thêm D. Ballad pop rất hay dùng.',
+        en: 'The [ninth](ninth) is the second, one [octave](octave) up. Cadd9 is C E G plus D. Pop ballads love it.',
+        vi: '[Nốt thứ chín](ninth) chính là nốt thứ hai, cao hơn một [quãng 8](octave). Cadd9 là C E G thêm D. Ballad pop rất hay dùng.',
       },
       music: 'C4+E4+G4 C4+E4+G4+D5',
       home: 'C',
@@ -55,7 +55,7 @@ export const susAdd: Lesson = {
         { en: 'Csus2 has a seventh', vi: 'Csus2 có nốt thứ bảy' },
         { en: 'Nothing, they are the same', vi: 'Không khác gì, chúng là một' },
       ],
-      explain: { en: 'Sus replaces the third. Add leaves it in place.', vi: 'Sus thay nốt thứ ba. Add thì giữ nguyên nó.' },
+      explain: { en: '[Sus](sus) replaces the [third](third). Add leaves it in place.', vi: '[Sus](sus) thay [nốt thứ ba](third). Add thì giữ nguyên nó.' },
     },
   ],
 }

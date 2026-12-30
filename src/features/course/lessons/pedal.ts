@@ -12,7 +12,7 @@ export const pedal: Lesson = {
     {
       id: 'the-pedal-lets-strings-ring',
       kind: 'score',
-      title: { en: 'The right pedal lets notes ring', vi: 'Bàn đạp phải giữ cho nốt ngân' },
+      title: { en: 'The right [pedal](pedal) lets notes ring', vi: '[Bàn đạp](pedal) phải giữ cho nốt ngân' },
       text: {
         en: 'While it is down, every note keeps sounding after you let go of the key. "Ped." means press, the line means hold, and the end of the line means lift. Older sheets print * for lift. Keep your heel on the floor.',
         vi: 'Khi đạp xuống, mọi nốt vẫn vang sau khi bạn nhả phím. "Ped." là đạp xuống, đường kẻ là giữ, hết đường kẻ là nhả. Bản nhạc cũ dùng dấu * để báo nhả. Giữ gót chân trên sàn.',
@@ -24,8 +24,8 @@ export const pedal: Lesson = {
       kind: 'score',
       title: { en: 'Never lifting makes mud', vi: 'Không nhả bàn đạp thì tiếng bị đục' },
       text: {
-        en: 'Four different chords under one pedal. Every old note stays and fights with the new chord. Listen, then compare with the next step.',
-        vi: 'Bốn hợp âm khác nhau với một lần đạp. Mọi nốt cũ vẫn còn vang và chọi với hợp âm mới. Nghe thử, rồi so với bước sau.',
+        en: 'Four different [chords](chord) under one pedal. Every old note stays and fights with the new chord. Listen, then compare with the next step.',
+        vi: 'Bốn [hợp âm](chord) khác nhau với một lần đạp. Mọi nốt cũ vẫn còn vang và chọi với hợp âm mới. Nghe thử, rồi so với bước sau.',
       },
       score: { right: CHORDS, beatsPerBar: 4, pedal: '0-32' },
       bpm: 100,
@@ -33,7 +33,7 @@ export const pedal: Lesson = {
     {
       id: 'change-with-the-chord',
       kind: 'score',
-      title: { en: 'Change the pedal with each chord', vi: 'Thay bàn đạp theo từng hợp âm' },
+      title: { en: 'Change the [pedal](pedal) with each [chord](chord)', vi: 'Thay [bàn đạp](pedal) theo từng [hợp âm](chord)' },
       text: {
         en: 'The notch in the line means up and down again. Lift as the new chord sounds, then press again right after it. The chords join with no gap and no mud.',
         vi: 'Chỗ gãy trên đường kẻ nghĩa là nhả rồi đạp lại. Nhả đúng lúc hợp âm mới vang lên, rồi đạp lại ngay sau đó. Các hợp âm nối liền mà không bị đục.',
@@ -44,24 +44,24 @@ export const pedal: Lesson = {
     {
       id: 'when-does-the-pedal-go-down',
       kind: 'quiz',
-      title: { en: 'When do you press the pedal again?', vi: 'Khi nào thì đạp lại bàn đạp?' },
+      title: { en: 'When do you press the [pedal](pedal) again?', vi: 'Khi nào thì đạp lại [bàn đạp](pedal)?' },
       answer: JUST_AFTER,
       others: [
         { en: 'Just before the new chord', vi: 'Ngay trước hợp âm mới' },
         { en: 'Halfway through the old chord', vi: 'Giữa chừng hợp âm cũ' },
       ],
       explain: {
-        en: 'Pressing before it would catch the old chord too. After it, only the new notes ring.',
-        vi: 'Đạp trước đó sẽ giữ luôn cả hợp âm cũ. Đạp sau thì chỉ có nốt mới ngân.',
+        en: 'Pressing before it would catch the old [chord](chord) too. After it, only the new notes ring.',
+        vi: 'Đạp trước đó sẽ giữ luôn cả [hợp âm](chord) cũ. Đạp sau thì chỉ có nốt mới ngân.',
       },
     },
     {
       id: 'pedal-frees-the-left-hand',
       kind: 'score',
-      title: { en: 'The pedal holds the bass while your hand moves', vi: 'Bàn đạp giữ nốt trầm khi tay di chuyển' },
+      title: { en: 'The [pedal](pedal) holds the bass while your hand moves', vi: '[Bàn đạp](pedal) giữ nốt trầm khi tay di chuyển' },
       text: {
-        en: 'In a waltz the left hand plays a low note, then jumps up for two chords. The pedal keeps the low note alive for the whole bar.',
-        vi: 'Trong điệu valse, tay trái bấm một nốt trầm rồi nhảy lên chơi hai hợp âm. Bàn đạp giữ nốt trầm vang hết ô nhịp.',
+        en: 'In a waltz the left hand plays a low note, then jumps up for two [chords](chord). The pedal keeps the low note alive for the whole [bar](bar).',
+        vi: 'Trong điệu valse, tay trái bấm một nốt trầm rồi nhảy lên chơi hai [hợp âm](chord). Bàn đạp giữ nốt trầm vang hết [ô nhịp](bar).',
       },
       score: {
         right: 'G4:6 | A4:6 | G4:4 F4:2 | E4:6',
@@ -74,7 +74,7 @@ export const pedal: Lesson = {
     {
       id: 'which-pedal-is-softer',
       kind: 'quiz',
-      title: { en: 'Which pedal makes the piano softer?', vi: 'Bàn đạp nào làm tiếng đàn nhỏ và mềm hơn?' },
+      title: { en: 'Which [pedal](pedal) makes the piano softer?', vi: '[Bàn đạp](pedal) nào làm tiếng đàn nhỏ và mềm hơn?' },
       text: {
         en: 'Most pianos have two or three. The right one is the one you use almost all the time.',
         vi: 'Hầu hết đàn có hai hoặc ba bàn đạp. Bàn đạp phải là cái bạn dùng gần như mọi lúc.',

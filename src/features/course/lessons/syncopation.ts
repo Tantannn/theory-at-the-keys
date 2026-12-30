@@ -9,7 +9,7 @@ export const syncopation: Lesson = {
     {
       id: 'play-between-the-beats',
       kind: 'rhythm',
-      title: { en: 'Syncopation: notes that start between the beats', vi: 'Đảo phách: nốt bắt đầu giữa các phách' },
+      title: { en: '[Syncopation](syncopation): notes that start between the [beats](beat)', vi: '[Đảo phách](syncopation): nốt bắt đầu giữa các [phách](beat)' },
       text: {
         en: 'The clicks stay steady, but the notes start on the "and" and hold over the next beat. That push makes people move.',
         vi: 'Tiếng gõ vẫn đều, nhưng nốt bắt đầu ở tiếng "và" rồi ngân qua phách kế. Lực đẩy đó khiến người ta muốn nhún nhảy.',
@@ -21,7 +21,7 @@ export const syncopation: Lesson = {
     {
       id: 'tap-off-the-beat',
       kind: 'tap',
-      title: { en: 'Tap off the beat', vi: 'Gõ lệch phách' },
+      title: { en: 'Tap off the [beat](beat)', vi: 'Gõ lệch [phách](beat)' },
       text: { en: 'Say "1 and 2 and". After the first tap, every tap falls on an "and".', vi: 'Đếm "1 và 2 và". Sau lần gõ đầu, mọi lần gõ đều rơi vào tiếng "và".' },
       rhythm: '1 2 2 3 | 1 2 2 3',
       beatsPerBar: 4,
@@ -33,8 +33,8 @@ export const syncopation: Lesson = {
       kind: 'rhythm',
       title: { en: '3 + 3 + 2: the rhythm behind half of pop', vi: '3 + 3 + 2: tiết tấu đứng sau nửa số bài pop' },
       text: {
-        en: 'Eight eighth notes, grouped 3, 3 and 2 instead of 4 and 4. It is called the tresillo and came from Cuba. Reggaeton, salsa and many pop hits stand on it.',
-        vi: 'Tám móc đơn, chia thành 3, 3 và 2 thay vì 4 và 4. Nó tên là tresillo, đến từ Cuba. Reggaeton, salsa và rất nhiều bài pop dựa trên nó.',
+        en: 'Eight [eighth notes](eighthNote), grouped 3, 3 and 2 instead of 4 and 4. It is called the tresillo and came from Cuba. Reggaeton, salsa and many pop hits stand on it.',
+        vi: 'Tám [móc đơn](eighthNote), chia thành 3, 3 và 2 thay vì 4 và 4. Nó tên là tresillo, đến từ Cuba. Reggaeton, salsa và rất nhiều bài pop dựa trên nó.',
       },
       rhythm: '3 3 2 | 3 3 2',
       beatsPerBar: 4,
@@ -53,8 +53,8 @@ export const syncopation: Lesson = {
     {
       id: 'straight-eighths',
       kind: 'learn',
-      title: { en: 'Straight: both halves of the beat are equal', vi: 'Straight: hai nửa phách bằng nhau' },
-      text: { en: 'Pop, rock and classical music mostly play eighth notes evenly. Remember this tune for the next step.', vi: 'Nhạc pop, rock và cổ điển hầu hết chơi móc đơn đều nhau. Nhớ giai điệu này cho bước sau.' },
+      title: { en: 'Straight: both halves of the [beat](beat) are equal', vi: 'Straight: hai nửa [phách](beat) bằng nhau' },
+      text: { en: 'Pop, rock and classical music mostly play [eighth notes](eighthNote) evenly. Remember this tune for the next step.', vi: 'Nhạc pop, rock và cổ điển hầu hết chơi [móc đơn](eighthNote) đều nhau. Nhớ giai điệu này cho bước sau.' },
       music: TUNE,
       home: 'C',
       tempoMs: 300,
@@ -62,10 +62,10 @@ export const syncopation: Lesson = {
     {
       id: 'swing-eighths',
       kind: 'learn',
-      title: { en: 'Swing: the first half is longer', vi: 'Swing: nửa đầu dài hơn' },
+      title: { en: '[Swing](swing): the first half is longer', vi: '[Swing](swing): nửa đầu dài hơn' },
       text: {
-        en: 'Same notes, same speed, but long-short, long-short, about two thirds and one third. Jazz sheets show plain eighths and write “Swing” at the top.',
-        vi: 'Cùng nốt, cùng tốc độ, nhưng dài-ngắn, dài-ngắn, khoảng hai phần ba và một phần ba. Bản nhạc jazz vẫn viết móc đơn thường và ghi "Swing" ở đầu.',
+        en: 'Same notes, same speed, but long-short, long-short, about two thirds and one third. Jazz sheets show plain [eighths](eighthNote) and write “Swing” at the top.',
+        vi: 'Cùng nốt, cùng tốc độ, nhưng dài-ngắn, dài-ngắn, khoảng hai phần ba và một phần ba. Bản nhạc jazz vẫn viết [móc đơn](eighthNote) thường và ghi "Swing" ở đầu.',
       },
       music: TUNE,
       home: 'C',
@@ -80,7 +80,7 @@ export const syncopation: Lesson = {
         { en: 'The music gets faster', vi: 'Nhạc nhanh dần lên' },
         { en: 'Every beat has two notes', vi: 'Mỗi phách có hai nốt' },
       ],
-      explain: { en: 'The beat itself never moves. The notes push against it.', vi: 'Phách không hề xê dịch. Chính các nốt đẩy lệch khỏi nó.' },
+      explain: { en: 'The [beat](beat) itself never moves. The notes push against it.', vi: '[Phách](beat) không hề xê dịch. Chính các nốt đẩy lệch khỏi nó.' },
     },
   ],
 }

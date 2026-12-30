@@ -53,14 +53,17 @@ const CLEF_NAMES: Record<Clef, Translated> = {
 }
 const MAJOR: Text = { en: 'Major', vi: 'Trưởng' }
 const MINOR: Text = { en: 'Minor', vi: 'Thứ' }
-const ANY_ORDER: Text = { en: 'Any order, any octave.', vi: 'Thứ tự nào, quãng 8 nào cũng được.' }
+const ANY_ORDER: Text = { en: 'Any order, any [octave](octave).', vi: 'Thứ tự nào, [quãng 8](octave) nào cũng được.' }
 
 const MODES: readonly Mode[] = ['major', 'minor']
 const SCALE_PATTERNS: Record<Mode, Text> = {
-  major: { en: 'Whole, whole, half, whole, whole, whole, half.', vi: 'Một, một, nửa, một, một, một, nửa (cung).' },
+  major: {
+    en: '[Whole](wholeStep), whole, [half](halfStep), whole, whole, whole, half.',
+    vi: '[Một](wholeStep), một, [nửa](halfStep), một, một, một, nửa (cung).',
+  },
   minor: {
-    en: 'Natural minor: whole, half, whole, whole, half, whole, whole.',
-    vi: 'Thứ tự nhiên: một, nửa, một, một, nửa, một, một (cung).',
+    en: '[Natural minor](naturalMinor): [whole](wholeStep), [half](halfStep), whole, whole, half, whole, whole.',
+    vi: '[Thứ tự nhiên](naturalMinor): [một](wholeStep), [nửa](halfStep), một, một, nửa, một, một (cung).',
   },
 }
 
@@ -112,7 +115,7 @@ const buildChord = (): TaskStep => {
   return {
     id: 'build-chord',
     kind: 'play',
-    title: { en: `Build ${chordName(chord).en}`, vi: `Dựng hợp âm ${chordName(chord).vi}` },
+    title: { en: `Build the [chord](chord) ${chordName(chord).en}`, vi: `Dựng [hợp âm](chord) ${chordName(chord).vi}` },
     text: ANY_ORDER,
     want: formatChord(riseFrom(names, MIDDLE_C)),
     home: chord.root,
@@ -130,8 +133,8 @@ const chordByNumber = (): TaskStep => {
     id: 'chord-by-number',
     kind: 'play',
     title: {
-      en: `Play ${chord.roman} in ${prettyName(root)} major`,
-      vi: `Chơi hợp âm ${chord.roman} của giọng ${prettyName(root)} trưởng`,
+      en: `Play [${chord.roman}](romanNumeral) in ${prettyName(root)} [major](major)`,
+      vi: `Chơi hợp âm [${chord.roman}](romanNumeral) của giọng ${prettyName(root)} [trưởng](major)`,
     },
     text: ANY_ORDER,
     want: formatChord(riseFrom(chord.notes, MIDDLE_C)),
@@ -148,7 +151,7 @@ const hearQuality = (): TaskStep => {
   return {
     id: 'hear-quality',
     kind: 'quiz',
-    title: { en: 'Major or minor?', vi: 'Trưởng hay thứ?' },
+    title: { en: '[Major](major) or [minor](minor)?', vi: '[Trưởng](major) hay [thứ](minor)?' },
     ear: formatChord(riseFrom(names, EAR_LOWEST)),
     answer: isMajor ? MAJOR : MINOR,
     others: [isMajor ? MINOR : MAJOR],
@@ -172,8 +175,8 @@ const hearInterval = (): TaskStep => {
     others: names.filter((name) => name !== interval.name),
     fixedOrder: names,
     explain: {
-      en: `${interval.name.en}: ${interval.size} half steps.`,
-      vi: `${interval.name.vi}: ${interval.size} nửa cung.`,
+      en: `${interval.name.en}: ${interval.size} [half steps](halfStep).`,
+      vi: `${interval.name.vi}: ${interval.size} [nửa cung](halfStep).`,
     },
     whyWrong: (choice) => whyNotThisInterval(EAR_INTERVALS.find(({ name }) => name === choice) ?? interval, interval.size),
   }

@@ -1,5 +1,6 @@
 export { CircleOfFifths } from './CircleOfFifths'
 export { HandShape } from './HandShape'
+export { KeyboardPicture } from './KeyboardPicture'
 export { RomanNumeralHelp } from './RomanNumeralHelp'
 export type { SheetMark } from './sheet/DrawnSheet'
 export { NoteValueLegend } from './sheet/NoteValueLegend'

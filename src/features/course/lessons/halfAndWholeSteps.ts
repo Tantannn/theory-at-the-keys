@@ -7,7 +7,7 @@ export const halfAndWholeSteps: Lesson = {
     {
       id: 'the-smallest-move-is-a-half-step',
       kind: 'learn',
-      title: { en: 'The smallest move is a half step', vi: 'Bước nhỏ nhất là nửa cung' },
+      title: { en: 'The smallest move is a [half step](halfStep)', vi: 'Bước nhỏ nhất là [nửa cung](halfStep)' },
       text: {
         en: 'Go from any key to the very next key, black or white. That is a half step. C to C♯ is one.',
         vi: 'Đi từ một phím bất kỳ sang phím ngay sát nó, đen hay trắng đều được. Đó là nửa cung. Từ C lên C♯ là nửa cung. Ứng dụng gọi nốt bằng chữ cái: C D E F G A B là Đô Rê Mi Fa Sol La Si.',
@@ -24,7 +24,7 @@ export const halfAndWholeSteps: Lesson = {
     {
       id: 'two-half-steps-make-a-whole-step',
       kind: 'learn',
-      title: { en: 'Two half steps make a whole step', vi: 'Hai nửa cung thành một cung' },
+      title: { en: 'Two [half steps](halfStep) make a [whole step](wholeStep)', vi: 'Hai [nửa cung](halfStep) thành [một cung](wholeStep)' },
       text: {
         en: 'A whole step skips exactly one key. C to D skips the black key between them.',
         vi: 'Đi một cung là bỏ qua đúng một phím. Từ C lên D, bạn bỏ qua phím đen nằm giữa.',
@@ -42,8 +42,8 @@ export const halfAndWholeSteps: Lesson = {
       id: 'two-pairs-of-white-keys-are-only',
       kind: 'learn',
       title: {
-        en: 'Two pairs of white keys are only a half step apart',
-        vi: 'Có hai cặp phím trắng chỉ cách nhau nửa cung',
+        en: 'Two pairs of white keys are only a [half step](halfStep) apart',
+        vi: 'Có hai cặp phím trắng chỉ cách nhau [nửa cung](halfStep)',
       },
       text: {
         en: 'E–F and B–C have no black key between them. Almost everything in theory grows from this uneven spacing.',
@@ -53,8 +53,8 @@ export const halfAndWholeSteps: Lesson = {
       picture: { kind: 'ruler' },
       onGuitar: {
         title: {
-          en: 'Two pairs of letters are only a half step apart',
-          vi: 'Có hai cặp chữ cái chỉ cách nhau nửa cung',
+          en: 'Two pairs of letters are only a [half step](halfStep) apart',
+          vi: 'Có hai cặp chữ cái chỉ cách nhau [nửa cung](halfStep)',
         },
         text: {
           en: 'E–F and B–C are one fret apart. Every other pair of letters is two frets apart. Almost everything in theory grows from this uneven spacing.',
@@ -69,13 +69,13 @@ export const halfAndWholeSteps: Lesson = {
       answer: { en: 'A half step', vi: 'Nửa cung' },
       others: [{ en: 'A whole step', vi: 'Một cung' }],
       explain: {
-        en: 'No key sits between them, so it is a half step.',
-        vi: 'Giữa hai nốt không có phím nào, nên đó là nửa cung.',
+        en: 'No key sits between them, so it is a [half step](halfStep).',
+        vi: 'Giữa hai nốt không có phím nào, nên đó là [nửa cung](halfStep).',
       },
       onGuitar: {
         explain: {
-          en: 'They are one fret apart, so it is a half step.',
-          vi: 'Hai nốt cách nhau một phím, nên đó là nửa cung.',
+          en: 'They are one fret apart, so it is a [half step](halfStep).',
+          vi: 'Hai nốt cách nhau một phím, nên đó là [nửa cung](halfStep).',
         },
       },
     },
@@ -83,8 +83,8 @@ export const halfAndWholeSteps: Lesson = {
       id: 'play-e-then-the-key-a-whole',
       kind: 'play',
       title: {
-        en: 'Play E, then the key a whole step above it',
-        vi: 'Chơi E, rồi chơi phím cao hơn một cung',
+        en: 'Play E, then the key a [whole step](wholeStep) above it',
+        vi: 'Chơi E, rồi chơi phím cao hơn [một cung](wholeStep)',
       },
       text: {
         en: 'Skip exactly one key. Count black keys too.',
@@ -94,8 +94,8 @@ export const halfAndWholeSteps: Lesson = {
       explain: { en: 'E to F♯. F is the key you skipped.', vi: 'Từ E lên F♯. F là phím bạn đã bỏ qua.' },
       onGuitar: {
         title: {
-          en: 'Play E, then the note a whole step above it',
-          vi: 'Chơi E, rồi chơi nốt cao hơn một cung',
+          en: 'Play E, then the note a [whole step](wholeStep) above it',
+          vi: 'Chơi E, rồi chơi nốt cao hơn [một cung](wholeStep)',
         },
         text: {
           en: 'Go up two frets.',
@@ -110,10 +110,10 @@ export const halfAndWholeSteps: Lesson = {
     {
       id: 'sharp-means-up-flat-means-down',
       kind: 'learn',
-      title: { en: 'Sharp means up, flat means down', vi: 'Thăng là lên, giáng là xuống' },
+      title: { en: '[Sharp](sharp) means up, [flat](flat) means down', vi: '[Thăng](sharp) là lên, [giáng](flat) là xuống' },
       text: {
-        en: 'A sharp (♯) raises a note by a half step. A flat (♭) lowers it. So one black key has two names: C♯ and D♭. The next lesson shows how to choose.',
-        vi: 'Dấu thăng (♯) nâng nốt lên nửa cung. Dấu giáng (♭) hạ nốt xuống nửa cung. Vì vậy một phím đen có hai tên: C♯ và D♭. Bài sau sẽ chỉ cách chọn tên.',
+        en: 'A sharp (♯) raises a note by a [half step](halfStep). A flat (♭) lowers it. So one black key has two names: C♯ and D♭. The next lesson shows how to choose.',
+        vi: 'Dấu thăng (♯) nâng nốt lên [nửa cung](halfStep). Dấu giáng (♭) hạ nốt xuống nửa cung. Vì vậy một phím đen có hai tên: C♯ và D♭. Bài sau sẽ chỉ cách chọn tên.',
       },
       music: 'C#4 Db4',
       onGuitar: {

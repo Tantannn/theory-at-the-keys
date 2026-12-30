@@ -11,8 +11,8 @@ export const twelveTone: Lesson = {
       kind: 'learn',
       title: { en: 'A tone row uses all 12 notes once', vi: 'Chuỗi 12 âm dùng cả 12 nốt, mỗi nốt một lần' },
       text: {
-        en: 'Atonal means without a home note. In the 1920s Schoenberg found a way to organize it: put all 12 notes in an order, and repeat none until all have sounded.',
-        vi: 'Vô điệu tính nghĩa là không có nốt chủ. Thập niên 1920, Schoenberg tìm ra cách tổ chức: xếp cả 12 nốt theo một thứ tự, và không lặp nốt nào trước khi đủ 12.',
+        en: 'Atonal means without a [home note](homeNote). In the 1920s Schoenberg found a way to organize it: put all 12 notes in an order, and repeat none until all have sounded.',
+        vi: 'Vô điệu tính nghĩa là không có [nốt chủ](homeNote). Thập niên 1920, Schoenberg tìm ra cách tổ chức: xếp cả 12 nốt theo một thứ tự, và không lặp nốt nào trước khi đủ 12.',
       },
       music: ROW.join(' '),
       tempoMs: 380,
@@ -32,11 +32,11 @@ export const twelveTone: Lesson = {
       id: 'turn-it-upside-down',
       kind: 'play',
       title: { en: 'Inversion: C E G goes up 4, up 3. Play it upside down from C', vi: 'Lật ngược: C E G đi lên 4, lên 3. Chơi bản lật ngược từ C' },
-      text: { en: 'Down 4 half steps, then down 3.', vi: 'Xuống 4 nửa cung, rồi xuống 3.' },
+      text: { en: 'Down 4 [half steps](halfStep), then down 3.', vi: 'Xuống 4 [nửa cung](halfStep), rồi xuống 3.' },
       want: 'C5 Ab4 F4',
       explain: {
-        en: 'C A♭ F. A major chord upside down is a minor chord.',
-        vi: 'C A♭ F. Hợp âm trưởng lật ngược thành hợp âm thứ.',
+        en: 'C A♭ F. A [major](major) [chord](chord) upside down is a [minor](minor) chord.',
+        vi: 'C A♭ F. [Hợp âm](chord) [trưởng](major) lật ngược thành hợp âm [thứ](minor).',
       },
     },
     {
@@ -46,8 +46,8 @@ export const twelveTone: Lesson = {
       answer: '7',
       others: ['5', '8'],
       explain: {
-        en: 'Seven half steps above C. Octaves do not count, so every G is 7. This number is its pitch class.',
-        vi: 'Cao hơn C bảy nửa cung. Quãng 8 không tính, nên mọi nốt G đều là 7. Con số này gọi là lớp cao độ.',
+        en: 'Seven [half steps](halfStep) above C. [Octaves](octave) do not count, so every G is 7. This number is its pitch class.',
+        vi: 'Cao hơn C bảy [nửa cung](halfStep). [Quãng 8](octave) không tính, nên mọi nốt G đều là 7. Con số này gọi là lớp cao độ.',
       },
     },
     {
@@ -58,8 +58,8 @@ export const twelveTone: Lesson = {
       answer: '{2, 3, 8}',
       others: ['{2, 4, 8}', '{0, 2, 7}'],
       explain: {
-        en: 'Add 2 to each number. Composers use one small set like this to hold a piece together, the way a key would.',
-        vi: 'Cộng 2 vào mỗi số. Nhà soạn nhạc dùng một tập nhỏ như vậy để gắn kết tác phẩm, giống vai trò của một giọng.',
+        en: 'Add 2 to each number. Composers use one small set like this to hold a piece together, the way a [key](musicKey) would.',
+        vi: 'Cộng 2 vào mỗi số. Nhà soạn nhạc dùng một tập nhỏ như vậy để gắn kết tác phẩm, giống vai trò của một [giọng](musicKey).',
       },
     },
   ],

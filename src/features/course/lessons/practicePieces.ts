@@ -18,8 +18,8 @@ export const practicePieces: Lesson = {
         { en: 'At full speed until it sticks', vi: 'Chơi đúng tốc độ thật đến khi quen' },
       ],
       explain: {
-        en: 'Each hand alone, then both slowly, then join it to the next two bars. The buttons in this lesson play one hand at a time, or slowly.',
-        vi: 'Từng tay một, rồi hai tay thật chậm, rồi nối sang hai ô kế tiếp. Các nút trong bài này cho nghe riêng từng tay hoặc nghe chậm.',
+        en: 'Each hand alone, then both slowly, then join it to the next two [bars](bar). The buttons in this lesson play one hand at a time, or slowly.',
+        vi: 'Từng tay một, rồi hai tay thật chậm, rồi nối sang hai [ô](bar) kế tiếp. Các nút trong bài này cho nghe riêng từng tay hoặc nghe chậm.',
       },
     },
     {
@@ -27,8 +27,8 @@ export const practicePieces: Lesson = {
       kind: 'score',
       title: { en: '1. Ode to Joy: the hand stays still', vi: '1. Khải hoàn ca: bàn tay đứng yên' },
       text: {
-        en: 'Beethoven, simplified. The right hand never leaves C position. The left hand plays one long note per bar with 5 and 1.',
-        vi: 'Beethoven, bản đơn giản. Tay phải không rời thế tay C. Tay trái chơi mỗi ô một nốt dài với ngón 5 và 1.',
+        en: 'Beethoven, simplified. The right hand never leaves C position. The left hand plays one long note per [bar](bar) with 5 and 1.',
+        vi: 'Beethoven, bản đơn giản. Tay phải không rời thế tay C. Tay trái chơi mỗi [ô](bar) một nốt dài với ngón 5 và 1.',
       },
       score: {
         right: 'E4:2^3 E4:2 F4:2^4 G4:2^5 | G4:2 F4:2 E4:2 D4:2^2 | C4:2^1 C4:2 D4:2 E4:2 | E4:3^3 D4:1 D4:4',
@@ -40,7 +40,7 @@ export const practicePieces: Lesson = {
     {
       id: 'broken-chords-with-pedal',
       kind: 'score',
-      title: { en: '2. Four chords with the pedal', vi: '2. Bốn hợp âm với bàn đạp' },
+      title: { en: '2. Four [chords](chord) with the [pedal](pedal)', vi: '2. Bốn [hợp âm](chord) với [bàn đạp](pedal)' },
       text: {
         en: 'Written for this app: C, Am, F, G. Both hands share a rolling chord. Change the pedal at every bar line.',
         vi: 'Viết riêng cho ứng dụng: C, Am, F, G. Hai tay cùng rải một hợp âm. Thay bàn đạp ở mỗi vạch nhịp.',
@@ -58,8 +58,8 @@ export const practicePieces: Lesson = {
       kind: 'score',
       title: { en: '3. Minuet in G: two hands, two jobs', vi: '3. Minuet giọng G: hai tay, hai việc' },
       text: {
-        en: 'By Petzold, long credited to Bach. The first eight bars, with a simplified left hand. One sharp in the signature: every F is F♯. No pedal here, keep it light.',
-        vi: 'Của Petzold, từng được cho là của Bach. Tám ô nhịp đầu, tay trái đã đơn giản hóa. Hóa biểu có một dấu thăng: mọi nốt F là F♯. Không dùng bàn đạp, chơi nhẹ nhàng.',
+        en: 'By Petzold, long credited to Bach. The first eight [bars](bar), with a simplified left hand. One [sharp](sharp) in the [signature](keySignature): every F is F♯. No [pedal](pedal) here, keep it light.',
+        vi: 'Của Petzold, từng được cho là của Bach. Tám [ô nhịp](bar) đầu, tay trái đã đơn giản hóa. [Hóa biểu](keySignature) có một [dấu thăng](sharp): mọi nốt F là F♯. Không dùng [bàn đạp](pedal), chơi nhẹ nhàng.',
       },
       home: 'G',
       score: {
@@ -78,8 +78,8 @@ export const practicePieces: Lesson = {
       answer: BURGMULLER,
       others: ['Chopin, Winter Wind Étude', 'Rachmaninoff, Concerto No. 3'],
       explain: {
-        en: 'From easier to harder: Schumann, Melody (Op. 68 No. 1). Burgmüller, Arabesque (Op. 100 No. 2). Chopin, Prelude in E minor (Op. 28 No. 4), for slow pedal work. All are old enough to find as free sheets.',
-        vi: 'Từ dễ đến khó: Schumann, Melody (Op. 68 số 1). Burgmüller, Arabesque (Op. 100 số 2). Chopin, Prelude giọng Mi thứ (Op. 28 số 4), để tập bàn đạp chậm. Tất cả đều đủ cũ để tìm được bản nhạc miễn phí.',
+        en: 'From easier to harder: Schumann, Melody (Op. 68 No. 1). Burgmüller, Arabesque (Op. 100 No. 2). Chopin, Prelude in E [minor](minor) (Op. 28 No. 4), for slow [pedal](pedal) work. All are old enough to find as free sheets.',
+        vi: 'Từ dễ đến khó: Schumann, Melody (Op. 68 số 1). Burgmüller, Arabesque (Op. 100 số 2). Chopin, Prelude giọng Mi [thứ](minor) (Op. 28 số 4), để tập [bàn đạp](pedal) chậm. Tất cả đều đủ cũ để tìm được bản nhạc miễn phí.',
       },
     },
   ],

@@ -68,8 +68,8 @@ export const handPosition: Lesson = {
       kind: 'learn',
       title: { en: 'Left hand going up: 3 crosses over the thumb', vi: 'Tay trái đi lên: ngón 3 vắt qua ngón cái' },
       text: {
-        en: 'Play 5 4 3 2 1, then cross finger 3 over the thumb to A. Scales that start on a black key use other fingers, so check the sheet.',
-        vi: 'Chơi 5 4 3 2 1, rồi vắt ngón 3 qua ngón cái sang A. Các gam bắt đầu từ phím đen dùng ngón khác, nên hãy xem bản nhạc.',
+        en: 'Play 5 4 3 2 1, then cross finger 3 over the thumb to A. [Scales](scale) that start on a black key use other fingers, so check the sheet.',
+        vi: 'Chơi 5 4 3 2 1, rồi vắt ngón 3 qua ngón cái sang A. Các [gam](scale) bắt đầu từ phím đen dùng ngón khác, nên hãy xem bản nhạc.',
       },
       music: 'C3 D3 E3 F3 G3 A3 B3 C4',
       fingers: '5 4 3 2 1 3 2 1',
@@ -78,8 +78,8 @@ export const handPosition: Lesson = {
       id: 'which-finger-plays-f',
       kind: 'quiz',
       title: {
-        en: 'Right hand, C scale going up: which finger plays F?',
-        vi: 'Tay phải, gam C đi lên: ngón nào bấm F?',
+        en: 'Right hand, C [scale](scale) going up: which finger plays F?',
+        vi: 'Tay phải, [gam](scale) C đi lên: ngón nào bấm F?',
       },
       answer: '1',
       others: ['4', '3'],
@@ -88,7 +88,7 @@ export const handPosition: Lesson = {
     {
       id: 'chord-fingers',
       kind: 'learn',
-      title: { en: 'A basic chord uses 1, 3 and 5', vi: 'Hợp âm cơ bản dùng ngón 1, 3 và 5' },
+      title: { en: 'A basic [chord](chord) uses 1, 3 and 5', vi: '[Hợp âm](chord) cơ bản dùng ngón 1, 3 và 5' },
       text: {
         en: 'The hand keeps its shape and drops as one piece, so all three notes start together. In the left hand the same chord is 5, 3, 1 from the bottom.',
         vi: 'Bàn tay giữ nguyên hình dáng và hạ xuống cùng lúc, nên ba nốt vang lên cùng nhau. Ở tay trái, hợp âm này là 5, 3, 1 tính từ nốt thấp.',

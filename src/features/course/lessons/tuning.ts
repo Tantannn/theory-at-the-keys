@@ -18,7 +18,7 @@ export const tuning: Lesson = {
     {
       id: 'the-major-chord-is-in-nature',
       kind: 'quiz',
-      title: { en: 'Numbers 4, 5 and 6 of that series are C, E, G. Which chord is that?', vi: 'Âm số 4, 5 và 6 của chuỗi đó là C, E, G. Đó là hợp âm gì?' },
+      title: { en: 'Numbers 4, 5 and 6 of that series are C, E, G. Which [chord](chord) is that?', vi: 'Âm số 4, 5 và 6 của chuỗi đó là C, E, G. Đó là [hợp âm](chord) gì?' },
       ear: 'C5+E5+G5',
       answer: { en: 'A major chord', vi: 'Hợp âm trưởng' },
       others: [
@@ -26,8 +26,8 @@ export const tuning: Lesson = {
         { en: 'A diminished chord', vi: 'Hợp âm giảm' },
       ],
       explain: {
-        en: 'This is often given as one reason major sounds so settled.',
-        vi: 'Đây thường được xem là một lý do khiến hợp âm trưởng nghe ổn định.',
+        en: 'This is often given as one reason [major](major) sounds so settled.',
+        vi: 'Đây thường được xem là một lý do khiến hợp âm [trưởng](major) nghe ổn định.',
       },
     },
     {
@@ -38,8 +38,8 @@ export const tuning: Lesson = {
       answer: '880',
       others: ['660', '452'],
       explain: {
-        en: 'An octave doubles the speed, 2:1. A pure fifth is 3:2, so 660 is a pure E5.',
-        vi: 'Lên một quãng 8 thì tốc độ gấp đôi, 2:1. Quãng 5 thuần là 3:2, nên 660 là E5 thuần.',
+        en: 'An [octave](octave) doubles the speed, 2:1. A pure [fifth](fifth) is 3:2, so 660 is a pure E5.',
+        vi: 'Lên một [quãng 8](octave) thì tốc độ gấp đôi, 2:1. [Quãng 5](fifth) thuần là 3:2, nên 660 là E5 thuần.',
       },
     },
     {
@@ -47,8 +47,8 @@ export const tuning: Lesson = {
       kind: 'learn',
       title: { en: 'Pianos and guitars are slightly out of tune, on purpose', vi: 'Piano và guitar hơi lệch, và đó là cố ý' },
       text: {
-        en: 'Just intonation uses pure ratios: sweet in one key, sour in others. Equal temperament makes all 12 half steps the same, so every key works. The cost: major thirds are 14 hundredths of a half step too wide. Fifths are almost pure.',
-        vi: 'Lên dây thuần dùng tỉ lệ nguyên: êm ở một giọng, chua ở giọng khác. Bình quân luật chia 12 nửa cung bằng nhau, nên giọng nào cũng dùng được. Cái giá: quãng 3 trưởng rộng hơn 14 phần trăm nửa cung. Quãng 5 thì gần như thuần.',
+        en: 'Just intonation uses pure ratios: sweet in one [key](musicKey), sour in others. Equal temperament makes all 12 [half steps](halfStep) the same, so every key works. The cost: [major thirds](majorThird) are 14 hundredths of a half step too wide. [Fifths](fifth) are almost pure.',
+        vi: 'Lên dây thuần dùng tỉ lệ nguyên: êm ở một [giọng](musicKey), chua ở giọng khác. Bình quân luật chia 12 [nửa cung](halfStep) bằng nhau, nên giọng nào cũng dùng được. Cái giá: [quãng 3 trưởng](majorThird) rộng hơn 14 phần trăm nửa cung. [Quãng 5](fifth) thì gần như thuần.',
       },
       music: 'C4+G4 C4+E4 C4+E4+G4',
       home: 'C',
@@ -64,14 +64,14 @@ export const tuning: Lesson = {
         { en: 'So the strings last longer', vi: 'Để dây đàn bền hơn' },
       ],
       explain: {
-        en: 'Choirs and string players can bend each chord toward pure tuning as they go.',
-        vi: 'Hợp xướng và người chơi đàn dây có thể chỉnh từng hợp âm về gần thuần ngay khi biểu diễn.',
+        en: 'Choirs and string players can bend each [chord](chord) toward pure tuning as they go.',
+        vi: 'Hợp xướng và người chơi đàn dây có thể chỉnh từng [hợp âm](chord) về gần thuần ngay khi biểu diễn.',
       },
     },
     {
       id: 'between-the-keys',
       kind: 'quiz',
-      title: { en: 'Microtonal music uses notes between the half steps. What is a quarter tone?', vi: 'Nhạc vi cung dùng các nốt nằm giữa các nửa cung. Một phần tư cung là gì?' },
+      title: { en: 'Microtonal music uses notes between the [half steps](halfStep). What is a quarter tone?', vi: 'Nhạc vi cung dùng các nốt nằm giữa các [nửa cung](halfStep). Một phần tư cung là gì?' },
       answer: { en: 'Half of a half step', vi: 'Một nửa của nửa cung' },
       others: [
         { en: 'Four half steps', vi: 'Bốn nửa cung' },

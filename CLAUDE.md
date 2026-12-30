@@ -15,16 +15,17 @@ src/features/
   practice/            Practice page, drills.ts (question makers), saved scores
   songs/               sheet music that plays: songs.ts (data), songScore (notes, ABC text), songPlayback, useSongPlayer
   explore/             circle of fifths, chords in a key, chord namer
-  step/                one lesson screen: learn, play, quiz, rhythm, tap or score (real sheet music). Used by course and practice
+  step/                one lesson screen: learn, play, quiz, rhythm, tap or score (real sheet music). terms/ = word help. Used by course and practice
   notation/            pictures: sheet/ (SheetMusic, note value legend), Staff, StepRuler, CircleOfFifths, RomanNumeralHelp
   instrument/          piano/, guitar/ (fretboard, chord shapes), midi/, playing/ (engine, player, metronome), dock toolbar, dots on keys and frets
 src/core/              theory/ (pure music rules), i18n/, audio/, state/ (small stores, saving, backup), hotkeys.ts
-src/ui/                Button, Card, Choice, Dialog, Page (scrolls), Panel, Row
+src/ui/                Button, Card, Choice, Dialog, Page (scrolls), Panel, Row, WordHelp
 ```
 Imports go down only: course, practice, songs, explore → step → notation, instrument → core, ui.
 
 ## Adding things
 - **Lesson**: new file in `course/lessons/`, one line in the right stage of `catalog.ts`, after the lessons it builds on. Tests check every lesson by themselves.
+- **Word help**: mark a word in a step's title, text or explain as `[fifth](fifth)`, in both languages; pressing it shows its entry from `step/terms/` (`noteTerms`, `chordTerms`, `sheetTerms`), with `keys: 'C4 G4'` drawn on a small keyboard. Not in quiz answers (they are buttons) or lesson titles.
 - **Guitar wording**: `onGuitar` on a step replaces text that talks about piano keys. `instrument: 'guitar'` or `'piano'` on a lesson hides it on the other one.
 - **Song**: one entry in `songs/songs.ts`, public domain only. Melody in scale steps, chords in Roman numerals, so it works in every key.
 - **Language**: add it to `LOCALES` and `Translated` (`core/i18n/text.ts`); the compiler lists every missing text.

@@ -1,10 +1,11 @@
 import { describe, expect, it } from 'vitest'
+import { textIn, type Locale, type Text } from '@/core/i18n/text'
 import { parseMusic } from '@/core/theory/musicText'
 import { eighthsPerBeatOf, parseRhythm } from '@/core/theory/rhythm'
 import { spellScale } from '@/core/theory/scales'
 import { parsePedal, parseSheet } from '@/core/theory/scoreText'
 import { GUITAR_RANGE, PIANO_KEYS } from '@/features/instrument'
-import { stepFor, type Step } from '@/features/step'
+import { parseMarkedText, stepFor, type Step } from '@/features/step'
 import { locate } from '../courseNavigation'
 import { countSolved, markSolved, NEW_COURSE } from '../courseProgress'
 import { LESSONS, lessonsFor } from '../lessons/catalog'
@@ -41,6 +42,9 @@ const readMusic = (step: Step) => {
   const text = musicOf(step)
   return text === undefined ? [] : parseMusic(text)
 }
+const termIdsIn = (locale: Locale, text: Text) =>
+  parseMarkedText(textIn(locale, text)).flatMap((part) => (typeof part === 'string' ? [] : [part.termId])).sort()
+const sentencesOf = (step: Step) => [step.title, step.text, 'explain' in step ? step.explain : undefined].filter((text) => text !== undefined)
 
 // These run for every lesson, so a new lesson file is checked without writing a test.
 describe('lesson content', () => {
@@ -58,6 +62,15 @@ describe('lesson content', () => {
     if (step.kind === 'learn' && step.fingers) expect(step.fingers.split(' ')).toHaveLength(new Set(music.flat().map(({ midi }) => midi)).size)
     if (step.kind === 'quiz') expect(step.others).not.toContain(step.answer)
     if (step.kind === 'rhythm' || step.kind === 'tap') expect(barTotals(step.rhythm)).toEqual(barTotals(step.rhythm).map(() => step.beatsPerBar * eighthsPerBeatOf(step)))
+  })
+})
+
+describe('marked words', () => {
+  it.each(steps)('$name marks the same terms in both languages, never inside an answer', ({ step }) => {
+    const sentences = [step, stepFor('guitar', step)].flatMap(sentencesOf)
+    sentences.forEach((text) => expect(termIdsIn('vi', text)).toEqual(termIdsIn('en', text)))
+    const choices = step.kind === 'quiz' ? [step.answer, ...step.others] : []
+    expect(choices.flatMap((text) => termIdsIn('en', text))).toEqual([])
   })
 })
 

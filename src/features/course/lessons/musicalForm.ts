@@ -13,8 +13,8 @@ export const musicalForm: Lesson = {
       kind: 'score',
       title: { en: 'A period: question, then answer', vi: 'Câu đôi: câu hỏi, rồi câu trả lời' },
       text: {
-        en: 'A phrase is a musical sentence, often four bars. The first one here stops on D, unfinished. The second starts the same but ends at home on C.',
-        vi: 'Câu nhạc giống một câu nói, thường dài bốn ô nhịp. Câu đầu ở đây dừng ở D, chưa xong. Câu sau bắt đầu giống hệt nhưng kết về nhà ở C.',
+        en: 'A phrase is a musical sentence, often four [bars](bar). The first one here stops on D, unfinished. The second starts the same but ends at [home](homeNote) on C.',
+        vi: 'Câu nhạc giống một câu nói, thường dài bốn [ô nhịp](bar). Câu đầu ở đây dừng ở D, chưa xong. Câu sau bắt đầu giống hệt nhưng kết về [nhà](homeNote) ở C.',
       },
       score: { right: `${QUESTION} | ${ANSWER}`, beatsPerBar: 4 },
       bpm: 120,
@@ -72,8 +72,8 @@ export const musicalForm: Lesson = {
         { en: 'The recapitulation, at the end', vi: 'Phần tái hiện, ở cuối' },
       ],
       explain: {
-        en: 'The exposition moves from the home key to a second one. The development wanders. The recapitulation plays both themes at home.',
-        vi: 'Phần trình bày đi từ giọng chủ sang giọng thứ hai. Phần phát triển đi lang thang. Phần tái hiện chơi cả hai chủ đề ở giọng chủ.',
+        en: 'The exposition moves from the home [key](musicKey) to a second one. The development wanders. The recapitulation plays both themes at home.',
+        vi: 'Phần trình bày đi từ [giọng](musicKey) chủ sang giọng thứ hai. Phần phát triển đi lang thang. Phần tái hiện chơi cả hai chủ đề ở giọng chủ.',
       },
     },
     {
@@ -85,7 +85,7 @@ export const musicalForm: Lesson = {
         { en: 'An intro', vi: 'Intro (dạo đầu)' },
         { en: 'A third verse', vi: 'Verse thứ ba' },
       ],
-      explain: { en: 'The bridge brings new chords once, so the last chorus feels fresh. Older songs often use A A B A.', vi: 'Bridge đưa hợp âm mới vào một lần, để điệp khúc cuối nghe tươi mới. Các bài cũ hơn thường dùng A A B A.' },
+      explain: { en: 'The bridge brings new [chords](chord) once, so the last chorus feels fresh. Older songs often use A A B A.', vi: 'Bridge đưa [hợp âm](chord) mới vào một lần, để điệp khúc cuối nghe tươi mới. Các bài cũ hơn thường dùng A A B A.' },
     },
   ],
 }

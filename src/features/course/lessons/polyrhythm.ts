@@ -9,8 +9,8 @@ export const polyrhythm: Lesson = {
       kind: 'score',
       title: { en: '3 against 2', vi: '3 đấu 2' },
       text: {
-        en: 'The right hand plays three even notes while the left plays two. They meet only on the beat. The order is: together, right, left, right.',
-        vi: 'Tay phải chơi ba nốt đều trong khi tay trái chơi hai nốt. Chúng chỉ gặp nhau ở đầu phách. Thứ tự là: cùng lúc, phải, trái, phải.',
+        en: 'The right hand plays three even notes while the left plays two. They meet only on the [beat](beat). The order is: together, right, left, right.',
+        vi: 'Tay phải chơi ba nốt đều trong khi tay trái chơi hai nốt. Chúng chỉ gặp nhau ở đầu [phách](beat). Thứ tự là: cùng lúc, phải, trái, phải.',
       },
       score: { right: 'G4:t A4:t B4:t C5:2 G4:t A4:t B4:t C5:2', left: 'C3:1 E3:1 G3:2 C3:1 E3:1 G3:2', beatsPerBar: 4 },
       bpm: 50,
@@ -19,7 +19,7 @@ export const polyrhythm: Lesson = {
       id: 'tap-three-against-two',
       kind: 'tap',
       title: { en: 'Tap 3 against 2 clicks', vi: 'Gõ 3 đấu với 2 tiếng gõ nhịp' },
-      text: { en: 'Each bar has two clicks. Fit three even taps into it.', vi: 'Mỗi ô có hai tiếng gõ nhịp. Hãy chia đều ba lần gõ vào đó.' },
+      text: { en: 'Each [bar](bar) has two clicks. Fit three even taps into it.', vi: 'Mỗi [ô](bar) có hai tiếng gõ nhịp. Hãy chia đều ba lần gõ vào đó.' },
       rhythm: '2 2 2 | 2 2 2 | 6',
       beatsPerBar: 2,
       eighthsPerBeat: 3,
@@ -34,8 +34,8 @@ export const polyrhythm: Lesson = {
       kind: 'score',
       title: { en: '4 against 3', vi: '4 đấu 3' },
       text: {
-        en: 'Four even notes above, three beats below, meeting only on beat 1. Chopin wrote études on patterns like this.',
-        vi: 'Bốn nốt đều ở trên, ba phách ở dưới, chỉ gặp nhau ở phách 1. Chopin viết cả những bài étude dựa trên mẫu như vậy.',
+        en: 'Four even notes above, three [beats](beat) below, meeting only on beat 1. Chopin wrote études on patterns like this.',
+        vi: 'Bốn nốt đều ở trên, ba [phách](beat) ở dưới, chỉ gặp nhau ở phách 1. Chopin viết cả những bài étude dựa trên mẫu như vậy.',
       },
       score: {
         right: 'E5:1.5 D5:1.5 C5:1.5 B4:1.5 | E5:1.5 D5:1.5 C5:1.5 B4:1.5 | C5:6',
@@ -55,7 +55,7 @@ export const polyrhythm: Lesson = {
       rhythm: '1.5 1.5 1.5 1.5 | 1.5 1.5 1.5 1.5 | 6',
       beatsPerBar: 3,
       bpm: 60,
-      explain: { en: '4 × ¾ of a beat = 3 beats.', vi: '4 × ¾ phách = 3 phách.' },
+      explain: { en: '4 × ¾ of a [beat](beat) = 3 beats.', vi: '4 × ¾ [phách](beat) = 3 phách.' },
     },
     {
       id: 'when-do-they-meet',

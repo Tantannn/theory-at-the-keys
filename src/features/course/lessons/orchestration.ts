@@ -50,8 +50,8 @@ export const orchestration: Lesson = {
       kind: 'learn',
       title: { en: 'Some instruments read one note and sound another', vi: 'Có nhạc cụ đọc nốt này nhưng vang nốt khác' },
       text: {
-        en: 'A trumpet or clarinet in B♭ reads C and you hear B♭, a whole step lower. So write its part a whole step higher. Guitar shifts too: it sounds an octave lower than written.',
-        vi: 'Trumpet hoặc clarinet giọng B♭ đọc C thì vang lên B♭, thấp hơn một cung. Vì vậy phải viết bè của nó cao hơn một cung. Guitar cũng dịch như vậy: tiếng thấp hơn nốt viết một quãng 8.',
+        en: 'A trumpet or clarinet in B♭ reads C and you hear B♭, a [whole step](wholeStep) lower. So write its part a whole step higher. Guitar shifts too: it sounds an [octave](octave) lower than written.',
+        vi: 'Trumpet hoặc clarinet giọng B♭ đọc C thì vang lên B♭, thấp hơn [một cung](wholeStep). Vì vậy phải viết bè của nó cao hơn một cung. Guitar cũng dịch như vậy: tiếng thấp hơn nốt viết một [quãng 8](octave).',
       },
       music: 'C5 Bb4',
       tempoMs: 900,
@@ -60,7 +60,7 @@ export const orchestration: Lesson = {
       id: 'what-does-the-trumpet-sound',
       kind: 'play',
       title: { en: 'A B♭ trumpet reads E. Play the note you hear', vi: 'Trumpet giọng B♭ đọc E. Chơi nốt bạn nghe thấy' },
-      text: { en: 'It sounds a whole step lower.', vi: 'Nó vang thấp hơn một cung.' },
+      text: { en: 'It sounds a [whole step](wholeStep) lower.', vi: 'Nó vang thấp hơn [một cung](wholeStep).' },
       want: 'D5',
       explain: { en: 'E on paper, D in the air.', vi: 'Trên giấy là E, vang lên là D.' },
     },
@@ -69,8 +69,8 @@ export const orchestration: Lesson = {
       kind: 'score',
       title: { en: 'Texture: how many layers at once', vi: 'Kết cấu: bao nhiêu lớp cùng lúc' },
       text: {
-        en: 'First a tune alone (monophony), then the tune over chords (homophony). Several equal tunes, as in counterpoint, are polyphony. Changing texture keeps a long piece alive.',
-        vi: 'Đầu tiên là giai điệu một mình (đơn âm), rồi giai điệu trên nền hợp âm (chủ điệu). Nhiều giai điệu ngang nhau, như đối âm, là phức điệu. Đổi kết cấu giúp một bài dài luôn sống động.',
+        en: 'First a tune alone (monophony), then the tune over [chords](chord) (homophony). Several equal tunes, as in counterpoint, are polyphony. Changing texture keeps a long piece alive.',
+        vi: 'Đầu tiên là giai điệu một mình (đơn âm), rồi giai điệu trên nền [hợp âm](chord) (chủ điệu). Nhiều giai điệu ngang nhau, như đối âm, là phức điệu. Đổi kết cấu giúp một bài dài luôn sống động.',
       },
       score: {
         right: 'E4:2 G4:2 A4:2 G4:2 | E4:2 D4:2 C4:4 | E4:2 G4:2 A4:2 G4:2 | E4:2 D4:2 C4:4',
@@ -84,8 +84,8 @@ export const orchestration: Lesson = {
       kind: 'learn',
       title: { en: 'Wide below, close above', vi: 'Thấp thì thưa, cao thì dày' },
       text: {
-        en: 'Close notes sound muddy when they are low. First C major packed at the bottom, then spread out. Copy the second one when you arrange.',
-        vi: 'Các nốt sát nhau ở âm vực thấp nghe đục. Đầu tiên là C trưởng dồn ở dưới, sau đó là trải rộng. Khi phối khí, hãy làm như cách thứ hai.',
+        en: 'Close notes sound muddy when they are low. First C [major](major) packed at the bottom, then spread out. Copy the second one when you arrange.',
+        vi: 'Các nốt sát nhau ở âm vực thấp nghe đục. Đầu tiên là C [trưởng](major) dồn ở dưới, sau đó là trải rộng. Khi phối khí, hãy làm như cách thứ hai.',
       },
       music: 'C3+E3+G3 C3+G3+E4+C5',
       home: 'C',

@@ -9,6 +9,7 @@ import { ScoreTask } from './score/ScoreTask'
 import { LearnTask } from './tasks/LearnTask'
 import { PlayTask } from './tasks/PlayTask'
 import { QuizTask } from './tasks/QuizTask'
+import { MarkedText } from './terms/MarkedText'
 import type { Step } from './types'
 
 interface SolvableStep {
@@ -70,9 +71,13 @@ export const StepView = ({ step, onSolved, header, focusTitle, actions }: StepVi
       <Card className="flex min-h-0 animate-rise flex-col">
         <div className="flex min-h-0 flex-col gap-3 p-4 sm:px-6 sm:pb-3 roomy:[scrollbar-gutter:stable] roomy:overflow-y-auto">
           <h2 ref={titleRef} tabIndex={-1} className="text-[clamp(22px,2.6vw,29px)] outline-none">
-            {t(step.title)}
+            <MarkedText text={t(step.title)} />
           </h2>
-          {step.text && <p className="max-w-[64ch] text-ink/85">{t(step.text)}</p>}
+          {step.text && (
+            <p className="max-w-[64ch] text-ink/85">
+              <MarkedText text={t(step.text)} />
+            </p>
+          )}
           <StepPictureView step={step} nowIndex={nowIndex} />
           <StepTask step={step} onSolved={celebrate} nowIndex={nowIndex} onNow={setNowIndex} />
         </div>
