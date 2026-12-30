@@ -10,7 +10,7 @@ export const threeMinors: Lesson = {
       title: { en: '[Natural minor](naturalMinor): the plain one', vi: '[Thứ tự nhiên](naturalMinor): loại cơ bản' },
       text: {
         en: 'All three kinds share the first five notes. Only the sixth and seventh change. Here both are low: F and G.',
-        vi: 'Cả ba loại có chung năm nốt đầu. Chỉ bậc sáu và bậc bảy thay đổi. Ở đây cả hai đều thấp: F và G.',
+        vi: 'Cả ba loại có chung năm nốt đầu. Chỉ bậc 6 và bậc 7 thay đổi. Ở đây cả hai đều thấp: F và G.',
       },
       music: 'A3 B3 C4 D4 E4 F4 G4 A4',
       home: 'A',
@@ -19,7 +19,7 @@ export const threeMinors: Lesson = {
     {
       id: 'harmonic-minor-raises-the-seventh',
       kind: 'learn',
-      title: { en: '[Harmonic minor](harmonicMinor): raise the [seventh](seventh)', vi: '[Thứ hòa thanh](harmonicMinor): nâng [bậc bảy](seventh)' },
+      title: { en: '[Harmonic minor](harmonicMinor): raise the [seventh](seventh)', vi: '[Thứ hòa thanh](harmonicMinor): nâng [bậc 7](seventh)' },
       text: {
         en: 'G♯ sits a [half step](halfStep) below A and pulls up to it. The [V](romanNumeral) [chord](chord) turns [major](major) and pulls harder too. The price is a wide jump of 3 half steps, F to G♯. That jump is its special color.',
         vi: 'G♯ thấp hơn A [nửa cung](halfStep) nên bị hút lên A. [Hợp âm](chord) [V](romanNumeral) cũng thành [trưởng](major) và hút mạnh hơn. Đổi lại có một bước rộng 3 nửa cung, từ F đến G♯. Bước rộng đó là màu sắc riêng của gam này.',
@@ -40,7 +40,7 @@ export const threeMinors: Lesson = {
     {
       id: 'melodic-minor-raises-both',
       kind: 'learn',
-      title: { en: '[Melodic minor](melodicMinor): raise the sixth too', vi: '[Thứ giai điệu](melodicMinor): nâng cả bậc sáu' },
+      title: { en: '[Melodic minor](melodicMinor): raise the sixth too', vi: '[Thứ giai điệu](melodicMinor): nâng cả bậc 6' },
       text: {
         en: 'F♯ closes the wide gap, so a tune can climb smoothly to A.',
         vi: 'F♯ lấp khoảng rộng đó, nên giai điệu đi lên A thật mượt.',
@@ -65,7 +65,7 @@ export const threeMinors: Lesson = {
       id: 'play-a-harmonic-minor',
       kind: 'play',
       title: { en: 'Play A [harmonic minor](harmonicMinor), going up', vi: 'Chơi gam A [thứ hòa thanh](harmonicMinor) đi lên' },
-      text: { en: 'A [minor](minor) with only the [seventh](seventh) raised.', vi: 'Gam A [thứ](minor), chỉ nâng [bậc bảy](seventh).' },
+      text: { en: 'A [minor](minor) with only the [seventh](seventh) raised.', vi: 'Gam A [thứ](minor), chỉ nâng [bậc 7](seventh).' },
       want: 'A3 B3 C4 D4 E4 F4 G#4 A4',
       home: 'A',
       explain: { en: 'F to G♯ is the wide step.', vi: 'F đến G♯ là bước rộng.' },
@@ -74,10 +74,10 @@ export const threeMinors: Lesson = {
       id: 'play-a-melodic-minor',
       kind: 'play',
       title: { en: 'Play A [melodic minor](melodicMinor), going up', vi: 'Chơi gam A [thứ giai điệu](melodicMinor) đi lên' },
-      text: { en: 'Raise the sixth and the seventh.', vi: 'Nâng bậc sáu và bậc bảy.' },
+      text: { en: 'Raise the sixth and the seventh.', vi: 'Nâng bậc 6 và bậc 7.' },
       want: 'A3 B3 C4 D4 E4 F#4 G#4 A4',
       home: 'A',
-      explain: { en: 'Only the [third](third), C, still says [minor](minor).', vi: 'Chỉ còn [bậc ba](third), C, cho biết đây là [thứ](minor).' },
+      explain: { en: 'Only the [third](third), C, still says [minor](minor).', vi: 'Chỉ còn [bậc 3](third), C, cho biết đây là [thứ](minor).' },
     },
     {
       id: 'which-minor-is-this',

@@ -14,7 +14,7 @@ export const pentatonicBlues: Lesson = {
       title: { en: '[Major](major) pentatonic: five notes that rarely clash', vi: 'Ngũ cung [trưởng](major): năm nốt hiếm khi chỏi nhau' },
       text: {
         en: 'Leave out the fourth and seventh of the [major scale](majorScale). No [half steps](halfStep) are left, so almost any order sounds good. Folk music all over the world uses it.',
-        vi: 'Bỏ bậc bốn và bậc bảy khỏi [gam trưởng](majorScale). Không còn khoảng [nửa cung](halfStep) nào, nên chơi theo thứ tự nào hầu như cũng êm tai. Dân ca khắp thế giới dùng gam này, trong đó có dân ca Việt Nam.',
+        vi: 'Bỏ bậc 4 và bậc 7 khỏi [gam trưởng](majorScale). Không còn khoảng [nửa cung](halfStep) nào, nên chơi theo thứ tự nào hầu như cũng êm tai. Dân ca khắp thế giới dùng gam này, trong đó có dân ca Việt Nam.',
       },
       music: 'C4 D4 E4 G4 A4 C5',
       home: 'C',
@@ -36,7 +36,7 @@ export const pentatonicBlues: Lesson = {
       id: 'play-a-minor-pentatonic',
       kind: 'play',
       title: { en: 'Play A [minor](minor) pentatonic, going up', vi: 'Chơi gam ngũ cung A [thứ](minor) đi lên' },
-      text: { en: 'A minor without its second and sixth notes.', vi: 'Gam A thứ, bỏ bậc hai và bậc sáu.' },
+      text: { en: 'A minor without its second and sixth notes.', vi: 'Gam A thứ, bỏ bậc 2 và bậc 6.' },
       want: 'A3 C4 D4 E4 G4 A4',
       home: 'A',
       explain: 'A C D E G A.',

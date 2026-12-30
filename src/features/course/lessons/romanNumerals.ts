@@ -10,7 +10,7 @@ export const romanNumerals: Lesson = {
       title: { en: 'The number says where the [chord](chord) starts', vi: 'Con số cho biết [hợp âm](chord) bắt đầu từ đâu' },
       text: {
         en: '[V](romanNumeral) is 5. In C [major](major), count C D E F G: the fifth note is G. So V is the chord built on G: G B D.',
-        vi: '[V](romanNumeral) là số 5. Trong giọng C [trưởng](major), đếm C D E F G: nốt thứ năm là G. Vậy V là hợp âm dựng trên G: G B D.',
+        vi: '[V](romanNumeral) là số 5. Trong giọng C [trưởng](major), đếm C D E F G: nốt thứ năm, tức bậc 5, là G. Vậy V là hợp âm dựng trên G: G B D.',
       },
       music: 'C4 D4 E4 F4 G4 G4+B4+D5',
       home: 'C',
@@ -31,10 +31,10 @@ export const romanNumerals: Lesson = {
       id: 'what-does-vi-tell-you',
       kind: 'quiz',
       title: { en: 'What does vi tell you?', vi: 'vi cho bạn biết điều gì?' },
-      answer: { en: 'A minor chord on the 6th note', vi: 'Hợp âm thứ trên nốt thứ 6' },
+      answer: { en: 'A minor chord on the 6th note', vi: 'Hợp âm thứ trên bậc 6' },
       others: [
-        { en: 'A major chord on the 6th note', vi: 'Hợp âm trưởng trên nốt thứ 6' },
-        { en: 'A minor chord on the 4th note', vi: 'Hợp âm thứ trên nốt thứ 4' },
+        { en: 'A major chord on the 6th note', vi: 'Hợp âm trưởng trên bậc 6' },
+        { en: 'A minor chord on the 4th note', vi: 'Hợp âm thứ trên bậc 4' },
       ],
       explain: { en: 'V is 5 and one more makes 6. Small letters mean [minor](minor).', vi: 'V là 5, thêm một là 6. Chữ thường nghĩa là [thứ](minor).' },
     },
@@ -98,7 +98,7 @@ export const romanNumerals: Lesson = {
       others: [{ en: 'A major', vi: 'A trưởng' }, { en: 'B minor', vi: 'B thứ' }],
       explain: {
         en: 'The second note of G major is A, and ii is always [minor](minor).',
-        vi: 'Nốt thứ hai của gam G trưởng là A, và ii luôn là [thứ](minor).',
+        vi: 'Bậc 2 của gam G trưởng là A, và ii luôn là [thứ](minor).',
       },
     },
     {
@@ -124,7 +124,7 @@ export const romanNumerals: Lesson = {
       id: 'play-vi-in-c-major',
       kind: 'play',
       title: { en: 'Play [vi](romanNumeral) in the [key](musicKey) of C [major](major)', vi: 'Chơi hợp âm [vi](romanNumeral) của [giọng](musicKey) C [trưởng](major)' },
-      text: { en: 'Find the sixth note, then build a [chord](chord) from C major notes.', vi: 'Tìm nốt thứ sáu, rồi dựng [hợp âm](chord) bằng các nốt của C trưởng.' },
+      text: { en: 'Find the sixth note, then build a [chord](chord) from C major notes.', vi: 'Tìm bậc 6, rồi dựng [hợp âm](chord) bằng các nốt của C trưởng.' },
       want: 'A4+C5+E5',
       home: 'C',
       explain: { en: 'vi is A [minor](minor): A C E.', vi: 'vi là A [thứ](minor): A C E.' },

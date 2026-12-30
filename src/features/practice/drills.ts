@@ -219,7 +219,7 @@ const hearProgression = (): TaskStep => {
   return {
     id: 'hear-progression',
     kind: 'quiz',
-    title: { en: 'Which chords do you hear?', vi: 'Bạn nghe thấy vòng hợp âm nào?' },
+    title: { en: 'Which chords do you hear?', vi: 'Bạn nghe thấy tiến trình hợp âm nào?' },
     text: { en: 'Follow the lowest notes, and listen for the moment it gets home.', vi: 'Nghe theo các nốt thấp nhất, và để ý lúc nào thì về đến hợp âm chủ.' },
     ear: voiceProgression(chords).map(formatChord).join(' '),
     answer,
@@ -239,5 +239,5 @@ export const DRILLS: readonly Drill[] = [
   { id: 'ear-chord', title: { en: 'Hear major or minor', vi: 'Nghe trưởng hay thứ' }, makeQuestion: hearQuality },
   { id: 'ear-interval', title: { en: 'Hear an interval', vi: 'Nghe quãng' }, makeQuestion: hearInterval },
   { id: 'ear-color', title: { en: 'Hear chord types', vi: 'Nghe loại hợp âm' }, makeQuestion: hearColor },
-  { id: 'ear-progression', title: { en: 'Hear a progression', vi: 'Nghe vòng hợp âm' }, makeQuestion: hearProgression },
+  { id: 'ear-progression', title: { en: 'Hear a progression', vi: 'Nghe tiến trình hợp âm' }, makeQuestion: hearProgression },
 ]

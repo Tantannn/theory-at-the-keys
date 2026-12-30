@@ -34,7 +34,7 @@ export const intervalQuality: Lesson = {
       title: { en: 'Stretch or shrink a [perfect](perfectInterval) one: [augmented](augmented) or [diminished](diminished)', vi: 'Nới hoặc thu [quãng đúng](perfectInterval): thành [tăng](augmented) hoặc [giảm](diminished)' },
       text: {
         en: 'F to B is an augmented [fourth](fourth). B to F is a diminished [fifth](fifth). Both are 6 [half steps](halfStep), half an [octave](octave), and sound restless. This distance is the [tritone](tritone).',
-        vi: 'F đến B là [quãng 4](fourth) tăng. B đến F là [quãng 5](fifth) giảm. Cả hai đều 6 [nửa cung](halfStep), đúng nửa [quãng 8](octave), và nghe bất ổn. Khoảng cách này gọi là [tritone](tritone) (ba cung).',
+        vi: 'F đến B là [quãng 4](fourth) tăng. B đến F là [quãng 5](fifth) giảm. Cả hai đều 6 [nửa cung](halfStep), đúng nửa [quãng 8](octave), và nghe bất ổn. Khoảng cách này gọi là [tritone](tritone) (quãng ba cung).',
       },
       music: 'F4+B4 B3+F4',
       tempoMs: 1200,

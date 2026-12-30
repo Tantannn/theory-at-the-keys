@@ -87,7 +87,7 @@ export const NOTE_TERMS = {
     name: { en: 'Harmonic minor', vi: 'Thứ hòa thanh' },
     help: {
       en: 'Natural minor with the seventh note a half step higher, so it pulls home. A B C D E F G♯.',
-      vi: 'Gam thứ tự nhiên với bậc bảy nâng nửa cung để hút về nốt chủ. A B C D E F G♯.',
+      vi: 'Gam thứ tự nhiên với bậc 7 nâng nửa cung để hút về nốt chủ. A B C D E F G♯.',
     },
     keys: 'A3 B3 C4 D4 E4 F4 G#4 A4',
     home: 'A',
@@ -96,7 +96,7 @@ export const NOTE_TERMS = {
     name: { en: 'Melodic minor', vi: 'Thứ giai điệu' },
     help: {
       en: 'Natural minor with the sixth and seventh notes a half step higher. A B C D E F♯ G♯.',
-      vi: 'Gam thứ tự nhiên với bậc sáu và bậc bảy nâng nửa cung. A B C D E F♯ G♯.',
+      vi: 'Gam thứ tự nhiên với bậc 6 và bậc 7 nâng nửa cung. A B C D E F♯ G♯.',
     },
     keys: 'A3 B3 C4 D4 E4 F#4 G#4 A4',
     home: 'A',
@@ -105,7 +105,7 @@ export const NOTE_TERMS = {
     name: { en: 'Major', vi: 'Trưởng' },
     help: {
       en: 'The brighter sound. The third note is 4 half steps above the first: C to E.',
-      vi: 'Màu sắc sáng. Nốt thứ ba cao hơn nốt đầu 4 nửa cung: C đến E.',
+      vi: 'Màu sắc sáng. Bậc 3 cao hơn nốt đầu 4 nửa cung: C đến E.',
     },
     keys: 'C4 E4 G4',
     home: 'C',
@@ -114,7 +114,7 @@ export const NOTE_TERMS = {
     name: { en: 'Minor', vi: 'Thứ' },
     help: {
       en: 'The darker sound. The third note is 3 half steps above the first: C to E♭.',
-      vi: 'Màu sắc tối hơn. Nốt thứ ba cao hơn nốt đầu 3 nửa cung: C đến E♭.',
+      vi: 'Màu sắc tối hơn. Bậc 3 cao hơn nốt đầu 3 nửa cung: C đến E♭.',
     },
     keys: 'C4 Eb4 G4',
     home: 'C',
@@ -166,7 +166,7 @@ export const NOTE_TERMS = {
     name: { en: 'Third', vi: 'Quãng 3' },
     help: {
       en: 'Three letters, both ends included: C D E. In a chord, “the third” is the note this far above the root. It decides major or minor.',
-      vi: 'Ba chữ cái, tính cả hai đầu: C D E. Trong hợp âm, "nốt thứ ba" cao hơn nốt gốc chừng đó, và quyết định trưởng hay thứ.',
+      vi: 'Ba chữ cái, tính cả hai đầu: C D E. Trong hợp âm, "bậc 3" cao hơn nốt gốc chừng đó, và quyết định trưởng hay thứ.',
     },
     keys: 'C4 E4',
     home: 'C',
@@ -202,7 +202,7 @@ export const NOTE_TERMS = {
     name: { en: 'Fifth', vi: 'Quãng 5' },
     help: {
       en: 'Five letters, both ends included: C D E F G. A perfect fifth is 7 half steps. In a chord, “the fifth” is the note this far above the root.',
-      vi: 'Năm chữ cái, tính cả hai đầu: C D E F G. Quãng 5 đúng là 7 nửa cung. Trong hợp âm, "nốt thứ năm" cao hơn nốt gốc chừng đó.',
+      vi: 'Năm chữ cái, tính cả hai đầu: C D E F G. Quãng 5 đúng là 7 nửa cung. Trong hợp âm, "bậc 5" cao hơn nốt gốc chừng đó.',
     },
     keys: 'C4 G4',
     home: 'C',
@@ -220,16 +220,16 @@ export const NOTE_TERMS = {
     name: { en: 'Seventh', vi: 'Quãng 7' },
     help: {
       en: 'Seven letters, both ends included: C to B. In a chord, “the seventh” is the note this far above the root.',
-      vi: 'Bảy chữ cái, tính cả hai đầu: C đến B. Trong hợp âm, "nốt thứ bảy" cao hơn nốt gốc chừng đó.',
+      vi: 'Bảy chữ cái, tính cả hai đầu: C đến B. Trong hợp âm, "bậc 7" cao hơn nốt gốc chừng đó.',
     },
     keys: 'C4 B4',
     home: 'C',
   },
   ninth: {
-    name: { en: 'Ninth', vi: 'Nốt thứ chín' },
+    name: { en: 'Ninth', vi: 'Bậc 9' },
     help: {
       en: 'The second note of the scale, one octave higher. Above C it is D.',
-      vi: 'Nốt thứ hai của gam, cao hơn một quãng 8. Trên C thì đó là D.',
+      vi: 'Bậc 2 của gam, cao hơn một quãng 8. Trên C thì đó là D.',
     },
     keys: 'C4 D5',
     home: 'C',
@@ -253,7 +253,7 @@ export const NOTE_TERMS = {
     home: 'C',
   },
   tritone: {
-    name: { en: 'Tritone', vi: 'Tritone (ba cung)' },
+    name: { en: 'Tritone', vi: 'Tritone (quãng ba cung)' },
     help: {
       en: '6 half steps, exactly half an octave. Sounds restless. F to B.',
       vi: '6 nửa cung, đúng nửa quãng 8. Nghe bất an. F đến B.',

@@ -62,28 +62,28 @@ export const SHEET_TERMS = {
     name: { en: 'Quarter note', vi: 'Nốt đen' },
     help: {
       en: 'A filled head with a stem. Usually 1 beat.',
-      vi: 'Đầu nốt đặc, có đuôi. Thường dài 1 phách.',
+      vi: 'Đầu nốt đặc, có thân nốt. Thường dài 1 phách.',
     },
   },
   halfNote: {
     name: { en: 'Half note', vi: 'Nốt trắng' },
     help: {
       en: 'A hollow head with a stem. As long as two quarter notes.',
-      vi: 'Đầu nốt rỗng, có đuôi. Dài bằng hai nốt đen.',
+      vi: 'Đầu nốt rỗng, có thân nốt. Dài bằng hai nốt đen.',
     },
   },
   eighthNote: {
     name: { en: 'Eighth note', vi: 'Móc đơn' },
     help: {
       en: 'Half as long as a quarter note. It has one flag, or one beam joining it to the next.',
-      vi: 'Dài bằng nửa nốt đen. Có một móc, hoặc một gạch nối với nốt bên cạnh.',
+      vi: 'Dài bằng nửa nốt đen. Có một móc, hoặc một gạch nhóm với nốt bên cạnh.',
     },
   },
   sixteenthNote: {
     name: { en: 'Sixteenth note', vi: 'Móc kép' },
     help: {
       en: 'Half as long as an eighth note, so four fit in a beat. It has two flags or beams.',
-      vi: 'Dài bằng nửa móc đơn, nên bốn nốt vừa một phách. Có hai móc hoặc hai gạch nối.',
+      vi: 'Dài bằng nửa móc đơn, nên bốn nốt vừa một phách. Có hai móc hoặc hai gạch nhóm.',
     },
   },
   dotted: {
@@ -122,7 +122,7 @@ export const SHEET_TERMS = {
     },
   },
   staccato: {
-    name: { en: 'Staccato', vi: 'Staccato' },
+    name: { en: 'Staccato', vi: 'Staccato (ngắt tiếng)' },
     help: {
       en: 'Play the note short and let go at once. A dot above or below the head.',
       vi: 'Chơi nốt thật ngắn rồi nhả ngay. Dấu chấm ở trên hoặc dưới đầu nốt.',
@@ -136,7 +136,7 @@ export const SHEET_TERMS = {
     },
   },
   tie: {
-    name: { en: 'Tie', vi: 'Dấu nối' },
+    name: { en: 'Tie', vi: 'Dấu nối trường độ' },
     help: {
       en: 'A curve between two of the same note: play once and hold for both.',
       vi: 'Đường cong giữa hai nốt giống nhau: chơi một lần và giữ đủ cả hai.',

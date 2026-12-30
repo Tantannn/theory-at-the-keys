@@ -76,7 +76,7 @@ export const seventhChords: Lesson = {
       home: 'D',
       explain: {
         en: 'D F A C. Dm7, G7, C is the famous [ii V I](romanNumeral).',
-        vi: 'D F A C. Dm7, G7, C chính là vòng [ii V I](romanNumeral) nổi tiếng.',
+        vi: 'D F A C. Dm7, G7, C chính là tiến trình [ii V I](romanNumeral) nổi tiếng.',
       },
       onGuitar: {
         text: {

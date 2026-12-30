@@ -93,7 +93,7 @@ export const whyNotThisNumber = (key: Translated, roman: string, degree: number,
   const why = whyNotInChord(chord, midi)
   return {
     en: `${textIn('en', why)} ${roman} starts on note ${degree} of ${key.en}, so it is ${name.en}.`,
-    vi: `${textIn('vi', why)} ${roman} bắt đầu từ nốt thứ ${degree} của ${key.vi}, nên nó là ${name.vi}.`,
+    vi: `${textIn('vi', why)} ${roman} bắt đầu từ bậc ${degree} của ${key.vi}, nên nó là ${name.vi}.`,
   }
 }
 

@@ -81,7 +81,7 @@ export const minorKeyChords: Lesson = {
     {
       id: 'the-minor-loop',
       kind: 'learn',
-      title: { en: 'A [minor](minor) loop: Am F C G', vi: 'Vòng hợp âm giọng [thứ](minor): Am F C G' },
+      title: { en: 'A [minor](minor) loop: Am F C G', vi: 'Tiến trình hợp âm giọng [thứ](minor): Am F C G' },
       text: {
         en: '[i VI III VII](romanNumeral), common in dramatic pop. Look up each number in the A minor scale: 1 is A, 6 is F, 3 is C, 7 is G. These are the [chords](chord) of I V vi IV in C, starting from Am.',
         vi: '[i VI III VII](romanNumeral), hay gặp trong nhạc pop kịch tính. Tra từng số trong gam A thứ: 1 là A, 6 là F, 3 là C, 7 là G. Đây chính là các [hợp âm](chord) của I V vi IV ở giọng C, nhưng bắt đầu từ Am.',
@@ -95,7 +95,7 @@ export const minorKeyChords: Lesson = {
       title: { en: 'Play the [VI](romanNumeral) [chord](chord) in the [key](musicKey) of A [minor](minor)', vi: 'Chơi [hợp âm](chord) [VI](romanNumeral) của [giọng](musicKey) A [thứ](minor)' },
       text: {
         en: 'Find the sixth note of A minor. Capital letters mean [major](major).',
-        vi: 'Tìm nốt thứ sáu của gam A thứ. Chữ hoa nghĩa là [trưởng](major).',
+        vi: 'Tìm bậc 6 của gam A thứ. Chữ hoa nghĩa là [trưởng](major).',
       },
       want: 'F4+A4+C5',
       home: 'A',

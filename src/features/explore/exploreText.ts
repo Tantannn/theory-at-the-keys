@@ -9,9 +9,9 @@ export const EXPLORE_TEXT = {
   chordsInKey: { en: 'Chords in this key', vi: 'Các hợp âm trong giọng này' },
   minorFive: {
     en: 'V is shown as major, using the raised seventh note.',
-    vi: 'V được viết là hợp âm trưởng, dùng bậc bảy đã nâng.',
+    vi: 'V được viết là hợp âm trưởng, dùng bậc 7 đã nâng.',
   },
-  progressions: { en: 'Progressions to try', vi: 'Vòng hợp âm để thử' },
+  progressions: { en: 'Progressions to try', vi: 'Tiến trình hợp âm để thử' },
   whatChord: { en: 'What chord is this?', vi: 'Đây là hợp âm gì?' },
   clearNotes: { en: 'Clear notes', vi: 'Xóa các nốt' },
 } as const satisfies Record<string, Text>

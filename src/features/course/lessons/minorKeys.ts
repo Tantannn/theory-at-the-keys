@@ -49,7 +49,7 @@ export const minorKeys: Lesson = {
       title: { en: 'From C [major](major) to C [minor](minor)', vi: 'Từ C [trưởng](major) sang C [thứ](minor)' },
       text: {
         en: 'Keep the same [home](homeNote) and lower three notes by a [half step](halfStep): the [third](third), sixth and seventh. E, A and B become E♭, A♭ and B♭.',
-        vi: 'Giữ nguyên [nốt chủ](homeNote) và hạ ba nốt xuống [nửa cung](halfStep): [bậc ba](third), bậc sáu và bậc bảy. E, A, B thành E♭, A♭, B♭.',
+        vi: 'Giữ nguyên [nốt chủ](homeNote) và hạ ba nốt xuống [nửa cung](halfStep): [bậc 3](third), bậc 6 và bậc 7. E, A, B thành E♭, A♭, B♭.',
       },
       music: 'C4 D4 Eb4 F4 G4 Ab4 Bb4 C5',
       home: 'C',
@@ -59,7 +59,7 @@ export const minorKeys: Lesson = {
       id: 'play-c-minor-going-up',
       kind: 'play',
       title: { en: 'Now play C [minor](minor)', vi: 'Giờ chơi gam C [thứ](minor)' },
-      text: { en: 'C [major](major) with a lower [third](third), sixth and seventh.', vi: 'Gam C [trưởng](major) với [bậc ba](third), bậc sáu và bậc bảy hạ xuống.' },
+      text: { en: 'C [major](major) with a lower [third](third), sixth and seventh.', vi: 'Gam C [trưởng](major) với [bậc 3](third), bậc 6 và bậc 7 hạ xuống.' },
       want: 'C4 D4 Eb4 F4 G4 Ab4 Bb4 C5',
       home: 'C',
       explain: { en: 'Same [home](homeNote) as C major, darker sound.', vi: 'Cùng [nốt chủ](homeNote) với C trưởng, màu sắc tối hơn.' },
@@ -73,7 +73,7 @@ export const minorKeys: Lesson = {
       },
       text: {
         en: 'It starts on the sixth note of the [major scale](majorScale). C major and A minor share a [key signature](keySignature). They are called [relatives](relativeKeys).',
-        vi: 'Nó bắt đầu từ nốt thứ sáu của [gam trưởng](majorScale). C trưởng và A thứ có chung [hóa biểu](keySignature). Chúng được gọi là hai [giọng song song](relativeKeys).',
+        vi: 'Nó bắt đầu từ bậc 6 của [gam trưởng](majorScale). C trưởng và A thứ có chung [hóa biểu](keySignature). Chúng được gọi là hai [giọng song song](relativeKeys).',
       },
       music: 'C4+E4+G4 A3+C4+E4',
     },
@@ -87,7 +87,7 @@ export const minorKeys: Lesson = {
       text: { en: 'Count to the sixth note: G A B C D …', vi: 'Đếm đến nốt thứ sáu: G A B C D …' },
       answer: { en: 'E minor', vi: 'E thứ' },
       others: [{ en: 'D minor', vi: 'D thứ' }, { en: 'G minor', vi: 'G thứ' }],
-      explain: { en: 'The sixth note of G major is E.', vi: 'Nốt thứ sáu của gam G trưởng là E.' },
+      explain: { en: 'The sixth note of G major is E.', vi: 'Bậc 6 của gam G trưởng là E.' },
     },
   ],
 }

@@ -48,7 +48,7 @@ export const counterpoint: Lesson = {
       title: { en: 'Second species: two notes against one', vi: 'Loại hai: hai nốt đối một nốt' },
       text: {
         en: 'Now the upper line moves twice as fast. A clash may pass by on the weak half, but the strong [beat](beat) stays sweet. Later species use four notes, held notes, then a mix.',
-        vi: 'Giờ bè trên đi nhanh gấp đôi. Âm nghịch có thể lướt qua ở nửa phách yếu, nhưng [phách](beat) mạnh vẫn phải thuận. Các loại sau dùng bốn nốt, nốt ngân qua, rồi trộn tất cả.',
+        vi: 'Giờ bè trên đi nhanh gấp đôi. Âm nghịch có thể lướt qua ở nửa phách nhẹ, nhưng [phách](beat) mạnh vẫn phải thuận. Các loại sau dùng bốn nốt, nốt ngân qua, rồi trộn tất cả.',
       },
       score: { right: 'E4:4 G4:4 | F4:4 B4:4 | C5:8', left: 'C3:8 | D3:8 | C3:8', beatsPerBar: 4 },
       bpm: 100,
@@ -71,7 +71,7 @@ export const counterpoint: Lesson = {
     {
       id: 'which-interval-is-consonant',
       kind: 'quiz',
-      title: { en: 'The lower [voice](voice) sings C. Which note above it is safe on a strong [beat](beat)?', vi: '[Bè](voice) dưới hát C. Nốt nào phía trên an toàn ở [phách](beat) mạnh?' },
+      title: { en: 'The lower [voice](voice) sings C. Which note above it is safe on a strong [beat](beat)?', vi: '[Bè](voice) dưới hát nốt C. Nốt nào ở bè trên sẽ hòa hợp với nó khi vang lên ở [phách](beat) mạnh?' },
       answer: 'E',
       others: ['D', 'B'],
       explain: { en: 'C to E is a [third](third). D and B clash with C, so they only pass by.', vi: 'C đến E là [quãng 3](third). D và B chỏi với C nên chỉ được lướt qua.' },

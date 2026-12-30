@@ -55,7 +55,7 @@ export const SONGS: readonly Song[] = [
   },
   {
     id: 'four-chord-loop',
-    title: { en: 'Four-chord pop loop', vi: 'Vòng bốn hợp âm nhạc pop' },
+    title: { en: 'Four-chord pop loop', vi: 'Tiến trình bốn hợp âm nhạc pop' },
     source: { en: 'Written for this app', vi: 'Viết riêng cho ứng dụng này' },
     beatsPerBar: 4,
     bpm: 96,

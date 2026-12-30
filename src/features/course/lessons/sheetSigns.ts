@@ -23,10 +23,10 @@ export const sheetSigns: Lesson = {
     {
       id: 'sixteenths-split-the-beat-in-four',
       kind: 'rhythm',
-      title: { en: 'Two beams: four notes in a [beat](beat)', vi: 'Hai gạch nối: bốn nốt trong một [phách](beat)' },
+      title: { en: 'Two beams: four notes in a [beat](beat)', vi: 'Hai gạch nhóm: bốn nốt trong một [phách](beat)' },
       text: {
         en: 'Each extra beam or flag cuts the length in half. A [sixteenth](sixteenthNote) has two. Count "1 e and a".',
-        vi: 'Mỗi gạch nối hoặc móc thêm vào làm độ dài giảm một nửa. [Móc kép](sixteenthNote) có hai. Đếm đều bốn tiếng trong một phách.',
+        vi: 'Mỗi gạch nhóm hoặc móc thêm vào làm độ dài giảm một nửa. [Móc kép](sixteenthNote) có hai. Đếm đều bốn tiếng trong một phách.',
       },
       picture: { kind: 'noteValues', lengths: [0.5, 1, 2] },
       rhythm: '2 0.5 0.5 0.5 0.5 1 1 2 | 0.5 0.5 0.5 0.5 2 4',
@@ -36,7 +36,7 @@ export const sheetSigns: Lesson = {
     {
       id: 'long-short-pairs',
       kind: 'rhythm',
-      title: { en: 'A dot and a short second beam: long, short', vi: 'Dấu chấm và gạch nối ngắn: dài, ngắn' },
+      title: { en: 'A dot and a short second beam: long, short', vi: 'Dấu chấm và gạch nhóm ngắn: dài, ngắn' },
       text: {
         en: 'A [dotted](dotted) [eighth](eighthNote) takes ¾ of the [beat](beat) and a [sixteenth](sixteenthNote) takes the last ¼. It sounds like skipping: looong-short, looong-short.',
         vi: '[Móc đơn](eighthNote) [chấm dôi](dotted) chiếm ¾ [phách](beat), [móc kép](sixteenthNote) chiếm ¼ còn lại. Nghe như nhảy chân sáo: dàiii-ngắn, dàiii-ngắn.',
@@ -59,7 +59,7 @@ export const sheetSigns: Lesson = {
     {
       id: 'triplets',
       kind: 'score',
-      title: { en: 'A 3 over the beam: three even notes in a [beat](beat)', vi: 'Số 3 trên gạch nối: ba nốt đều nhau trong một [phách](beat)' },
+      title: { en: 'A 3 over the beam: three even notes in a [beat](beat)', vi: 'Số 3 trên gạch nhóm: ba nốt đều nhau trong một [phách](beat)' },
       text: {
         en: 'That is a [triplet](triplet). Say "tri-po-let" on each beat, all three the same length.',
         vi: 'Đó là [chùm ba](triplet). Chia một phách thành ba phần bằng nhau.',
@@ -72,7 +72,7 @@ export const sheetSigns: Lesson = {
       title: { en: 'A dot below or above means short', vi: 'Dấu chấm ở trên hoặc dưới nghĩa là chơi ngắn' },
       text: {
         en: '[Staccato](staccato): let go at once, like a hot key. The [beat](beat) does not get faster. The > sign is an accent: play that note louder.',
-        vi: '[Staccato](staccato) (nảy): nhả ra ngay như chạm phím nóng. [Phách](beat) vẫn giữ nguyên tốc độ. Dấu > là dấu nhấn: chơi nốt đó mạnh hơn.',
+        vi: '[Staccato](staccato) (ngắt tiếng): nhả ra ngay như chạm phím nóng. [Phách](beat) vẫn giữ nguyên tốc độ. Dấu > là dấu nhấn: chơi nốt đó mạnh hơn.',
       },
       score: { right: 'C4:2s D4:2s E4:2s F4:2s | G4:4a E4:4', beatsPerBar: 4 },
     },
@@ -135,7 +135,7 @@ export const sheetSigns: Lesson = {
       title: { en: 'Now read them all at once', vi: 'Giờ đọc tất cả cùng lúc' },
       text: {
         en: 'Right hand: long-short pairs, then a [half note](halfNote). Left hand: a [rest](rest), then short staccato steps going up. Learn each hand alone first, then line them up [beat](beat) by beat.',
-        vi: 'Tay phải: các cặp dài-ngắn rồi một [nốt trắng](halfNote). Tay trái: [dấu lặng](rest), rồi các nốt nảy đi lên. Tập riêng từng tay trước, rồi ghép theo từng [phách](beat).',
+        vi: 'Tay phải: các cặp dài-ngắn rồi một [nốt trắng](halfNote). Tay trái: [dấu lặng](rest), rồi các nốt ngắt tiếng đi lên. Tập riêng từng tay trước, rồi ghép theo từng [phách](beat).',
       },
       score: {
         right: 'G5:1.5 F5:0.5 E5:1.5 G5:0.5 F5:1.5 E5:0.5 D5:1.5 F5:0.5 | E5:4 C5:4',

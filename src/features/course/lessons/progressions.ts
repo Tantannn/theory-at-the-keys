@@ -34,7 +34,7 @@ export const progressions: Lesson = {
       title: { en: 'Four [chords](chord), thousands of songs', vi: 'Bốn [hợp âm](chord), hàng nghìn bài hát' },
       text: {
         en: '[I V vi IV](romanNumeral). In C that is C, G, Am, F. You have probably played it already.',
-        vi: '[I V vi IV](romanNumeral). Ở giọng C là C, G, Am, F. Rất có thể bạn đã chơi vòng này rồi.',
+        vi: '[I V vi IV](romanNumeral). Ở giọng C là C, G, Am, F. Rất có thể bạn đã chơi tiến trình này rồi.',
       },
       music: 'C4+E4+G4 G4+B4+D5 A4+C5+E5 F4+A4+C5',
       home: 'C',

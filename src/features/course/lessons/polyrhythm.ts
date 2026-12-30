@@ -2,7 +2,7 @@ import type { Lesson } from '../types'
 
 export const polyrhythm: Lesson = {
   id: 'polyrhythm',
-  title: { en: 'Polyrhythm: two pulses at once', vi: 'Đa tiết tấu: hai nhịp đập cùng lúc' },
+  title: { en: 'Polyrhythm: two pulses at once', vi: 'Đa tiết tấu: hai mạch phách cùng lúc' },
   steps: [
     {
       id: 'three-against-two',

@@ -19,7 +19,7 @@ export const QUALITIES = {
   seventh: { halfSteps: [0, 4, 7, 10], letterSteps: [0, 2, 4, 6], label: { en: 'seventh', vi: 'bảy' }, suffix: '7' },
   majorSeventh: { halfSteps: [0, 4, 7, 11], letterSteps: [0, 2, 4, 6], label: { en: 'major seventh', vi: 'trưởng bảy' }, suffix: 'maj7' },
   minorSeventh: { halfSteps: [0, 3, 7, 10], letterSteps: [0, 2, 4, 6], label: { en: 'minor seventh', vi: 'thứ bảy' }, suffix: 'm7' },
-  halfDiminished: { halfSteps: [0, 3, 6, 10], letterSteps: [0, 2, 4, 6], label: { en: 'half-diminished seventh', vi: 'nửa giảm bảy' }, suffix: 'm7♭5' },
+  halfDiminished: { halfSteps: [0, 3, 6, 10], letterSteps: [0, 2, 4, 6], label: { en: 'half-diminished seventh', vi: 'bán giảm bảy' }, suffix: 'm7♭5' },
   diminishedSeventh: { halfSteps: [0, 3, 6, 9], letterSteps: [0, 2, 4, 6], label: { en: 'diminished seventh', vi: 'giảm bảy' }, suffix: '°7' },
   suspendedFourth: { halfSteps: [0, 5, 7], letterSteps: [0, 3, 4], label: { en: 'suspended fourth', vi: 'sus4 (treo quãng 4)' }, suffix: 'sus4' },
   suspendedSecond: { halfSteps: [0, 2, 7], letterSteps: [0, 1, 4], label: { en: 'suspended second', vi: 'sus2 (treo quãng 2)' }, suffix: 'sus2' },

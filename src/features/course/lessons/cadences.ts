@@ -7,7 +7,7 @@ const DECEPTIVE = { en: 'V to vi: a surprise', vi: 'V sang vi: bất ngờ' }
 
 export const cadences: Lesson = {
   id: 'cadences',
-  title: { en: 'Chord jobs and cadences', vi: 'Chức năng hợp âm và các kiểu kết' },
+  title: { en: 'Chord jobs and cadences', vi: 'Chức năng hợp âm và các kiểu kết câu' },
   steps: [
     {
       id: 'three-jobs',
@@ -35,7 +35,7 @@ export const cadences: Lesson = {
       title: { en: 'Two ways to arrive', vi: 'Hai cách về hợp âm chủ' },
       text: {
         en: 'A [cadence](cadence) is how a phrase ends. [V](romanNumeral) to I is the authentic cadence, the strongest ending. IV to I is the plagal cadence, the gentle “amen” of hymns.',
-        vi: '[Kết](cadence) (cadence) là cách một câu nhạc khép lại. [V](romanNumeral) về I là kết trọn, cách kết mạnh nhất. IV về I là kết biến cách, tiếng "amen" nhẹ nhàng của thánh ca.',
+        vi: '[Kết câu hòa âm](cadence) (cadence) là cách một câu nhạc khép lại. [V](romanNumeral) về I là kết trọn, cách kết mạnh nhất. IV về I là kết biến cách, tiếng "amen" nhẹ nhàng của thánh ca.',
       },
       music: 'G3+B3+D4 C4+E4+G4 F4+A4+C5 C4+E4+G4',
       home: 'C',

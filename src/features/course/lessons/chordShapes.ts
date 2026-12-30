@@ -22,7 +22,7 @@ export const chordShapes: Lesson = {
       title: { en: '[Major](major) to [minor](minor) is one finger', vi: 'Từ [trưởng](major) sang [thứ](minor) chỉ cần dời một ngón' },
       text: {
         en: 'A major to A minor: only C♯ moves, down one fret to C. That note is the [third](third).',
-        vi: 'Từ A trưởng sang A thứ: chỉ nốt C♯ di chuyển, xuống một phím thành C. Nốt đó là nốt [quãng 3](third).',
+        vi: 'Từ A trưởng sang A thứ: chỉ nốt C♯ di chuyển, xuống một phím thành C. Nốt đó là [bậc 3](third).',
       },
       music: 'A3+E4+A4+C#5+E5 A3+E4+A4+C5+E5',
       home: 'A',
@@ -31,7 +31,7 @@ export const chordShapes: Lesson = {
     {
       id: 'find-the-third-in-e-major',
       kind: 'quiz',
-      title: { en: 'Open E [major](major) is E B E G♯ B E. Which is the [third](third)?', vi: 'E [trưởng](major) thế mở là E B E G♯ B E. Đâu là nốt [quãng 3](third)?' },
+      title: { en: 'Open E [major](major) is E B E G♯ B E. Which is the [third](third)?', vi: 'E [trưởng](major) thế mở là E B E G♯ B E. Đâu là [bậc 3](third)?' },
       answer: 'G♯',
       others: ['B', 'E'],
       explain: { en: 'E, skip F♯, G♯. Lower it one fret and you have E [minor](minor).', vi: 'E, bỏ F♯, đến G♯. Hạ nó một phím là có E [thứ](minor).' },

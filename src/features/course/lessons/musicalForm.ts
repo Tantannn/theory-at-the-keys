@@ -80,9 +80,9 @@ export const musicalForm: Lesson = {
       id: 'pop-song-form',
       kind: 'quiz',
       title: { en: 'Verse, chorus, verse, chorus, ?, chorus. What usually fills the gap in a pop song?', vi: 'Verse, chorus, verse, chorus, ?, chorus. Chỗ trống trong bài pop thường là gì?' },
-      answer: { en: 'A bridge', vi: 'Bridge (đoạn chuyển)' },
+      answer: { en: 'A bridge', vi: 'Bridge (đoạn chuyển tiếp)' },
       others: [
-        { en: 'An intro', vi: 'Intro (dạo đầu)' },
+        { en: 'An intro', vi: 'Intro (phần mở đầu)' },
         { en: 'A third verse', vi: 'Verse thứ ba' },
       ],
       explain: { en: 'The bridge brings new [chords](chord) once, so the last chorus feels fresh. Older songs often use A A B A.', vi: 'Bridge đưa [hợp âm](chord) mới vào một lần, để điệp khúc cuối nghe tươi mới. Các bài cũ hơn thường dùng A A B A.' },

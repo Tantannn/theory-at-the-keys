@@ -23,7 +23,7 @@ export const rhythm: Lesson = {
       title: { en: 'The shape of a note is its length', vi: 'Hình dạng nốt cho biết độ dài' },
       text: {
         en: 'Height on the staff says which note. Shape says how long. A hollow head lasts longer, and no stem lasts longest.',
-        vi: 'Vị trí cao thấp cho biết đó là nốt nào. Hình dạng cho biết nốt dài bao lâu. Đầu nốt rỗng thì dài hơn, không có đuôi thì dài nhất.',
+        vi: 'Vị trí cao thấp cho biết đó là nốt nào. Hình dạng cho biết nốt dài bao lâu. Đầu nốt rỗng thì dài hơn, không có thân nốt thì dài nhất.',
       },
       picture: { kind: 'noteValues', lengths: [2, 4, 8] },
       rhythm: '8 | 4 4 | 2 2 2 2 | 8',
@@ -56,7 +56,7 @@ export const rhythm: Lesson = {
       title: { en: '[Eighth notes](eighthNote) split the [beat](beat) in two', vi: '[Móc đơn](eighthNote) chia [phách](beat) làm đôi' },
       text: {
         en: 'Count "1 and 2 and 3 and 4 and". Alone, an eighth has a flag. Two in one beat are joined by a beam.',
-        vi: 'Đếm "1 và 2 và 3 và 4 và". Đứng một mình, móc đơn có một cái móc. Hai nốt trong cùng một phách được nối bằng một gạch ngang.',
+        vi: 'Đếm "1 và 2 và 3 và 4 và". Đứng một mình, móc đơn có một cái móc. Hai nốt trong cùng một phách được nối bằng một gạch ngang, gọi là gạch nhóm.',
       },
       picture: { kind: 'noteValues', lengths: [1, 2] },
       rhythm: '2 2 1 1 1 1 | 1 1 1 1 4',
@@ -66,7 +66,7 @@ export const rhythm: Lesson = {
       id: 'tap-eighths',
       kind: 'tap',
       title: { en: 'Tap with [eighth notes](eighthNote)', vi: 'Gõ với [móc đơn](eighthNote)' },
-      text: { en: 'Two even taps in every beamed [beat](beat).', vi: 'Mỗi [phách](beat) có gạch nối thì gõ hai lần đều nhau.' },
+      text: { en: 'Two even taps in every beamed [beat](beat).', vi: 'Mỗi [phách](beat) có gạch nhóm thì gõ hai lần đều nhau.' },
       rhythm: '2 1 1 2 2 | 1 1 1 1 4',
       beatsPerBar: 4,
       bpm: 72,

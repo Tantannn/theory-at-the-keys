@@ -12,10 +12,10 @@ export const CHORD_TERMS = {
     home: 'C',
   },
   triad: {
-    name: { en: 'Triad', vi: 'Hợp âm ba nốt' },
+    name: { en: 'Triad', vi: 'Hợp âm ba' },
     help: {
       en: 'A chord of three notes: root, third and fifth. C E G.',
-      vi: 'Hợp âm có ba nốt: nốt gốc, nốt thứ ba và nốt thứ năm. C E G.',
+      vi: 'Hợp âm có ba nốt: nốt gốc, bậc 3 và bậc 5. C E G.',
     },
     keys: 'C4 E4 G4',
     home: 'C',
@@ -56,7 +56,7 @@ export const CHORD_TERMS = {
     name: { en: 'Chord numbers', vi: 'Số bậc hợp âm' },
     help: {
       en: 'Count the notes of the key: IV is the chord on note 4, V on note 5. Capitals are major, small letters are minor. In C: I = C, IV = F, V = G, vi = Am.',
-      vi: 'Đếm các nốt của giọng: IV là hợp âm trên nốt 4, V trên nốt 5. Chữ hoa là trưởng, chữ thường là thứ. Ở C: I = C, IV = F, V = G, vi = Am.',
+      vi: 'Đếm các nốt của giọng: IV là hợp âm trên bậc 4, V trên bậc 5. Chữ hoa là trưởng, chữ thường là thứ. Ở C: I = C, IV = F, V = G, vi = Am.',
     },
   },
   diminished: {
@@ -90,22 +90,22 @@ export const CHORD_TERMS = {
     name: { en: 'Seventh chord', vi: 'Hợp âm bảy' },
     help: {
       en: 'A three-note chord with one more third on top. G B D F is G7.',
-      vi: 'Hợp âm ba nốt chồng thêm một quãng 3. G B D F là G7.',
+      vi: 'Hợp âm ba chồng thêm một quãng 3. G B D F là G7.',
     },
     keys: 'G3 B3 D4 F4',
     home: 'G',
   },
   sus: {
-    name: { en: 'Sus chord', vi: 'Hợp âm sus' },
+    name: { en: 'Sus chord', vi: 'Hợp âm treo (sus)' },
     help: {
       en: 'The third is swapped for the second or fourth, so it is neither major nor minor. Csus4 is C F G.',
-      vi: 'Nốt thứ ba được thay bằng nốt thứ hai hoặc thứ tư, nên không trưởng cũng không thứ. Csus4 là C F G.',
+      vi: 'Bậc 3 được thay bằng bậc 2 hoặc bậc 4, nên không trưởng cũng không thứ. Csus4 là C F G.',
     },
     keys: 'C4 F4 G4',
     home: 'C',
   },
   cadence: {
-    name: { en: 'Cadence', vi: 'Kiểu kết' },
+    name: { en: 'Cadence', vi: 'Kết câu hòa âm' },
     help: {
       en: 'The chords that end a phrase, like punctuation. V to I is a full stop.',
       vi: 'Các hợp âm kết thúc một câu nhạc, như dấu câu. V về I là dấu chấm hết.',
@@ -181,7 +181,7 @@ export const CHORD_TERMS = {
     name: { en: 'Leading note', vi: 'Nốt dẫn' },
     help: {
       en: 'The seventh note of the scale, a half step below home. It wants to rise to it. B in C major.',
-      vi: 'Nốt thứ bảy của gam, thấp hơn nốt chủ nửa cung và muốn đi lên đó. B trong C trưởng.',
+      vi: 'Bậc 7 của gam, thấp hơn nốt chủ nửa cung và muốn đi lên đó. B trong C trưởng.',
     },
     keys: 'B4 C5',
     home: 'C',

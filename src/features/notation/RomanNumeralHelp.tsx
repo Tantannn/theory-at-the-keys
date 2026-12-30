@@ -7,12 +7,12 @@ const FACTS: readonly { readonly sign: string; readonly meaning: Text }[] = [
     sign: 'I IV V',
     meaning: {
       en: 'Capitals: major chords. The number is the scale note the chord starts on, so V starts on the 5th.',
-      vi: 'Chữ hoa: hợp âm trưởng. Con số là nốt của gam mà hợp âm bắt đầu, nên V bắt đầu từ nốt thứ 5.',
+      vi: 'Chữ hoa: hợp âm trưởng. Con số là bậc của gam mà hợp âm bắt đầu, nên V bắt đầu từ bậc 5.',
     },
   },
   {
     sign: 'ii iii vi',
-    meaning: { en: 'Small letters: minor chords. vi starts on the 6th.', vi: 'Chữ thường: hợp âm thứ. vi bắt đầu từ nốt thứ 6.' },
+    meaning: { en: 'Small letters: minor chords. vi starts on the 6th.', vi: 'Chữ thường: hợp âm thứ. vi bắt đầu từ bậc 6.' },
   },
   {
     sign: 'vii°',

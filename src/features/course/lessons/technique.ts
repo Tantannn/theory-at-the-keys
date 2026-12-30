@@ -11,7 +11,7 @@ export const technique: Lesson = {
     {
       id: 'legato-passes-the-weight',
       kind: 'score',
-      title: { en: 'Legato: pass the weight from finger to finger', vi: 'Legato: chuyển trọng lượng từ ngón này sang ngón kia' },
+      title: { en: 'Legato: pass the weight from finger to finger', vi: 'Legato (liền tiếng): chuyển trọng lượng từ ngón này sang ngón kia' },
       text: {
         en: 'Let the arm rest on one finger, then hand that weight to the next, like walking. Lift the old key only as the new one goes down. The numbers are fingers.',
         vi: 'Để cánh tay tựa lên một ngón tay, sau đó chuyển trọng lượng sang ngón kế tiếp, giống như khi bước đi. Chỉ nhấc ngón tay khỏi phím cũ khi phím mới đã được nhấn xuống. Các con số cho biết dùng ngón nào.',
@@ -24,7 +24,7 @@ export const technique: Lesson = {
       title: { en: '[Scales](scale): smooth over the thumb', vi: 'Chạy [gam](scale): qua ngón cái thật êm' },
       text: {
         en: 'Nobody should hear where the thumb passes under. Start slowly, one hand at a time, every note the same loudness.',
-        vi: 'Đừng để người nghe nhận ra chỗ luồn ngón cái. Bắt đầu chậm, tập từng tay, giữ mọi nốt to đều nhau.',
+        vi: 'Đừng để người nghe nhận ra chỗ luồn ngón cái. Bắt đầu chậm, tập từng tay, giữ lực đều ở mọi nốt.',
       },
       score: {
         right: 'C4:1^1 D4:1^2 E4:1^3 F4:1^1 G4:1^2 A4:1^3 B4:1^4 C5:1^5 | B4:1^4 A4:1^3 G4:1^2 F4:1^1 E4:1^3 D4:1^2 C4:2^1',
@@ -34,7 +34,7 @@ export const technique: Lesson = {
     {
       id: 'arpeggio',
       kind: 'score',
-      title: { en: 'Arpeggios: a [chord](chord), one note at a time', vi: 'Arpeggio (rải): [hợp âm](chord) chơi từng nốt' },
+      title: { en: 'Arpeggios: a [chord](chord), one note at a time', vi: 'Arpeggio (hợp âm rải): [hợp âm](chord) chơi từng nốt' },
       text: {
         en: 'The jumps are wider than in a [scale](scale), so let the whole arm travel sideways with the hand instead of stretching.',
         vi: 'Khoảng cách rộng hơn chạy [gam](scale), nên hãy để cả cánh tay đi ngang theo bàn tay thay vì cố vươn ngón.',
@@ -50,7 +50,7 @@ export const technique: Lesson = {
       title: { en: 'Alberti [bass](bass): low, high, middle, high', vi: '[Bass](bass) Alberti: thấp, cao, giữa, cao' },
       text: {
         en: 'A left-hand pattern Mozart used all the time. Rock the wrist gently, and keep it quieter than the tune. Try the left hand alone first.',
-        vi: 'Mẫu tay trái mà Mozart dùng rất nhiều. Lắc nhẹ cổ tay, và chơi nhỏ hơn giai điệu. Thử riêng tay trái trước.',
+        vi: 'Mẫu tay trái mà Mozart dùng rất nhiều. Lắc nhẹ cổ tay, và chơi nhẹ hơn giai điệu. Thử riêng tay trái trước.',
       },
       score: {
         right: 'G4:4 E4:4 | F4:4 D4:4 | E4:8',
