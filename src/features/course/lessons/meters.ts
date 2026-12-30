@@ -22,7 +22,7 @@ export const meters: Lesson = {
       id: 'tap-in-two-four',
       kind: 'tap',
       title: { en: 'Tap in 2/4', vi: 'Gõ nhịp 2/4' },
-      text: { en: 'Only two clicks to get ready.', vi: 'Chỉ nghe trước hai tiếng gõ nhịp.' },
+      text: { en: 'Only two clicks to get ready.', vi: 'Lần này chỉ có hai tiếng gõ đếm trước.' },
       rhythm: '1 1 2 | 2 2 | 1 1 1 1 | 4',
       beatsPerBar: 2,
       bpm: 76,

@@ -1,5 +1,5 @@
 import { nameOfPitch, prettyName } from '@/core/theory/pitch'
-import type { KeyMark, KeyMarks } from '../keyMarks'
+import type { KeyMark, KeyMarks } from '../marks/keyMarks'
 import type { Placements } from '../playing/engine'
 import { placeEach, placeTogether, type FretPosition } from './fretboard'
 

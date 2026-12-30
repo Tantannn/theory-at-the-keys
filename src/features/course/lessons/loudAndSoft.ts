@@ -10,7 +10,7 @@ export const loudAndSoft: Lesson = {
       title: { en: 'p is soft, f is loud', vi: 'p là nhỏ, f là to' },
       text: {
         en: 'From the Italian piano and forte. A sign counts until the next one. These loudness signs are called dynamics.',
-        vi: 'Viết tắt từ tiếng Ý piano và forte. Mỗi ký hiệu có hiệu lực đến ký hiệu kế tiếp. Chúng được gọi là sắc thái cường độ.',
+        vi: 'Viết tắt của piano và forte trong tiếng Ý. Mỗi ký hiệu có hiệu lực đến ký hiệu kế tiếp. Chúng được gọi là sắc thái cường độ.',
       },
       score: { right: 'p C4:2 E4:2 G4:4 | f C4:2 E4:2 G4:4', beatsPerBar: 4 },
     },
@@ -20,7 +20,7 @@ export const loudAndSoft: Lesson = {
       title: { en: 'Six steps from very soft to very loud', vi: 'Sáu mức từ rất nhỏ đến rất to' },
       text: {
         en: 'pp, p, mp, mf, f, ff. The m is mezzo, "half": mp is medium soft and mf is medium loud. Doubling a letter makes it stronger.',
-        vi: 'pp, p, mp, mf, f, ff. Chữ m là mezzo, "vừa": mp là hơi nhỏ, mf là hơi to. Lặp chữ thì mức độ mạnh hơn.',
+        vi: 'pp, p, mp, mf, f, ff. Chữ m là mezzo, "vừa": mp là hơi nhỏ, mf là hơi to. Thêm chữ là thêm mức độ: pp nhỏ hơn p, ff to hơn f.',
       },
       score: { right: 'pp G4:4 p G4:4 | mp G4:4 mf G4:4 | f G4:4 ff G4:4', beatsPerBar: 4 },
     },

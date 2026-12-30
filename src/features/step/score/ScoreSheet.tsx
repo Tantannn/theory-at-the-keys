@@ -1,6 +1,6 @@
 import { useTranslate } from '@/core/i18n/locale'
 import type { Text } from '@/core/i18n/text'
-import { writeHands } from '@/core/theory/abcText'
+import { writeHands } from '@/core/theory/sheet/abcText'
 import { useMediaQuery } from '@/core/useMediaQuery'
 import { SheetMusic, type SheetMark } from '@/features/notation'
 import type { ScoreText } from '../types'

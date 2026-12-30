@@ -115,7 +115,7 @@ export const CHORD_TERMS = {
     name: { en: 'Dominant', vi: 'Hợp âm át' },
     help: {
       en: 'The V chord. It pulls back home. In C major it is G.',
-      vi: 'Hợp âm V. Nó hút về nhà. Ở C trưởng, đó là G.',
+      vi: 'Hợp âm V. Nó hút về hợp âm chủ. Ở C trưởng, đó là G.',
     },
     keys: 'G3 B3 D4',
     home: 'G',
@@ -124,7 +124,7 @@ export const CHORD_TERMS = {
     name: { en: 'Secondary dominant', vi: 'Hợp âm át phụ' },
     help: {
       en: 'A V chord that pulls to a chord other than home. V/V means “the V of V”: in C it is D, which pulls to G.',
-      vi: 'Hợp âm V hút về một hợp âm khác nốt chủ. V/V nghĩa là "V của V": ở C đó là D, hút về G.',
+      vi: 'Hợp âm V hút về một hợp âm khác, không phải hợp âm chủ. V/V nghĩa là "V của V": ở C đó là D, hút về G.',
     },
     keys: 'D4 F#4 A4',
     home: 'D',
@@ -165,7 +165,7 @@ export const CHORD_TERMS = {
     name: { en: 'Mode', vi: 'Điệu thức' },
     help: {
       en: 'The notes of a major scale with a different note as home. The white keys from D to D are D Dorian.',
-      vi: 'Các nốt của một gam trưởng nhưng lấy nốt khác làm nhà. Các phím trắng từ D đến D là D Dorian.',
+      vi: 'Các nốt của một gam trưởng nhưng lấy nốt khác làm nốt chủ. Các phím trắng từ D đến D là D Dorian.',
     },
     keys: 'D4 E4 F4 G4 A4 B4 C5 D5',
     home: 'D',

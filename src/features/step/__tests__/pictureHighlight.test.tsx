@@ -15,7 +15,11 @@ const show = (music: string, picture: StepPicture) => {
   const step: LearnStep = { id: 'test', kind: 'learn', title: 'Test', music, picture, tempoMs: CHORD_MS }
   return render(<StepView step={step} onSolved={() => {}} header={null} focusTitle={false} actions={null} />)
 }
-const pass = (ms: number) => act(() => vi.advanceTimersByTime(ms))
+const pass = (ms: number) => {
+  act(() => {
+    vi.advanceTimersByTime(ms)
+  })
+}
 const hearIt = () => {
   fireEvent.click(screen.getByRole('button', { name: /Hear it/ }))
   pass(1)

@@ -11,7 +11,7 @@ export const chordShapes: Lesson = {
       title: { en: 'A shape repeats the same three notes', vi: 'Một thế bấm lặp lại đúng ba nốt' },
       text: {
         en: 'Open C [major](major) rings five strings, but only C, E and G. C and E appear twice.',
-        vi: 'Hợp âm C [trưởng](major) thế mở vang năm dây, nhưng chỉ có C, E và G. C và E xuất hiện hai lần.',
+        vi: 'Hợp âm C [trưởng](major) thế mở dùng năm dây, nhưng chỉ gồm ba nốt C, E và G. C và E xuất hiện hai lần.',
       },
       music: 'C4+E4+G4+C5+E5',
       home: 'C',
@@ -19,7 +19,7 @@ export const chordShapes: Lesson = {
     {
       id: 'major-to-minor-one-finger',
       kind: 'learn',
-      title: { en: '[Major](major) to [minor](minor) is one finger', vi: 'Từ [trưởng](major) sang [thứ](minor) chỉ một ngón' },
+      title: { en: '[Major](major) to [minor](minor) is one finger', vi: 'Từ [trưởng](major) sang [thứ](minor) chỉ cần dời một ngón' },
       text: {
         en: 'A major to A minor: only C♯ moves, down one fret to C. That note is the [third](third).',
         vi: 'Từ A trưởng sang A thứ: chỉ nốt C♯ di chuyển, xuống một phím thành C. Nốt đó là nốt [quãng 3](third).',
@@ -39,7 +39,7 @@ export const chordShapes: Lesson = {
     {
       id: 'barre-moves-one-shape',
       kind: 'learn',
-      title: { en: 'A [barre chord](barreChord) is a shape that moves', vi: '[Hợp âm chặn](barreChord) là một thế bấm biết di chuyển' },
+      title: { en: 'A [barre chord](barreChord) is a shape that moves', vi: '[Hợp âm chặn](barreChord) là một thế bấm có thể di chuyển' },
       text: {
         en: 'Slide open E [major](major) up one fret and lay a finger across all strings. Every note rises a [half step](halfStep), so E becomes F.',
         vi: 'Trượt thế E [trưởng](major) mở lên một phím và đặt một ngón chặn hết các dây. Mọi nốt đều lên [nửa cung](halfStep), nên E thành F.',

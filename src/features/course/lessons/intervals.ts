@@ -22,10 +22,10 @@ export const intervals: Lesson = {
     {
       id: 'thirds-come-in-two-sizes',
       kind: 'learn',
-      title: { en: '[Thirds](third) come in two sizes', vi: '[Quãng 3](third) có hai cỡ' },
+      title: { en: '[Thirds](third) come in two sizes', vi: '[Quãng 3](third) có hai loại' },
       text: {
         en: 'A [major third](majorThird) is 4 [half steps](halfStep). A [minor third](minorThird) is 3. That single half step is the difference between a [major](major) and a [minor](minor) sound.',
-        vi: '[Quãng 3 trưởng](majorThird) gồm 4 [nửa cung](halfStep). [Quãng 3 thứ](minorThird) gồm 3 nửa cung. Chỉ nửa cung đó làm nên khác biệt giữa âm sắc [trưởng](major) và [thứ](minor).',
+        vi: '[Quãng 3 trưởng](majorThird) gồm 4 [nửa cung](halfStep). [Quãng 3 thứ](minorThird) gồm 3 nửa cung. Chỉ nửa cung đó làm nên khác biệt giữa màu sắc [trưởng](major) và [thứ](minor).',
       },
       music: 'C4+E4 C4+Eb4',
       home: 'C',

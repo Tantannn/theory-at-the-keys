@@ -10,7 +10,7 @@ export const colorChords: Lesson = {
       title: { en: 'A [diminished seventh](diminishedSeventh) fills the gap between two [chords](chord)', vi: '[Hợp âm](chord) [giảm bảy](diminishedSeventh) lấp khoảng trống giữa hai hợp âm' },
       text: {
         en: 'C and Dm are a [whole step](wholeStep) apart. C♯°7 slips in between, so the [bass](bass) climbs C, C♯, D.',
-        vi: 'C và Dm cách nhau [một cung](wholeStep). C♯°7 chen vào giữa, nên [bè trầm](bass) đi lên C, C♯, D.',
+        vi: 'C và Dm cách nhau [một cung](wholeStep). C♯°7 nằm xen giữa, giúp [bè trầm](bass) di chuyển theo từng nửa cung: C, C♯, D.',
       },
       music: 'C4+E4+G4 C#4+E4+G4+Bb4 D4+F4+A4',
       tempoMs: 1100,
@@ -49,7 +49,7 @@ export const colorChords: Lesson = {
     {
       id: 'augmented-sixth',
       kind: 'learn',
-      title: { en: '[Augmented](augmented) [sixth](sixth): two notes squeeze outward into [V](romanNumeral)', vi: '[Quãng 6](sixth) [tăng](augmented): hai nốt nở ra hai phía vào [V](romanNumeral)' },
+      title: { en: '[Augmented](augmented) [sixth](sixth): two notes squeeze outward into [V](romanNumeral)', vi: '[Quãng 6](sixth) [tăng](augmented): hai nốt mở ra hai phía để về [V](romanNumeral)' },
       text: {
         en: 'In C [minor](minor): A♭ at the bottom, F♯ at the top. A♭ falls to G and F♯ rises to G. Hear the pull from both sides.',
         vi: 'Ở C [thứ](minor): A♭ ở dưới cùng, F♯ ở trên cùng. A♭ xuống G, F♯ lên G. Hãy nghe lực hút từ cả hai phía.',

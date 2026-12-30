@@ -19,7 +19,7 @@ export const practicePieces: Lesson = {
       ],
       explain: {
         en: 'Each hand alone, then both slowly, then join it to the next two [bars](bar). The buttons in this lesson play one hand at a time, or slowly.',
-        vi: 'Từng tay một, rồi hai tay thật chậm, rồi nối sang hai [ô](bar) kế tiếp. Các nút trong bài này cho nghe riêng từng tay hoặc nghe chậm.',
+        vi: 'Từng tay một, rồi hai tay thật chậm, rồi nối sang hai [ô](bar) kế tiếp. Các nút trong bài này cho phép nghe riêng từng tay hoặc nghe chậm.',
       },
     },
     {
@@ -79,7 +79,7 @@ export const practicePieces: Lesson = {
       others: ['Chopin, Winter Wind Étude', 'Rachmaninoff, Concerto No. 3'],
       explain: {
         en: 'From easier to harder: Schumann, Melody (Op. 68 No. 1). Burgmüller, Arabesque (Op. 100 No. 2). Chopin, Prelude in E [minor](minor) (Op. 28 No. 4), for slow [pedal](pedal) work. All are old enough to find as free sheets.',
-        vi: 'Từ dễ đến khó: Schumann, Melody (Op. 68 số 1). Burgmüller, Arabesque (Op. 100 số 2). Chopin, Prelude giọng Mi [thứ](minor) (Op. 28 số 4), để tập [bàn đạp](pedal) chậm. Tất cả đều đủ cũ để tìm được bản nhạc miễn phí.',
+        vi: 'Từ dễ đến khó: Schumann, Melody (Op. 68 số 1). Burgmüller, Arabesque (Op. 100 số 2). Chopin, Prelude giọng E [thứ](minor) (Op. 28 số 4), để tập [bàn đạp](pedal) chậm. Các bài này đều đã lâu đời nên dễ tìm bản nhạc miễn phí.',
       },
     },
   ],

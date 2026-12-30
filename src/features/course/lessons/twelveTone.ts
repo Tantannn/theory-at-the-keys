@@ -9,10 +9,10 @@ export const twelveTone: Lesson = {
     {
       id: 'no-note-is-special',
       kind: 'learn',
-      title: { en: 'A tone row uses all 12 notes once', vi: 'Chuỗi 12 âm dùng cả 12 nốt, mỗi nốt một lần' },
+      title: { en: 'A tone row uses all 12 notes once', vi: 'Chuỗi 12 âm sử dụng cả 12 nốt, mỗi nốt một lần' },
       text: {
         en: 'Atonal means without a [home note](homeNote). In the 1920s Schoenberg found a way to organize it: put all 12 notes in an order, and repeat none until all have sounded.',
-        vi: 'Vô điệu tính nghĩa là không có [nốt chủ](homeNote). Thập niên 1920, Schoenberg tìm ra cách tổ chức: xếp cả 12 nốt theo một thứ tự, và không lặp nốt nào trước khi đủ 12.',
+        vi: 'Vô điệu tính nghĩa là không có [nốt chủ](homeNote). Vào thập niên 1920, Schoenberg phát triển một phương pháp tổ chức âm thanh: sắp xếp cả 12 nốt thành một chuỗi theo thứ tự nhất định, không lặp lại nốt nào trước khi sử dụng đủ cả 12 nốt.',
       },
       music: ROW.join(' '),
       tempoMs: 380,
@@ -23,7 +23,7 @@ export const twelveTone: Lesson = {
       title: { en: 'Retrograde: the row backwards', vi: 'Đi lùi: chuỗi chơi từ cuối lên' },
       text: {
         en: 'A composer builds a whole piece from one row and its mirrors: backwards, upside down, and both. Each can start on any of the 12 notes, which gives up to 48 versions.',
-        vi: 'Nhà soạn nhạc dựng cả tác phẩm từ một chuỗi và các hình gương của nó: đi lùi, lật ngược, và cả hai. Mỗi dạng bắt đầu được từ 12 nốt, tổng cộng tối đa 48 phiên bản.',
+        vi: 'Nhà soạn nhạc dựng cả tác phẩm từ một chuỗi và các bản soi gương của nó: đi lùi, lật ngược, và cả hai. Mỗi dạng có thể bắt đầu từ bất kỳ nốt nào trong 12 nốt, nên có tối đa 48 phiên bản.',
       },
       music: ROW.toReversed().join(' '),
       tempoMs: 380,

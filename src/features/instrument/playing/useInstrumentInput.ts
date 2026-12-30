@@ -1,6 +1,6 @@
 import { useEffect, useEffectEvent } from 'react'
 import { useStore } from '@/core/state/store'
-import { heldStore, listenToNotes, stopMusic, type NoteListener } from './playing/engine'
+import { heldStore, listenToNotes, stopMusic, type NoteListener } from './engine'
 
 /** React to every key the person presses, from any input. */
 export const useNoteInput = (onNote: NoteListener) => {

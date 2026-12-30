@@ -10,7 +10,7 @@ export const seventhChords: Lesson = {
       title: { en: 'Stack one more [third](third)', vi: 'Chồng thêm một [quãng 3](third)' },
       text: {
         en: 'A [triad](triad) plus one more skip gives four notes. The new note is a [seventh](seventh) above the [root](root).',
-        vi: '[Hợp âm ba](triad) cộng thêm một quãng 3 nữa là bốn nốt. Nốt mới cách [nốt gốc](root) một [quãng 7](seventh).',
+        vi: '[Hợp âm ba](triad) cộng thêm một quãng 3 nữa là thành bốn nốt. Nốt mới cách [nốt gốc](root) một [quãng 7](seventh).',
       },
       music: 'G3 B3 D4 F4 G3+B3+D4+F4',
       home: 'G',
@@ -46,10 +46,10 @@ export const seventhChords: Lesson = {
     {
       id: 'v7-pulls-home-even-harder',
       kind: 'learn',
-      title: { en: '[V7](romanNumeral) pulls [home](homeNote) even harder', vi: '[V7](romanNumeral) còn hút về [nhà](homeNote) mạnh hơn' },
+      title: { en: '[V7](romanNumeral) pulls [home](homeNote) even harder', vi: '[V7](romanNumeral) còn hút về [hợp âm chủ](homeNote) mạnh hơn' },
       text: {
         en: 'Inside G7, B slides up to C and F slides down to E. Two [half-step](halfStep) moves and you are home.',
-        vi: 'Trong G7, B trượt lên C và F trượt xuống E. Hai bước [nửa cung](halfStep) là bạn về đến nhà.',
+        vi: 'Trong G7, B trượt lên C và F trượt xuống E. Hai bước [nửa cung](halfStep) là bạn về đến hợp âm chủ.',
       },
       music: 'G3+B3+D4+F4 G3+C4+E4',
       home: 'C',

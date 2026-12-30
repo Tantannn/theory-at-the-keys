@@ -10,7 +10,7 @@ export const realSong: Lesson = {
       title: { en: 'Find the [key](musicKey) from the [chords](chord)', vi: 'Tìm [giọng](musicKey) từ các [hợp âm](chord)' },
       text: {
         en: 'A song uses G, D, Em and C. All four belong to G [major](major): [I](romanNumeral), V, vi, IV. The last chord is often [home](homeNote) too.',
-        vi: 'Một bài dùng G, D, Em và C. Cả bốn đều thuộc giọng G [trưởng](major): [I](romanNumeral), V, vi, IV. Hợp âm cuối bài cũng thường là [nhà](homeNote).',
+        vi: 'Một bài dùng G, D, Em và C. Cả bốn đều thuộc giọng G [trưởng](major): [I](romanNumeral), V, vi, IV. Hợp âm cuối bài cũng thường là [hợp âm chủ](homeNote).',
       },
       music: 'G3+B3+D4 D4+F#4+A4 E4+G4+B4 C4+E4+G4',
       home: 'G',
@@ -33,7 +33,7 @@ export const realSong: Lesson = {
     {
       id: 'numbers-let-you-change-key',
       kind: 'learn',
-      title: { en: 'Numbers let you change [key](musicKey)', vi: 'Có số bậc là đổi [giọng](musicKey) được' },
+      title: { en: 'Numbers let you change [key](musicKey)', vi: 'Có số bậc là đổi được [giọng](musicKey)' },
       text: {
         en: '[I V vi IV](romanNumeral) is C G Am F in C. In F it is F C Dm B♭. The song is the same, only higher or lower. This is transposing.',
         vi: '[I V vi IV](romanNumeral) ở giọng C là C G Am F. Ở giọng F là F C Dm B♭. Bài hát vẫn thế, chỉ cao hơn hoặc thấp hơn. Đó là dịch giọng.',

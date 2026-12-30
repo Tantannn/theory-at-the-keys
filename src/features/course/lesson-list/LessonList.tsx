@@ -3,9 +3,9 @@ import { useTranslate } from '@/core/i18n/locale'
 import { textIn } from '@/core/i18n/text'
 import { Button } from '@/ui'
 import { BackupControl } from './BackupControl'
-import { countSolved, type CourseProgress } from './courseProgress'
-import { COURSE_TEXT, solvedCountText } from './courseText'
-import type { Stage } from './types'
+import { countSolved, type CourseProgress } from '../courseProgress'
+import { COURSE_TEXT, solvedCountText } from '../courseText'
+import type { Stage } from '../types'
 
 interface LessonListProps {
   readonly stages: readonly Stage[]
@@ -92,7 +92,7 @@ export const LessonList = ({ stages, currentId, progress, onOpen }: LessonListPr
                     <Button
                       variant="bare"
                       aria-current={isCurrent}
-                      className="relative grid w-full grid-cols-[1.5rem_1fr_auto] items-center gap-2 rounded-xl border border-transparent px-2.5 py-2 text-left text-sm leading-snug font-medium transition hover:bg-raised/70 aria-[current=true]:border-felt/30 aria-[current=true]:bg-felt/12 aria-[current=true]:font-semibold"
+                      className="relative grid w-full grid-cols-[1.5rem_1fr_auto] items-center gap-2 rounded-xl border border-transparent px-2.5 py-2 text-left text-sm leading-snug font-medium transition hover:bg-raised/70 aria-[current=true]:border-felt/30 aria-[current=true]:bg-felt/12"
                       onClick={() => onOpen(lesson.id)}
                     >
                       {isCurrent && <span className="absolute inset-y-2 left-0 w-1 rounded-r-full bg-felt" />}

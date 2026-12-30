@@ -7,10 +7,10 @@ export const triads: Lesson = {
     {
       id: 'play-a-note-skip-a-letter-repeat',
       kind: 'learn',
-      title: { en: 'Play a note, skip a letter, repeat', vi: 'Chơi một nốt, bỏ một chữ cái, rồi lặp lại' },
+      title: { en: 'Play a note, skip a letter, repeat', vi: 'Chơi một nốt, bỏ qua một chữ cái, rồi lặp lại' },
       text: {
         en: 'Three notes stacked this way make a [triad](triad). Its bottom note, the [root](root), names the [chord](chord). C, skip D, E, skip F, G.',
-        vi: 'Ba nốt chồng như vậy tạo thành [hợp âm ba](triad). Nốt dưới cùng, gọi là [nốt gốc](root), đặt tên cho [hợp âm](chord). C, bỏ D, E, bỏ F, G.',
+        vi: 'Chồng ba nốt theo cách này sẽ tạo thành một [hợp âm ba](triad). Nốt dưới cùng, gọi là [nốt gốc](root), quyết định tên của [hợp âm](chord). Ví dụ: C, bỏ D, E, bỏ F, G.',
       },
       music: 'C4 E4 G4 C4+E4+G4',
       home: 'C',

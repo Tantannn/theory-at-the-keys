@@ -31,10 +31,10 @@ export const syncopation: Lesson = {
     {
       id: 'the-tresillo',
       kind: 'rhythm',
-      title: { en: '3 + 3 + 2: the rhythm behind half of pop', vi: '3 + 3 + 2: tiết tấu đứng sau nửa số bài pop' },
+      title: { en: '3 + 3 + 2: the rhythm behind half of pop', vi: '3 + 3 + 2: tiết tấu của một nửa số bài pop' },
       text: {
         en: 'Eight [eighth notes](eighthNote), grouped 3, 3 and 2 instead of 4 and 4. It is called the tresillo and came from Cuba. Reggaeton, salsa and many pop hits stand on it.',
-        vi: 'Tám [móc đơn](eighthNote), chia thành 3, 3 và 2 thay vì 4 và 4. Nó tên là tresillo, đến từ Cuba. Reggaeton, salsa và rất nhiều bài pop dựa trên nó.',
+        vi: 'Tám [móc đơn](eighthNote), chia thành 3, 3 và 2 thay vì 4 và 4. Tiết tấu này tên là tresillo, đến từ Cuba. Reggaeton, salsa và rất nhiều bài pop dựa trên nó.',
       },
       rhythm: '3 3 2 | 3 3 2',
       beatsPerBar: 4,
@@ -80,7 +80,7 @@ export const syncopation: Lesson = {
         { en: 'The music gets faster', vi: 'Nhạc nhanh dần lên' },
         { en: 'Every beat has two notes', vi: 'Mỗi phách có hai nốt' },
       ],
-      explain: { en: 'The [beat](beat) itself never moves. The notes push against it.', vi: '[Phách](beat) không hề xê dịch. Chính các nốt đẩy lệch khỏi nó.' },
+      explain: { en: 'The [beat](beat) itself never moves. The notes push against it.', vi: '[Phách](beat) không hề xê dịch. Chính các nốt mới lệch khỏi phách.' },
     },
   ],
 }

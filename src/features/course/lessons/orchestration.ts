@@ -48,7 +48,7 @@ export const orchestration: Lesson = {
     {
       id: 'transposing-instruments',
       kind: 'learn',
-      title: { en: 'Some instruments read one note and sound another', vi: 'Có nhạc cụ đọc nốt này nhưng vang nốt khác' },
+      title: { en: 'Some instruments read one note and sound another', vi: 'Có nhạc cụ đọc nốt này nhưng phát ra nốt khác' },
       text: {
         en: 'A trumpet or clarinet in B♭ reads C and you hear B♭, a [whole step](wholeStep) lower. So write its part a whole step higher. Guitar shifts too: it sounds an [octave](octave) lower than written.',
         vi: 'Trumpet hoặc clarinet giọng B♭ đọc C thì vang lên B♭, thấp hơn [một cung](wholeStep). Vì vậy phải viết bè của nó cao hơn một cung. Guitar cũng dịch như vậy: tiếng thấp hơn nốt viết một [quãng 8](octave).',

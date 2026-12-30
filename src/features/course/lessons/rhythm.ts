@@ -4,7 +4,7 @@ const THREE = { en: '3 beats', vi: '3 phách' }
 
 export const rhythm: Lesson = {
   id: 'rhythm',
-  title: { en: 'Rhythm: when to play', vi: 'Tiết tấu: chơi lúc nào' },
+  title: { en: 'Rhythm: when to play', vi: 'Tiết tấu: chơi vào lúc nào' },
   steps: [
     {
       id: 'the-beat',
@@ -12,7 +12,7 @@ export const rhythm: Lesson = {
       title: { en: 'The [beat](beat) is a steady pulse', vi: '[Phách](beat) là nhịp đập đều đặn' },
       text: {
         en: 'It is what you tap your foot to. A [quarter note](quarterNote) lasts one beat. Four beats fill one [bar](bar) here, and a line closes each bar.',
-        vi: 'Đó là thứ bạn nhịp chân theo. [Nốt đen](quarterNote) dài một phách. Ở đây bốn phách làm đầy một [ô nhịp](bar), và mỗi ô kết thúc bằng một vạch.',
+        vi: 'Đó là nhịp mà chân bạn gõ theo. [Nốt đen](quarterNote) dài một phách. Ở đây bốn phách làm đầy một [ô nhịp](bar), và mỗi ô kết thúc bằng một vạch.',
       },
       rhythm: '2 2 2 2 | 2 2 2 2',
       beatsPerBar: 4,
@@ -23,7 +23,7 @@ export const rhythm: Lesson = {
       title: { en: 'The shape of a note is its length', vi: 'Hình dạng nốt cho biết độ dài' },
       text: {
         en: 'Height on the staff says which note. Shape says how long. A hollow head lasts longer, and no stem lasts longest.',
-        vi: 'Vị trí cao thấp cho biết nốt nào. Hình dạng cho biết dài bao lâu. Đầu nốt rỗng thì dài hơn, không có đuôi thì dài nhất.',
+        vi: 'Vị trí cao thấp cho biết đó là nốt nào. Hình dạng cho biết nốt dài bao lâu. Đầu nốt rỗng thì dài hơn, không có đuôi thì dài nhất.',
       },
       picture: { kind: 'noteValues', lengths: [2, 4, 8] },
       rhythm: '8 | 4 4 | 2 2 2 2 | 8',
@@ -44,7 +44,7 @@ export const rhythm: Lesson = {
       title: { en: 'Tap this rhythm', vi: 'Gõ tiết tấu này' },
       text: {
         en: 'You get one [bar](bar) of clicks first. Tap once at the start of each note and count on through the long ones.',
-        vi: 'Bạn sẽ nghe trước một [ô nhịp](bar). Gõ một lần khi mỗi nốt bắt đầu, và vẫn đếm đều qua các nốt dài.',
+        vi: 'Bạn sẽ nghe một [ô nhịp](bar) đếm trước. Gõ một lần mỗi khi có nốt bắt đầu, và vẫn đếm đều trong các nốt dài.',
       },
       rhythm: '2 2 4 | 2 2 4',
       beatsPerBar: 4,
@@ -76,7 +76,7 @@ export const rhythm: Lesson = {
       id: 'rests-are-counted',
       kind: 'rhythm',
       title: { en: 'A [rest](rest) is silence you count', vi: '[Dấu lặng](rest) là khoảng im lặng vẫn phải đếm' },
-      text: { en: 'The [beat](beat) keeps going. You just don’t play.', vi: '[Phách](beat) vẫn tiếp tục. Bạn chỉ không chơi thôi.' },
+      text: { en: 'The [beat](beat) keeps going. You just don’t play.', vi: '[Phách](beat) vẫn tiếp tục. Bạn chỉ không chơi nốt nào.' },
       rhythm: '2 r2 2 r2 | 2 2 r2 2',
       beatsPerBar: 4,
     },
@@ -109,7 +109,7 @@ export const rhythm: Lesson = {
       title: { en: '3/4 has three [beats](beat) in a [bar](bar)', vi: 'Nhịp 3/4 có ba [phách](beat) mỗi [ô](bar)' },
       text: {
         en: 'The top number counts the beats. The bottom 4 means each beat is a [quarter note](quarterNote). Feel the strong 1: ONE two three. That is a waltz.',
-        vi: 'Số trên là số phách. Số 4 ở dưới nghĩa là mỗi phách là một [nốt đen](quarterNote). Cảm nhận phách 1 mạnh: MỘT hai ba. Đó là điệu valse.',
+        vi: 'Số trên là số phách. Số 4 ở dưới nghĩa là mỗi phách là một [nốt đen](quarterNote). Hãy cảm nhận phách 1 mạnh hơn: MỘT hai ba. Đó là điệu valse.',
       },
       rhythm: '2 2 2 | 2 2 2 | 4 2 | 6',
       beatsPerBar: 3,
@@ -119,7 +119,7 @@ export const rhythm: Lesson = {
       id: 'tap-in-three',
       kind: 'tap',
       title: { en: 'Tap in 3/4', vi: 'Gõ nhịp 3/4' },
-      text: { en: 'The count-in is three clicks this time.', vi: 'Lần này nghe trước ba tiếng gõ nhịp.' },
+      text: { en: 'The count-in is three clicks this time.', vi: 'Lần này có ba tiếng gõ đếm trước.' },
       rhythm: '4 2 | 2 2 2 | 4 2 | 6',
       beatsPerBar: 3,
       bpm: 88,

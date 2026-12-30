@@ -21,7 +21,7 @@ export const ledgerLines: Lesson = {
       title: { en: 'It works below the [staff](staff) too', vi: 'Ở phía dưới [khuông](staff) cũng vậy' },
       text: {
         en: 'D hangs under the staff, [middle C](middleC) sits on the first short line, B hangs under that line, and A sits on the second.',
-        vi: 'D treo dưới khuông, [C giữa](middleC) nằm trên dòng kẻ phụ thứ nhất, B treo dưới dòng đó, và A nằm trên dòng thứ hai.',
+        vi: 'D nằm ngay dưới khuông, [C giữa](middleC) nằm trên dòng kẻ phụ thứ nhất, B nằm ngay dưới dòng đó, và A nằm trên dòng thứ hai.',
       },
       music: 'D4 C4 B3 A3',
       picture: { kind: 'staff', clef: 'treble' },

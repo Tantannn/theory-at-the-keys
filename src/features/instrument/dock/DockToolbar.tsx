@@ -2,11 +2,11 @@ import { useTranslate } from '@/core/i18n/locale'
 import type { Text } from '@/core/i18n/text'
 import { useStore } from '@/core/state/store'
 import { Button } from '@/ui'
-import { dockSettingsStore, type DockSettings } from './dockSettings'
+import { dockSettingsStore, type DockSettings } from '../dockSettings'
 import { HideToggle } from './HideToggle'
-import { useInstrument } from './instrumentStore'
-import { setSustain } from './playing/engine'
-import { useHeldName } from './useHeldName'
+import { useInstrument } from '../instrumentStore'
+import { setSustain } from '../playing/engine'
+import { useHeldName } from '../useHeldName'
 
 const TEXT = {
   ready: { en: 'Ready', vi: 'Sẵn sàng' },

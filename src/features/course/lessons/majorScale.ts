@@ -10,7 +10,7 @@ export const majorScale: Lesson = {
       title: { en: 'A [major scale](majorScale) is a pattern of steps', vi: '[Gam trưởng](majorScale) là một công thức khoảng cách' },
       text: {
         en: 'Whole, whole, half, whole, whole, whole, half. From C, that pattern lands on the white keys only.',
-        vi: 'Một, một, nửa, một, một, một, nửa (cung). Bắt đầu từ C, công thức này chỉ rơi vào phím trắng.',
+        vi: 'Một, một, nửa, một, một, một, nửa (cung). Bắt đầu từ C, công thức này chỉ dùng phím trắng.',
       },
       music: 'C4 D4 E4 F4 G4 A4 B4 C5',
       home: 'C',
@@ -64,7 +64,7 @@ export const majorScale: Lesson = {
       home: 'G',
       explain: {
         en: 'One pattern gives you all twelve [major scales](majorScale).',
-        vi: 'Một công thức cho bạn cả mười hai [gam trưởng](majorScale).',
+        vi: 'Chỉ một công thức mà có đủ cả mười hai [gam trưởng](majorScale).',
       },
     },
     {

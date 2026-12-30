@@ -47,7 +47,7 @@ export const secondaryDominants: Lesson = {
       text: { en: '[IV](romanNumeral) is F. A [fifth](fifth) above F is C, so build C7.', vi: '[IV](romanNumeral) là F. Trên F một [quãng 5](fifth) là C, vậy hãy dựng C7.' },
       want: 'C4+E4+G4+Bb4',
       home: 'C',
-      explain: { en: 'One added B♭ turns [home](homeNote) into a push toward F.', vi: 'Chỉ thêm B♭ là [nhà](homeNote) biến thành cú đẩy sang F.' },
+      explain: { en: 'One added B♭ turns [home](homeNote) into a push toward F.', vi: 'Chỉ thêm B♭ là [hợp âm chủ](homeNote) biến thành cú đẩy sang F.' },
     },
     {
       id: 'chain-of-fifths',

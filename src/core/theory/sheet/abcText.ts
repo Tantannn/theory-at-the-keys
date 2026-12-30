@@ -1,5 +1,5 @@
-import { makeNote, type Note, type NoteName } from './pitch'
-import { beamAt, EIGHTHS_PER_BEAT, eighthsPerBeatOf, timeSignature, type Meter } from './rhythm'
+import { makeNote, type Note, type NoteName } from '../pitch'
+import { beamAt, EIGHTHS_PER_BEAT, eighthsPerBeatOf, timeSignature, type Meter } from '../rhythm'
 import type { SheetNote } from './scoreText'
 
 export interface AbcItem {

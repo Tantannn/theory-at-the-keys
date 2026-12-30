@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { startMetronome, type MetronomeOptions, type RunningMetronome } from './playing/metronome'
+import { startMetronome, type MetronomeOptions, type RunningMetronome } from './metronome'
 
 /** One metronome per component; it stops when the component goes away. */
 export const useMetronome = () => {

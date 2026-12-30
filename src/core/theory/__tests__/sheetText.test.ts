@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { writeHands } from '../abcText'
-import { parseSheet } from '../scoreText'
+import { writeHands } from '../sheet/abcText'
+import { parseSheet } from '../sheet/scoreText'
 
 const IN_C = { beatsPerBar: 4, key: 'C', barsPerLine: 4 } as const
 const abcOf = (right: string) => writeHands({ right: parseSheet(right), left: [] }, IN_C).split('\n').at(-1)

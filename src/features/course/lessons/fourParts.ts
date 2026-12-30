@@ -42,7 +42,7 @@ export const fourParts: Lesson = {
     {
       id: 'where-does-the-leading-note-go',
       kind: 'play',
-      title: { en: 'In F [major](major) the soprano sings E over [V](romanNumeral). Play E, then where it must go', vi: 'Ở F [trưởng](major), soprano hát E trên [V](romanNumeral). Chơi E, rồi nốt nó phải đi tới' },
+      title: { en: 'In F [major](major) the soprano sings E over [V](romanNumeral). Play E, then where it must go', vi: 'Ở F [trưởng](major), soprano hát E trên [V](romanNumeral). Chơi E, rồi chơi nốt mà nó phải đi tới' },
       text: { en: 'The seventh note of the [scale](scale) leads one way.', vi: 'Nốt thứ bảy của [gam](scale) chỉ dẫn về một hướng.' },
       want: 'E5 F5',
       home: 'F',

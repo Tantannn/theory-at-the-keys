@@ -25,7 +25,7 @@ export const pedal: Lesson = {
       title: { en: 'Never lifting makes mud', vi: 'Không nhả bàn đạp thì tiếng bị đục' },
       text: {
         en: 'Four different [chords](chord) under one pedal. Every old note stays and fights with the new chord. Listen, then compare with the next step.',
-        vi: 'Bốn [hợp âm](chord) khác nhau với một lần đạp. Mọi nốt cũ vẫn còn vang và chọi với hợp âm mới. Nghe thử, rồi so với bước sau.',
+        vi: 'Bốn [hợp âm](chord) khác nhau với một lần đạp. Mọi nốt cũ vẫn còn vang và chỏi với hợp âm mới. Nghe thử, rồi so với bước sau.',
       },
       score: { right: CHORDS, beatsPerBar: 4, pedal: '0-32' },
       bpm: 100,
@@ -83,7 +83,7 @@ export const pedal: Lesson = {
       others: [{ en: 'The right one', vi: 'Bàn đạp bên phải' }],
       explain: {
         en: 'Sheets write "una corda" to press it and "tre corde" to lift it. A middle pedal differs: on many uprights it mutes the piano for practice, on grands it holds only the notes already down.',
-        vi: 'Bản nhạc ghi "una corda" để đạp và "tre corde" để nhả. Bàn đạp giữa thì tùy đàn: nhiều đàn đứng dùng nó để giảm tiếng khi tập, đàn cánh dùng nó để chỉ giữ các nốt đang bấm.',
+        vi: 'Trên bản nhạc, "una corda" là đạp xuống và "tre corde" là nhả ra. Bàn đạp giữa thì tùy đàn: nhiều đàn đứng dùng nó để giảm tiếng khi tập, đàn cánh dùng nó để chỉ giữ các nốt đang bấm.',
       },
     },
   ],

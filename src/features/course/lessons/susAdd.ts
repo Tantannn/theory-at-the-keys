@@ -10,7 +10,7 @@ export const susAdd: Lesson = {
       title: { en: '[sus4](sus): the [third](third) is replaced by the [fourth](fourth)', vi: '[sus4](sus): thay [nốt thứ ba](third) bằng [nốt thứ tư](fourth)' },
       text: {
         en: 'Sus means suspended: with no third, the [chord](chord) is not [major](major) or [minor](minor). F hangs over C, then drops to E.',
-        vi: 'Sus là viết tắt của suspended, treo: không có nốt thứ ba nên [hợp âm](chord) không [trưởng](major) cũng không [thứ](minor). F lơ lửng trên C, rồi rơi xuống E.',
+        vi: 'Sus là viết tắt của suspended (treo): [hợp âm](chord) không có nốt thứ ba, nên không mang tính chất [trưởng](major) hay [thứ](minor). Nốt F lơ lửng phía trên C, rồi hạ xuống E.',
       },
       music: 'C4+F4+G4 C4+E4+G4',
       home: 'C',

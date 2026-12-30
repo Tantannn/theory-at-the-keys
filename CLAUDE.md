@@ -17,7 +17,7 @@ src/features/
   explore/             circle of fifths, chords in a key, chord namer
   step/                one lesson screen: learn, play, quiz, rhythm, tap or score (real sheet music). terms/ = word help. Used by course and practice
   notation/            pictures: sheet/ (SheetMusic, note value legend), Staff, StepRuler, CircleOfFifths, RomanNumeralHelp
-  instrument/          piano/, guitar/ (fretboard, chord shapes), midi/, playing/ (engine, player, metronome), dock toolbar, dots on keys and frets
+  instrument/          piano/, guitar/ (fretboard, chord shapes), midi/, playing/ (engine, player, metronome), dock/ (toolbar), marks/ (dots on keys and frets)
 src/core/              theory/ (pure music rules), i18n/, audio/, state/ (small stores, saving, backup), hotkeys.ts
 src/ui/                Button, Card, Choice, Dialog, Page (scrolls), Panel, Row, WordHelp
 ```
@@ -41,7 +41,7 @@ Imports go down only: course, practice, songs, explore → step → notation, in
 - Music text: `"C4 D4"` = one after another, `"C4+E4+G4"` = together.
 - Rhythm text counts eighth notes: `"2 1 1 4 | r2 2 4"` (`2` = quarter, `r` = rest, `|` = bar line).
 - Meter (`core/theory/rhythm.ts`): `beatsPerBar` counts clicks, `eighthsPerBeat` is 2 by default. 6/8 = 2 beats of 3, 7/8 = 7 beats of 1 with `beatGroups: [2, 2, 3]`. Scores are quarter-note beats only.
-- Sheet text (`core/theory/scoreText.ts`): `"C5:1.5 D5:0.5s | 8va[ G5:4- ] r:4"`, pitches as they sound, lengths in eighths, `^1` = finger, `p` `mf` `f` on their own = loudness from there on. `pedal: "0-8 8-16"` = foot down, in eighths. abcjs has no 8va or pedal line: `octaveBracket.ts` and `pedalLine.ts` draw them.
+- Sheet text (`core/theory/sheet/scoreText.ts`): `"C5:1.5 D5:0.5s | 8va[ G5:4- ] r:4"`, pitches as they sound, lengths in eighths, `^1` = finger, `p` `mf` `f` on their own = loudness from there on. `pedal: "0-8 8-16"` = foot down, in eighths. abcjs has no 8va or pedal line: `octaveBracket.ts` and `pedalLine.ts` draw them.
 - The bar moving along a sheet is one browser animation (`sheet/playhead.ts`), never React state per frame.
 - Letter keys go through `core/physicalKey.ts`: UniKey replaces presses with finished letters that have no `code`.
 - Clicks are scheduled ahead on the audio clock (`playing/metronome.ts`), never with a timer per beat.

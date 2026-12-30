@@ -1,6 +1,6 @@
 import { useTranslate } from '@/core/i18n/locale'
 import type { Text } from '@/core/i18n/text'
-import { writeAbc } from '@/core/theory/abcText'
+import { writeAbc } from '@/core/theory/sheet/abcText'
 import { eighthsPerBeatOf, type Meter, type RhythmNote } from '@/core/theory/rhythm'
 import { useMediaQuery } from '@/core/useMediaQuery'
 import { beatLengthMs } from '@/features/instrument'

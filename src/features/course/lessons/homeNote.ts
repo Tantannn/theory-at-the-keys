@@ -42,10 +42,10 @@ export const homeNote: Lesson = {
     {
       id: 'being-in-a-key-means-using-one',
       kind: 'learn',
-      title: { en: 'Being “in a [key](musicKey)” means using one [scale](scale)', vi: '“Ở [giọng](musicKey) nào” nghĩa là dùng [gam](scale) đó' },
+      title: { en: 'Being “in a [key](musicKey)” means using one [scale](scale)', vi: 'Bài nhạc “ở [giọng](musicKey) nào” thì dùng [gam](scale) của giọng đó' },
       text: {
         en: 'A song in G [major](major) mostly uses the seven notes of the G major scale, and G feels like [home](homeNote). Other notes can visit, and they stand out when they do.',
-        vi: 'Một bài giọng G [trưởng](major) chủ yếu dùng bảy nốt của gam G trưởng, và G nghe như [nhà](homeNote). Nốt khác vẫn có thể ghé qua, và khi đó chúng nghe nổi bật hẳn.',
+        vi: 'Một bài giọng G [trưởng](major) chủ yếu dùng bảy nốt của gam G trưởng, và G tạo cảm giác như [nốt chủ](homeNote). Các nốt khác vẫn có thể xuất hiện, và khi đó chúng nghe nổi bật hẳn.',
       },
       music: 'G4 A4 B4 C5 D5 E5 F#5 G5',
       home: 'G',

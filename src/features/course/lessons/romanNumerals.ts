@@ -44,7 +44,7 @@ export const romanNumerals: Lesson = {
       title: { en: 'All seven [chords](chord), numbered', vi: 'Cả bảy [hợp âm](chord), có đánh số' },
       text: {
         en: '[I ii iii IV V vi vii°](romanNumeral). Every [major](major) [key](musicKey) gives the same row, because every [major scale](majorScale) has the same spacing. The small circle means [diminished](diminished).',
-        vi: '[I ii iii IV V vi vii°](romanNumeral). [Giọng](musicKey) [trưởng](major) nào cũng cho dãy này, vì [gam trưởng](majorScale) nào cũng có khoảng cách giống nhau. Vòng tròn nhỏ nghĩa là hợp âm [giảm](diminished).',
+        vi: '[I ii iii IV V vi vii°](romanNumeral). Mỗi [giọng](musicKey) [trưởng](major) đều tạo ra dãy này, vì [gam trưởng](majorScale) nào cũng có khoảng cách giống nhau. Vòng tròn nhỏ nghĩa là hợp âm [giảm](diminished).',
       },
       music: 'C4+E4+G4 D4+F4+A4 E4+G4+B4 F4+A4+C5 G4+B4+D5 A4+C5+E5 B4+D5+F5',
       home: 'C',
@@ -69,7 +69,7 @@ export const romanNumerals: Lesson = {
       title: { en: 'Play the [IV](romanNumeral) [chord](chord) in the [key](musicKey) of C [major](major)', vi: 'Chơi [hợp âm](chord) [IV](romanNumeral) của [giọng](musicKey) C [trưởng](major)' },
       text: {
         en: 'IV is 4. Count up the C major scale to the fourth note, then take one, skip one from there.',
-        vi: 'IV là số 4. Đếm lên gam C trưởng đến nốt thứ tư, rồi từ đó lấy một nốt, bỏ một nốt.',
+        vi: 'IV là số 4. Đếm lên gam C trưởng đến nốt thứ tư, rồi từ đó lấy một nốt, bỏ qua một nốt.',
       },
       want: 'F4+A4+C5',
       home: 'C',

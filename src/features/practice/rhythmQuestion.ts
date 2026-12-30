@@ -36,7 +36,7 @@ export const tapRhythm = (): TaskStep => {
     title: { en: 'Tap this rhythm', vi: 'Gõ tiết tấu này' },
     text: {
       en: `${beatsPerBar} clicks to get ready, then tap at the start of each note.`,
-      vi: `Nghe trước ${beatsPerBar} tiếng gõ nhịp, rồi gõ khi mỗi nốt bắt đầu.`,
+      vi: `Nghe ${beatsPerBar} tiếng gõ đếm trước, rồi gõ mỗi khi có nốt bắt đầu.`,
     },
     rhythm: bars.join(' | '),
     beatsPerBar,

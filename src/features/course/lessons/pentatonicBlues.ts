@@ -11,10 +11,10 @@ export const pentatonicBlues: Lesson = {
     {
       id: 'five-notes-that-never-clash',
       kind: 'learn',
-      title: { en: '[Major](major) pentatonic: five notes that never clash', vi: 'Ngũ cung [trưởng](major): năm nốt không bao giờ chọi nhau' },
+      title: { en: '[Major](major) pentatonic: five notes that rarely clash', vi: 'Ngũ cung [trưởng](major): năm nốt hiếm khi chỏi nhau' },
       text: {
         en: 'Leave out the fourth and seventh of the [major scale](majorScale). No [half steps](halfStep) are left, so almost any order sounds good. Folk music all over the world uses it.',
-        vi: 'Bỏ nốt thứ tư và thứ bảy của [gam trưởng](majorScale). Không còn [nửa cung](halfStep) nào, nên chơi theo thứ tự nào cũng êm. Dân ca khắp thế giới dùng gam này, kể cả Việt Nam.',
+        vi: 'Bỏ bậc bốn và bậc bảy khỏi [gam trưởng](majorScale). Không còn khoảng [nửa cung](halfStep) nào, nên chơi theo thứ tự nào hầu như cũng êm tai. Dân ca khắp thế giới dùng gam này, trong đó có dân ca Việt Nam.',
       },
       music: 'C4 D4 E4 G4 A4 C5',
       home: 'C',
@@ -23,7 +23,7 @@ export const pentatonicBlues: Lesson = {
     {
       id: 'minor-pentatonic-is-its-relative',
       kind: 'learn',
-      title: { en: '[Minor](minor) pentatonic: same notes, [home](homeNote) on A', vi: 'Ngũ cung [thứ](minor): vẫn các nốt đó, [nhà](homeNote) là A' },
+      title: { en: '[Minor](minor) pentatonic: same notes, [home](homeNote) on A', vi: 'Ngũ cung [thứ](minor): vẫn các nốt đó, [nốt chủ](homeNote) là A' },
       text: {
         en: 'A C D E G. This is the first [scale](scale) most rock and blues players use for solos.',
         vi: 'A C D E G. Đây là [gam](scale) đầu tiên mà hầu hết người chơi rock và blues dùng để solo.',
@@ -36,7 +36,7 @@ export const pentatonicBlues: Lesson = {
       id: 'play-a-minor-pentatonic',
       kind: 'play',
       title: { en: 'Play A [minor](minor) pentatonic, going up', vi: 'Chơi gam ngũ cung A [thứ](minor) đi lên' },
-      text: { en: 'A minor without its second and sixth notes.', vi: 'Gam A thứ, bỏ nốt thứ hai và thứ sáu.' },
+      text: { en: 'A minor without its second and sixth notes.', vi: 'Gam A thứ, bỏ bậc hai và bậc sáu.' },
       want: 'A3 C4 D4 E4 G4 A4',
       home: 'A',
       explain: 'A C D E G A.',
@@ -67,7 +67,7 @@ export const pentatonicBlues: Lesson = {
       title: { en: 'Twelve [bars](bar), three [chords](chord)', vi: 'Mười hai [ô nhịp](bar), ba [hợp âm](chord)' },
       text: {
         en: 'One chord per bar: [I I I I](romanNumeral), IV IV I I, V IV I I. In the blues all three are [seventh chords](seventhChord), and that restless sound is [home](homeNote).',
-        vi: 'Mỗi ô một hợp âm: [I I I I](romanNumeral), IV IV I I, V IV I I. Trong blues cả ba đều là [hợp âm bảy](seventhChord), và âm thanh bồn chồn đó chính là [nhà](homeNote).',
+        vi: 'Mỗi ô một hợp âm: [I I I I](romanNumeral), IV IV I I, V IV I I. Trong blues cả ba đều là [hợp âm bảy](seventhChord), và chính âm thanh bồn chồn đó lại là [hợp âm chủ](homeNote).',
       },
       music: [C7, C7, C7, C7, F7, F7, C7, C7, G7, F7, C7, C7].join(' '),
       home: 'C',
@@ -79,7 +79,7 @@ export const pentatonicBlues: Lesson = {
       title: { en: 'Which [chord](chord) starts the last four [bars](bar) of a 12-bar blues?', vi: '[Hợp âm](chord) nào mở đầu bốn [ô nhịp](bar) cuối của blues 12 ô?' },
       answer: 'V',
       others: ['I', 'IV'],
-      explain: { en: '[V IV I I](romanNumeral): the tension comes first, then it walks [home](homeNote).', vi: '[V IV I I](romanNumeral): căng trước, rồi đi dần về [nhà](homeNote).' },
+      explain: { en: '[V IV I I](romanNumeral): the tension comes first, then it walks [home](homeNote).', vi: '[V IV I I](romanNumeral): căng trước, rồi đi dần về [hợp âm chủ](homeNote).' },
     },
   ],
 }

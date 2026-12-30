@@ -1,6 +1,6 @@
-import type { Hands } from '@/core/theory/abcText'
+import type { Hands } from '@/core/theory/sheet/abcText'
 import { EIGHTHS_PER_BEAT } from '@/core/theory/rhythm'
-import type { PedalSpan, SheetNote } from '@/core/theory/scoreText'
+import type { PedalSpan, SheetNote } from '@/core/theory/sheet/scoreText'
 import type { PedalMark } from '@/features/notation'
 
 /** abcjs draws line by line, and in each line the right hand before the left. */

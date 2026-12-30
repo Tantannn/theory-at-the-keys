@@ -7,7 +7,7 @@ export const intervalQuality: Lesson = {
     {
       id: 'major-ones-and-perfect-ones',
       kind: 'learn',
-      title: { en: 'From [home](homeNote), the [major scale](majorScale) gives major and [perfect](perfectInterval) intervals', vi: 'Tính từ [nốt chủ](homeNote), [gam trưởng](majorScale) cho quãng trưởng và [quãng đúng](perfectInterval)' },
+      title: { en: 'From [home](homeNote), the [major scale](majorScale) gives major and [perfect](perfectInterval) intervals', vi: 'Tính từ [nốt chủ](homeNote), [gam trưởng](majorScale) tạo ra quãng trưởng và [quãng đúng](perfectInterval)' },
       text: {
         en: 'From C: the second, third, sixth and seventh are [major](major). The [fourth](fourth), fifth and octave are perfect.',
         vi: 'Tính từ C: quãng 2, 3, 6 và 7 là [trưởng](major). [Quãng 4](fourth), 5 và 8 là đúng.',

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { parsePedal, parseSheet } from '@/core/theory/scoreText'
+import { parsePedal, parseSheet } from '@/core/theory/sheet/scoreText'
 import { linesOnSheet, pedalMarks } from '../sheetPlaces'
 
 const hands = { right: parseSheet('C5:4 D5:4 | E5:8'), left: parseSheet('C3:8 | G3:8') }

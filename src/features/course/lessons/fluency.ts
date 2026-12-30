@@ -25,7 +25,7 @@ export const fluency: Lesson = {
       id: 'follow-the-bass',
       kind: 'quiz',
       title: { en: 'Which [chords](chord) do you hear?', vi: 'Bạn nghe thấy các [hợp âm](chord) nào?' },
-      text: { en: 'It starts at [home](homeNote) on C. Follow the lowest note.', vi: 'Nó bắt đầu ở [nhà](homeNote), C. Nghe theo nốt thấp nhất.' },
+      text: { en: 'It starts at [home](homeNote) on C. Follow the lowest note.', vi: 'Nó bắt đầu ở [nốt chủ](homeNote), C. Nghe theo nốt thấp nhất.' },
       ear: 'C4+E4+G4 A3+C4+E4 F3+A3+C4 G3+B3+D4',
       answer: 'I vi IV V',
       others: ['I V vi IV', 'I IV V I'],
@@ -78,7 +78,7 @@ export const fluency: Lesson = {
       ],
       explain: {
         en: 'Short and daily wins. The Practice page has ear, reading and rhythm drills ready for you.',
-        vi: 'Ngắn mà đều đặn thì thắng. Trang Luyện tập đã có sẵn bài luyện tai, đọc nốt và tiết tấu cho bạn.',
+        vi: 'Tập ngắn mà đều đặn thì hiệu quả hơn. Trang Luyện tập đã có sẵn bài luyện tai, đọc nốt và tiết tấu cho bạn.',
       },
     },
   ],

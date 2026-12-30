@@ -220,7 +220,7 @@ const hearProgression = (): TaskStep => {
     id: 'hear-progression',
     kind: 'quiz',
     title: { en: 'Which chords do you hear?', vi: 'Bạn nghe thấy vòng hợp âm nào?' },
-    text: { en: 'Follow the lowest notes, and listen for the moment it gets home.', vi: 'Nghe theo các nốt thấp nhất, và để ý lúc nào thì về đến nhà.' },
+    text: { en: 'Follow the lowest notes, and listen for the moment it gets home.', vi: 'Nghe theo các nốt thấp nhất, và để ý lúc nào thì về đến hợp âm chủ.' },
     ear: voiceProgression(chords).map(formatChord).join(' '),
     answer,
     others: EAR_PROGRESSIONS.filter((romans) => romans !== answer),

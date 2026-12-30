@@ -7,7 +7,7 @@ export const jazzHarmony: Lesson = {
     {
       id: 'two-five-one-with-sevenths',
       kind: 'learn',
-      title: { en: '[ii V I](romanNumeral) is the sentence jazz speaks in', vi: '[ii V I](romanNumeral) là câu nói quen thuộc của jazz' },
+      title: { en: '[ii V I](romanNumeral) is the sentence jazz speaks in', vi: '[ii V I](romanNumeral) là câu nhạc quen thuộc của jazz' },
       text: { en: 'Dm7, G7, Cmaj7. [Thirds](third) and sevenths slide by a step from [chord](chord) to chord. Those two notes are the guide tones.', vi: 'Dm7, G7, Cmaj7. [Nốt thứ ba](third) và thứ bảy trượt từng bậc từ [hợp âm](chord) này sang hợp âm kia. Hai nốt đó gọi là nốt dẫn hướng.' },
       music: 'D4+F4+A4+C5 D4+F4+G4+B4 C4+E4+G4+B4',
       tempoMs: 1300,
@@ -15,7 +15,7 @@ export const jazzHarmony: Lesson = {
     {
       id: 'altered-dominants',
       kind: 'learn',
-      title: { en: 'Altered [V](romanNumeral): more tension before [home](homeNote)', vi: '[V](romanNumeral) biến âm: căng hơn trước khi về [nhà](homeNote)' },
+      title: { en: 'Altered [V](romanNumeral): more tension before [home](homeNote)', vi: '[V](romanNumeral) biến âm: căng hơn trước khi về [hợp âm chủ](homeNote)' },
       text: { en: 'Move the [9th](ninth) or 5th of V7 by a [half step](halfStep): G7♭9, G7♯9, then home to Cm. The stranger the V, the sweeter the I.', vi: 'Dịch [nốt 9](ninth) hoặc 5 của V7 đi [nửa cung](halfStep): G7♭9, G7♯9, rồi về Cm. V càng lạ thì I càng ngọt.' },
       music: 'G3+B3+D4+F4+Ab4 G3+B3+D4+F4+A#4 G3+C4+Eb4+G4',
       tempoMs: 1400,

@@ -2,8 +2,8 @@ import { useTranslate } from '@/core/i18n/locale'
 import type { Text } from '@/core/i18n/text'
 import { useStore } from '@/core/state/store'
 import { Button } from '@/ui'
-import { dockSettingsStore } from './dockSettings'
-import { releaseAllKeys } from './playing/engine'
+import { dockSettingsStore } from '../dockSettings'
+import { releaseAllKeys } from '../playing/engine'
 
 const TEXT = {
   hide: { en: 'Hide', vi: 'Ẩn đàn' },

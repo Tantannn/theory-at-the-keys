@@ -1,6 +1,6 @@
-import type { Hands } from '@/core/theory/abcText'
+import type { Hands } from '@/core/theory/sheet/abcText'
 import { EIGHTHS_PER_BEAT } from '@/core/theory/rhythm'
-import { parsePedal, parseSheet, type Dynamic, type PedalSpan, type SheetNote } from '@/core/theory/scoreText'
+import { parsePedal, parseSheet, type Dynamic, type PedalSpan, type SheetNote } from '@/core/theory/sheet/scoreText'
 import { beatLengthMs, type MusicEvent } from '@/features/instrument'
 import type { ScoreText } from '../types'
 

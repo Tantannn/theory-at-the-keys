@@ -30,7 +30,7 @@ export const readingTheStaff: Lesson = {
       title: { en: 'Learn landmarks, then count from them', vi: 'Nhớ vài nốt mốc, rồi đếm từ đó' },
       text: {
         en: 'The [treble clef](trebleClef) curls around the line for G. [Middle C](middleC) hangs just below the [staff](staff) on its own short line.',
-        vi: '[Khóa Sol](trebleClef) cuộn quanh dòng của nốt G. Nốt [C giữa](middleC) đàn nằm ngay dưới [khuông](staff), trên một dòng kẻ phụ ngắn.',
+        vi: '[Khóa Sol](trebleClef) cuộn quanh dòng của nốt G. Nốt [C giữa](middleC) nằm ngay dưới [khuông](staff), trên một dòng kẻ phụ ngắn.',
       },
       music: 'C4 G4 C5',
       picture: { kind: 'staff', clef: 'treble' },
@@ -50,7 +50,7 @@ export const readingTheStaff: Lesson = {
       title: { en: 'The [bass clef](bassClef) has its own landmark', vi: '[Khóa Fa](bassClef) có nốt mốc riêng' },
       text: {
         en: 'Its two dots sit around the line for F. [Middle C](middleC) hangs just above the [staff](staff). This is usually your left hand.',
-        vi: 'Hai dấu chấm của nó kẹp lấy dòng của nốt F. Nốt [C giữa](middleC) đàn nằm ngay trên [khuông](staff). Khóa này thường dành cho tay trái.',
+        vi: 'Hai dấu chấm của nó kẹp lấy dòng của nốt F. Nốt [C giữa](middleC) nằm ngay trên [khuông](staff). Khóa này thường dành cho tay trái.',
       },
       music: 'C3 F3 C4',
       picture: { kind: 'staff', clef: 'bass' },

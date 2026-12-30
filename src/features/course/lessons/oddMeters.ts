@@ -23,7 +23,7 @@ export const oddMeters: Lesson = {
       title: { en: '7/8 as 2 + 2 + 3', vi: '7/8 chia 2 + 2 + 3' },
       text: {
         en: 'Two short [beats](beat) and a long one, common in Balkan dances. The beams show the groups, and a strong click starts each one.',
-        vi: 'Hai [phách](beat) ngắn và một phách dài, hay gặp trong các điệu múa vùng Balkan. Gạch nối cho thấy các nhóm, và tiếng gõ mạnh mở đầu mỗi nhóm.',
+        vi: 'Hai [phách](beat) ngắn và một phách dài, thường gặp trong các điệu múa vùng Balkan. Các gạch nối phân chia từng nhóm, và mỗi nhóm bắt đầu bằng một tiếng gõ mạnh.',
       },
       rhythm: '1 1 1 1 1 1 1 | 2 2 3',
       beatsPerBar: 7,

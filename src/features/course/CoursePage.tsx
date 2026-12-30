@@ -7,7 +7,7 @@ import { Button } from '@/ui'
 import { locate, type CoursePlace } from './courseNavigation'
 import { courseStore, isSolved, markSolved } from './courseProgress'
 import { COURSE_TEXT } from './courseText'
-import { LessonList } from './LessonList'
+import { LessonList } from './lesson-list/LessonList'
 import { LESSONS, lessonsFor, stagesFor } from './lessons/catalog'
 import { StepProgress } from './StepProgress'
 

@@ -11,7 +11,7 @@ export const fretboard: Lesson = {
       title: { en: 'Six strings: E A D G B E', vi: 'Sáu dây: E A D G B E' },
       text: {
         en: 'From thickest to thinnest. Each open string is a note to count up from. The first and last are both E, two [octaves](octave) apart.',
-        vi: 'Từ dây to nhất đến dây nhỏ nhất. Mỗi dây buông là một nốt để đếm lên. Dây đầu và dây cuối đều là E, cách nhau hai [quãng 8](octave).',
+        vi: 'Từ dây to nhất đến dây nhỏ nhất. Mỗi dây buông là một điểm bắt đầu để đếm lên. Dây đầu và dây cuối đều là E, cách nhau hai [quãng 8](octave).',
       },
       music: 'E3 A3 D4 G4 B4 E5',
     },
@@ -38,7 +38,7 @@ export const fretboard: Lesson = {
       title: { en: 'Fret 5 matches the next open string', vi: 'Phím 5 trùng với dây buông kế tiếp' },
       text: {
         en: 'Fret 5 on low E is A, the same note as the open A string. It works for every pair except G to B, where it is fret 4. People tune guitars this way.',
-        vi: 'Phím 5 dây E trầm là A, trùng với dây A buông. Cặp dây nào cũng vậy, trừ G và B thì là phím 4. Người ta lên dây đàn theo cách này.',
+        vi: 'Phím 5 dây E trầm là A, trùng với dây A buông. Cặp dây nào cũng vậy, trừ cặp G và B thì dùng phím 4. Người ta lên dây đàn theo cách này.',
       },
       music: 'A3 D4 G4 B4 E5',
     },

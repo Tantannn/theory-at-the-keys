@@ -25,7 +25,7 @@ export const handPosition: Lesson = {
       title: { en: 'Right hand: the thumb is 1, the little finger is 5', vi: 'Tay phải: ngón cái là 1, ngón út là 5' },
       text: {
         en: 'Sheets print these small numbers beside notes. Put your right thumb on C and rest one finger on each white key. The dots show the finger, not the note. This is called C position.',
-        vi: 'Bản nhạc in các số nhỏ này cạnh nốt. Đặt ngón cái tay phải lên C, mỗi ngón nằm trên một phím trắng. Các chấm chỉ số ngón, không phải tên nốt. Đây gọi là thế tay C.',
+        vi: 'Bản nhạc in các số nhỏ này cạnh nốt. Đặt ngón cái tay phải lên C, mỗi ngón nằm trên một phím trắng. Số trên các chấm là số ngón, không phải tên nốt. Đây gọi là thế tay C.',
       },
       music: 'C4 D4 E4 F4 G4 F4 E4 D4 C4',
       fingers: '1 2 3 4 5',
@@ -91,7 +91,7 @@ export const handPosition: Lesson = {
       title: { en: 'A basic [chord](chord) uses 1, 3 and 5', vi: '[Hợp âm](chord) cơ bản dùng ngón 1, 3 và 5' },
       text: {
         en: 'The hand keeps its shape and drops as one piece, so all three notes start together. In the left hand the same chord is 5, 3, 1 from the bottom.',
-        vi: 'Bàn tay giữ nguyên hình dáng và hạ xuống cùng lúc, nên ba nốt vang lên cùng nhau. Ở tay trái, hợp âm này là 5, 3, 1 tính từ nốt thấp.',
+        vi: 'Giữ nguyên thế tay rồi hạ cả bàn tay xuống, để ba nốt vang lên cùng lúc. Ở tay trái, hợp âm này là 5, 3, 1 tính từ nốt thấp.',
       },
       music: 'C4+E4+G4',
       fingers: '1 3 5',

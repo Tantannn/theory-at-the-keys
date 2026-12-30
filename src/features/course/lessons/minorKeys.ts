@@ -7,10 +7,10 @@ export const minorKeys: Lesson = {
     {
       id: 'same-notes-new-home',
       kind: 'learn',
-      title: { en: 'Same notes, new [home](homeNote)', vi: 'Vẫn các nốt đó, [ngôi nhà](homeNote) mới' },
+      title: { en: 'Same notes, new [home](homeNote)', vi: 'Cùng các nốt đó, [nốt chủ](homeNote) mới' },
       text: {
         en: 'Play the white keys from A to A. They are the notes of C [major](major), but A now feels like home. This is A [minor](minor).',
-        vi: 'Chơi các phím trắng từ A đến A. Đó là các nốt của C [trưởng](major), nhưng giờ A nghe như nhà. Đây là A [thứ](minor).',
+        vi: 'Chơi các phím trắng từ A đến A. Đó là các nốt của C [trưởng](major), nhưng giờ A tạo cảm giác như nốt chủ. Đây là A [thứ](minor).',
       },
       music: 'A3 B3 C4 D4 E4 F4 G4 A4',
       home: 'A',
@@ -18,7 +18,7 @@ export const minorKeys: Lesson = {
       onGuitar: {
         text: {
           en: 'Play from A to A with no [sharps](sharp) or [flats](flat). They are the notes of C [major](major), but A now feels like home. This is A [minor](minor).',
-          vi: 'Chơi từ A đến A, không [dấu thăng](sharp) hay [giáng](flat). Đó là các nốt của C [trưởng](major), nhưng giờ A nghe như nhà. Đây là A [thứ](minor).',
+          vi: 'Chơi từ A đến A, không [dấu thăng](sharp) hay [giáng](flat). Đó là các nốt của C [trưởng](major), nhưng giờ A tạo cảm giác như nốt chủ. Đây là A [thứ](minor).',
         },
       },
     },
@@ -49,7 +49,7 @@ export const minorKeys: Lesson = {
       title: { en: 'From C [major](major) to C [minor](minor)', vi: 'Từ C [trưởng](major) sang C [thứ](minor)' },
       text: {
         en: 'Keep the same [home](homeNote) and lower three notes by a [half step](halfStep): the [third](third), sixth and seventh. E, A and B become E♭, A♭ and B♭.',
-        vi: 'Giữ nguyên [nốt chủ](homeNote) và hạ ba nốt xuống [nửa cung](halfStep): [nốt thứ ba](third), thứ sáu và thứ bảy. E, A, B thành E♭, A♭, B♭.',
+        vi: 'Giữ nguyên [nốt chủ](homeNote) và hạ ba nốt xuống [nửa cung](halfStep): [bậc ba](third), bậc sáu và bậc bảy. E, A, B thành E♭, A♭, B♭.',
       },
       music: 'C4 D4 Eb4 F4 G4 Ab4 Bb4 C5',
       home: 'C',
@@ -59,7 +59,7 @@ export const minorKeys: Lesson = {
       id: 'play-c-minor-going-up',
       kind: 'play',
       title: { en: 'Now play C [minor](minor)', vi: 'Giờ chơi gam C [thứ](minor)' },
-      text: { en: 'C [major](major) with a lower [third](third), sixth and seventh.', vi: 'Gam C [trưởng](major) với [nốt thứ ba](third), sáu và bảy hạ xuống.' },
+      text: { en: 'C [major](major) with a lower [third](third), sixth and seventh.', vi: 'Gam C [trưởng](major) với [bậc ba](third), bậc sáu và bậc bảy hạ xuống.' },
       want: 'C4 D4 Eb4 F4 G4 Ab4 Bb4 C5',
       home: 'C',
       explain: { en: 'Same [home](homeNote) as C major, darker sound.', vi: 'Cùng [nốt chủ](homeNote) với C trưởng, màu sắc tối hơn.' },

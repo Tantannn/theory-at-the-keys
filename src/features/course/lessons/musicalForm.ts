@@ -6,15 +6,15 @@ const RONDO = { en: 'Rondo', vi: 'Rondo' }
 
 export const musicalForm: Lesson = {
   id: 'musical-form',
-  title: { en: 'How pieces are built', vi: 'Một tác phẩm được xây thế nào' },
+  title: { en: 'How pieces are built', vi: 'Một tác phẩm được xây dựng thế nào' },
   steps: [
     {
       id: 'question-and-answer',
       kind: 'score',
-      title: { en: 'A period: question, then answer', vi: 'Câu đôi: câu hỏi, rồi câu trả lời' },
+      title: { en: 'A period: question, then answer', vi: 'Cặp câu nhạc: câu hỏi rồi câu trả lời' },
       text: {
         en: 'A phrase is a musical sentence, often four [bars](bar). The first one here stops on D, unfinished. The second starts the same but ends at [home](homeNote) on C.',
-        vi: 'Câu nhạc giống một câu nói, thường dài bốn [ô nhịp](bar). Câu đầu ở đây dừng ở D, chưa xong. Câu sau bắt đầu giống hệt nhưng kết về [nhà](homeNote) ở C.',
+        vi: 'Một câu nhạc giống như một câu nói, thường dài bốn [ô nhịp](bar). Câu đầu kết thúc ở nốt D, tạo cảm giác chưa hoàn chỉnh. Câu tiếp theo mở đầu giống hệt, nhưng kết thúc ở [nốt chủ](homeNote) C.',
       },
       score: { right: `${QUESTION} | ${ANSWER}`, beatsPerBar: 4 },
       bpm: 120,
@@ -24,15 +24,15 @@ export const musicalForm: Lesson = {
       kind: 'quiz',
       title: { en: 'Is this the question or the answer?', vi: 'Đây là câu hỏi hay câu trả lời?' },
       ear: 'G4 F4 E4 D4 C4 E4 D4',
-      answer: { en: 'The question: it stops away from home', vi: 'Câu hỏi: nó dừng khi chưa về nhà' },
-      others: [{ en: 'The answer: it ends at home', vi: 'Câu trả lời: nó kết ở nhà' }],
+      answer: { en: 'The question: it stops away from home', vi: 'Câu hỏi: nó dừng khi chưa về nốt chủ' },
+      others: [{ en: 'The answer: it ends at home', vi: 'Câu trả lời: nó kết ở nốt chủ' }],
       explain: { en: 'The last note is D. It still wants C.', vi: 'Nốt cuối là D. Nó vẫn muốn về C.' },
     },
     {
       id: 'the-sentence',
       kind: 'score',
-      title: { en: 'A sentence: say it, say it again, run on', vi: 'Câu phát triển: nói, nói lại, rồi chạy tiếp' },
-      text: { en: 'A short idea, the same idea a little higher, then twice as long to reach the end. Beethoven built many openings this way: 1 + 1 + 2.', vi: 'Một ý ngắn, vẫn ý đó cao hơn một chút, rồi một đoạn dài gấp đôi để đi tới kết. Beethoven mở đầu nhiều bài như vậy: 1 + 1 + 2.' },
+      title: { en: 'A sentence: say it, say it again, run on', vi: 'Cấu trúc câu nhạc: trình bày, lặp lại, rồi phát triển tiếp' },
+      text: { en: 'A short idea, the same idea a little higher, then twice as long to reach the end. Beethoven built many openings this way: 1 + 1 + 2.', vi: 'Một ý nhạc ngắn được trình bày, sau đó lặp lại ở cao độ cao hơn một chút, rồi tiếp nối bằng một đoạn dài gấp đôi để dẫn đến chỗ kết. Beethoven mở đầu nhiều tác phẩm theo cấu trúc này: 1 + 1 + 2.' },
       score: { right: 'C4:2 E4:2 G4:4 | D4:2 F4:2 A4:4 | B4:2 A4:2 G4:2 F4:2 | E4:2 D4:2 C4:4', beatsPerBar: 4 },
       bpm: 108,
     },
@@ -54,7 +54,7 @@ export const musicalForm: Lesson = {
     {
       id: 'name-a-b-a-c-a',
       kind: 'quiz',
-      title: { en: 'The main tune keeps coming back: A B A C A. What is this form called?', vi: 'Giai điệu chính cứ quay lại: A B A C A. Hình thức này tên gì?' },
+      title: { en: 'The main tune keeps coming back: A B A C A. What is this form called?', vi: 'Giai điệu chính cứ quay lại: A B A C A. Hình thức này tên là gì?' },
       answer: RONDO,
       others: [
         { en: 'Binary', vi: 'Hai đoạn' },
@@ -65,7 +65,7 @@ export const musicalForm: Lesson = {
     {
       id: 'sonata-form',
       kind: 'quiz',
-      title: { en: 'Sonata form shows two themes, plays with them, then brings them back. Where is the most key-changing?', vi: 'Hình thức sonata giới thiệu hai chủ đề, biến hóa chúng, rồi đưa trở lại. Phần nào chuyển giọng nhiều nhất?' },
+      title: { en: 'Sonata form shows two themes, plays with them, then brings them back. Where is the most key-changing?', vi: 'Hình thức sonata giới thiệu hai chủ đề, biến đổi chúng, rồi đưa chúng trở lại. Phần nào chuyển giọng nhiều nhất?' },
       answer: { en: 'The development, in the middle', vi: 'Phần phát triển, ở giữa' },
       others: [
         { en: 'The exposition, at the start', vi: 'Phần trình bày, ở đầu' },
@@ -73,7 +73,7 @@ export const musicalForm: Lesson = {
       ],
       explain: {
         en: 'The exposition moves from the home [key](musicKey) to a second one. The development wanders. The recapitulation plays both themes at home.',
-        vi: 'Phần trình bày đi từ [giọng](musicKey) chủ sang giọng thứ hai. Phần phát triển đi lang thang. Phần tái hiện chơi cả hai chủ đề ở giọng chủ.',
+        vi: 'Phần trình bày đi từ [giọng](musicKey) chủ sang giọng thứ hai. Phần phát triển chuyển qua nhiều giọng khác nhau. Phần tái hiện chơi cả hai chủ đề ở giọng chủ.',
       },
     },
     {

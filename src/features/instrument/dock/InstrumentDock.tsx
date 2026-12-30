@@ -1,14 +1,14 @@
 import { useEffect } from 'react'
 import { listenHeldHotkeys } from '@/core/hotkeys'
 import { useStore } from '@/core/state/store'
-import { dockSettingsStore } from './dockSettings'
+import { dockSettingsStore } from '../dockSettings'
 import { DockToolbar } from './DockToolbar'
-import { Guitar } from './guitar/Guitar'
+import { Guitar } from '../guitar/Guitar'
 import { HideToggle } from './HideToggle'
-import { useInstrument } from './instrumentStore'
-import { COMPUTER_KEYS } from './piano/keyboardLayout'
-import { Piano } from './piano/Piano'
-import { pressKey, releaseAllKeys, releaseKey } from './playing/engine'
+import { useInstrument } from '../instrumentStore'
+import { COMPUTER_KEYS } from '../piano/keyboardLayout'
+import { Piano } from '../piano/Piano'
+import { pressKey, releaseAllKeys, releaseKey } from '../playing/engine'
 
 const listenToComputerKeys = () => {
   const stopListening = listenHeldHotkeys({

@@ -7,10 +7,10 @@ export const modes: Lesson = {
     {
       id: 'same-notes-seven-homes',
       kind: 'learn',
-      title: { en: 'One set of notes, seven homes', vi: 'Một bộ nốt, bảy ngôi nhà' },
+      title: { en: 'One set of notes, seven homes', vi: 'Một bộ nốt, bảy nốt chủ' },
       text: {
         en: 'The notes of C [major](major), but starting and resting on D: this is D [Dorian](mode). Starting on each note gives Ionian (C), Dorian (D), Phrygian (E), Lydian (F), Mixolydian (G), Aeolian (A) and Locrian (B).',
-        vi: 'Các nốt của C [trưởng](major), nhưng bắt đầu và nghỉ ở D: đây là D [Dorian](mode). Bắt đầu từ mỗi nốt ta có Ionian (C), Dorian (D), Phrygian (E), Lydian (F), Mixolydian (G), Aeolian (A) và Locrian (B).',
+        vi: 'Các nốt của C [trưởng](major), nhưng bắt đầu và kết thúc ở D: đây là D [Dorian](mode). Bắt đầu từ mỗi nốt ta có Ionian (C), Dorian (D), Phrygian (E), Lydian (F), Mixolydian (G), Aeolian (A) và Locrian (B).',
       },
       music: 'D4 E4 F4 G4 A4 B4 C5 D5',
       home: 'D',
@@ -31,7 +31,7 @@ export const modes: Lesson = {
     {
       id: 'lydian-is-brighter-than-major',
       kind: 'learn',
-      title: { en: '[Lydian](mode): major with a raised [fourth](fourth)', vi: '[Lydian](mode): gam trưởng với [nốt thứ tư](fourth) nâng lên' },
+      title: { en: '[Lydian](mode): major with a raised [fourth](fourth)', vi: '[Lydian](mode): gam trưởng với [bậc bốn](fourth) nâng lên' },
       text: { en: 'To hear a mode’s color, compare it on the same [home](homeNote). F♯ in place of F makes C sound dreamy, like film music.', vi: 'Để nghe màu sắc của điệu thức, hãy so sánh trên cùng một [nốt chủ](homeNote). F♯ thay cho F làm C nghe mơ màng như nhạc phim.' },
       music: 'C4 D4 E4 F#4 G4 A4 B4 C5',
       home: 'C',
@@ -40,7 +40,7 @@ export const modes: Lesson = {
     {
       id: 'mixolydian-is-bluesy-major',
       kind: 'learn',
-      title: { en: '[Mixolydian](mode): major with a lowered [seventh](seventh)', vi: '[Mixolydian](mode): gam trưởng với [nốt thứ bảy](seventh) hạ xuống' },
+      title: { en: '[Mixolydian](mode): major with a lowered [seventh](seventh)', vi: '[Mixolydian](mode): gam trưởng với [bậc bảy](seventh) hạ xuống' },
       text: { en: 'B♭ in place of B. Relaxed and a little bluesy: rock, folk and Celtic tunes. It fits over a C7 [chord](chord).', vi: 'B♭ thay cho B. Thoải mái và hơi blues: rock, folk và nhạc Celtic. Nó hợp với [hợp âm](chord) C7.' },
       music: 'C4 D4 E4 F4 G4 A4 Bb4 C5',
       home: 'C',
@@ -49,7 +49,7 @@ export const modes: Lesson = {
     {
       id: 'dorian-is-hopeful-minor',
       kind: 'learn',
-      title: { en: '[Dorian](mode): minor with a raised sixth', vi: '[Dorian](mode): gam thứ với nốt thứ sáu nâng lên' },
+      title: { en: '[Dorian](mode): minor with a raised sixth', vi: '[Dorian](mode): gam thứ với bậc sáu nâng lên' },
       text: { en: 'A in place of A♭. Still [minor](minor), but less sad. It gives minor a [major](major) [IV](romanNumeral) [chord](chord): rock i and IV back and forth and you hear Dorian.', vi: 'A thay cho A♭. Vẫn là [thứ](minor) nhưng bớt buồn. Nó cho giọng thứ một [hợp âm](chord) [IV](romanNumeral) [trưởng](major): chơi qua lại i và IV là nghe ra Dorian.' },
       music: 'C4+Eb4+G4 F4+A4+C5 C4+Eb4+G4 F4+A4+C5',
       home: 'C',
@@ -58,8 +58,8 @@ export const modes: Lesson = {
     {
       id: 'phrygian-and-locrian-are-dark',
       kind: 'learn',
-      title: { en: '[Phrygian](mode) and Locrian: a dark [half step](halfStep) above [home](homeNote)', vi: '[Phrygian](mode) và Locrian: [nửa cung](halfStep) tối màu ngay trên [nốt chủ](homeNote)' },
-      text: { en: 'Phrygian is minor with a lowered second: flamenco and metal. Locrian lowers the [fifth](fifth) too, so home itself is unstable, and it is rare. You hear C Phrygian.', vi: 'Phrygian là gam thứ với nốt thứ hai hạ xuống: flamenco và metal. Locrian hạ cả [nốt thứ năm](fifth) nên chính nốt chủ cũng bất ổn, vì vậy ít gặp. Bạn đang nghe C Phrygian.' },
+      title: { en: '[Phrygian](mode) and Locrian: a dark [half step](halfStep) above [home](homeNote)', vi: '[Phrygian](mode) và Locrian: [nửa cung](halfStep) u tối ngay trên [nốt chủ](homeNote)' },
+      text: { en: 'Phrygian is minor with a lowered second: flamenco and metal. Locrian lowers the [fifth](fifth) too, so home itself is unstable, and it is rare. You hear C Phrygian.', vi: 'Phrygian là gam thứ với bậc hai hạ xuống: flamenco và metal. Locrian hạ cả [bậc năm](fifth) nên chính nốt chủ cũng bất ổn, vì vậy ít gặp. Bạn đang nghe C Phrygian.' },
       music: 'C4 Db4 Eb4 F4 G4 Ab4 Bb4 C5',
       home: 'C',
       picture: { kind: 'ruler' },
@@ -77,10 +77,10 @@ export const modes: Lesson = {
       id: 'play-d-mixolydian',
       kind: 'play',
       title: { en: 'Play D [Mixolydian](mode), going up', vi: 'Chơi D [Mixolydian](mode) đi lên' },
-      text: { en: 'D [major](major) is D E F♯ G A B C♯. Lower the [seventh](seventh).', vi: 'D [trưởng](major) là D E F♯ G A B C♯. Hạ [nốt thứ bảy](seventh) xuống.' },
+      text: { en: 'D [major](major) is D E F♯ G A B C♯. Lower the [seventh](seventh).', vi: 'D [trưởng](major) là D E F♯ G A B C♯. Hạ [bậc bảy](seventh) xuống.' },
       want: 'D4 E4 F#4 G4 A4 B4 C5 D5',
       home: 'D',
-      explain: { en: 'The notes of G major, at [home](homeNote) on D.', vi: 'Các nốt của G trưởng, với [nhà](homeNote) là D.' },
+      explain: { en: 'The notes of G major, at [home](homeNote) on D.', vi: 'Các nốt của G trưởng, với [nốt chủ](homeNote) là D.' },
     },
   ],
 }

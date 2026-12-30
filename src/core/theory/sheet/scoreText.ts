@@ -1,4 +1,4 @@
-import { parseMusic, type Chord } from './musicText'
+import { parseMusic, type Chord } from '../musicText'
 
 /** From very soft to very loud. */
 export const DYNAMICS = ['pp', 'p', 'mp', 'mf', 'f', 'ff'] as const

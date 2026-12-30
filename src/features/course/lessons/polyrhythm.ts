@@ -10,7 +10,7 @@ export const polyrhythm: Lesson = {
       title: { en: '3 against 2', vi: '3 đấu 2' },
       text: {
         en: 'The right hand plays three even notes while the left plays two. They meet only on the [beat](beat). The order is: together, right, left, right.',
-        vi: 'Tay phải chơi ba nốt đều trong khi tay trái chơi hai nốt. Chúng chỉ gặp nhau ở đầu [phách](beat). Thứ tự là: cùng lúc, phải, trái, phải.',
+        vi: 'Tay phải chơi ba nốt cách đều nhau, trong khi tay trái chơi hai nốt. Hai tay chỉ đánh cùng nhau ở đầu [phách](beat). Thứ tự là: cùng lúc, tay phải, tay trái, tay phải.',
       },
       score: { right: 'G4:t A4:t B4:t C5:2 G4:t A4:t B4:t C5:2', left: 'C3:1 E3:1 G3:2 C3:1 E3:1 G3:2', beatsPerBar: 4 },
       bpm: 50,
@@ -35,7 +35,7 @@ export const polyrhythm: Lesson = {
       title: { en: '4 against 3', vi: '4 đấu 3' },
       text: {
         en: 'Four even notes above, three [beats](beat) below, meeting only on beat 1. Chopin wrote études on patterns like this.',
-        vi: 'Bốn nốt đều ở trên, ba [phách](beat) ở dưới, chỉ gặp nhau ở phách 1. Chopin viết cả những bài étude dựa trên mẫu như vậy.',
+        vi: 'Bốn nốt cách đều nhau ở trên, ba [phách](beat) ở dưới, chỉ đánh cùng nhau ở phách 1. Chopin viết cả những bài étude dựa trên mẫu như vậy.',
       },
       score: {
         right: 'E5:1.5 D5:1.5 C5:1.5 B4:1.5 | E5:1.5 D5:1.5 C5:1.5 B4:1.5 | C5:6',
@@ -50,7 +50,7 @@ export const polyrhythm: Lesson = {
       title: { en: 'Tap 4 against 3 clicks', vi: 'Gõ 4 đấu với 3 tiếng gõ nhịp' },
       text: {
         en: 'Four even taps, each a little shorter than a click. Aim for the 1.',
-        vi: 'Bốn lần gõ đều, mỗi lần ngắn hơn một phách một chút. Nhắm vào phách 1.',
+        vi: 'Bốn lần gõ cách đều nhau, mỗi lần ngắn hơn một phách một chút. Nhắm vào phách 1.',
       },
       rhythm: '1.5 1.5 1.5 1.5 | 1.5 1.5 1.5 1.5 | 6',
       beatsPerBar: 3,
@@ -60,7 +60,7 @@ export const polyrhythm: Lesson = {
     {
       id: 'when-do-they-meet',
       kind: 'quiz',
-      title: { en: 'How often do the hands meet in one round of 5 against 4?', vi: 'Trong một vòng 5 đấu 4, hai tay gặp nhau mấy lần?' },
+      title: { en: 'How often do the hands meet in one round of 5 against 4?', vi: 'Trong một vòng 5 đấu 4, hai tay đánh cùng nhau mấy lần?' },
       answer: { en: 'Once, at the start', vi: 'Một lần, ở đầu' },
       others: [
         { en: 'Four times', vi: 'Bốn lần' },

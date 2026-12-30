@@ -87,7 +87,7 @@ export const NOTE_TERMS = {
     name: { en: 'Harmonic minor', vi: 'Thứ hòa thanh' },
     help: {
       en: 'Natural minor with the seventh note a half step higher, so it pulls home. A B C D E F G♯.',
-      vi: 'Gam thứ tự nhiên với nốt thứ bảy nâng nửa cung để hút về nốt chủ. A B C D E F G♯.',
+      vi: 'Gam thứ tự nhiên với bậc bảy nâng nửa cung để hút về nốt chủ. A B C D E F G♯.',
     },
     keys: 'A3 B3 C4 D4 E4 F4 G#4 A4',
     home: 'A',
@@ -96,7 +96,7 @@ export const NOTE_TERMS = {
     name: { en: 'Melodic minor', vi: 'Thứ giai điệu' },
     help: {
       en: 'Natural minor with the sixth and seventh notes a half step higher. A B C D E F♯ G♯.',
-      vi: 'Gam thứ tự nhiên với nốt thứ sáu và thứ bảy nâng nửa cung. A B C D E F♯ G♯.',
+      vi: 'Gam thứ tự nhiên với bậc sáu và bậc bảy nâng nửa cung. A B C D E F♯ G♯.',
     },
     keys: 'A3 B3 C4 D4 E4 F#4 G#4 A4',
     home: 'A',
@@ -123,7 +123,7 @@ export const NOTE_TERMS = {
     name: { en: 'Key', vi: 'Giọng' },
     help: {
       en: 'The family of notes a song uses, named after its home note. In G major, G is home. Not the same as a piano key.',
-      vi: 'Gia đình nốt mà bài hát sử dụng, gọi tên theo nốt chủ. Ở giọng G trưởng, G là nhà.',
+      vi: 'Gia đình nốt mà bài hát sử dụng, gọi tên theo nốt chủ. Ở giọng G trưởng, G là nốt chủ.',
     },
     keys: 'G3 A3 B3 C4 D4 E4 F#4 G4',
     home: 'G',
@@ -238,7 +238,7 @@ export const NOTE_TERMS = {
     name: { en: 'Major interval', vi: 'Quãng trưởng' },
     help: {
       en: 'The larger size of a second, third, sixth or seventh. A minor one is a half step smaller.',
-      vi: 'Cỡ lớn của quãng 2, 3, 6 hoặc 7. Quãng thứ nhỏ hơn nửa cung.',
+      vi: 'Loại rộng của quãng 2, 3, 6 hoặc 7. Quãng thứ nhỏ hơn nửa cung.',
     },
     keys: 'C4 D4 E4 A4 B4',
     home: 'C',
@@ -247,7 +247,7 @@ export const NOTE_TERMS = {
     name: { en: 'Perfect interval', vi: 'Quãng đúng' },
     help: {
       en: 'The normal size of a fourth, fifth or octave. These have no major or minor version.',
-      vi: 'Cỡ chuẩn của quãng 4, 5 và 8. Các quãng này không có loại trưởng hay thứ.',
+      vi: 'Loại chuẩn của quãng 4, 5 và 8. Các quãng này không có loại trưởng hay thứ.',
     },
     keys: 'C4 F4 G4 C5',
     home: 'C',

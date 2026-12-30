@@ -27,7 +27,7 @@ export const inversions: Lesson = {
       want: 'E4 G4 C5',
       isRising: true,
       home: 'C',
-      explain: { en: 'First [inversion](inversion). Still C major.', vi: '[Thể đảo](inversion) một. Vẫn là C trưởng.' },
+      explain: { en: 'First [inversion](inversion). Still C major.', vi: '[Thể đảo](inversion) 1. Vẫn là C trưởng.' },
     },
     {
       id: 'inversions-keep-your-hand-still',
@@ -86,7 +86,7 @@ export const inversions: Lesson = {
     {
       id: 'what-does-d-slash-f-sharp-mean',
       kind: 'quiz',
-      title: { en: 'What does D/F♯ tell you to play?', vi: 'D/F♯ bảo bạn chơi gì?' },
+      title: { en: 'What does D/F♯ tell you to play?', vi: 'D/F♯ nghĩa là chơi gì?' },
       answer: { en: 'D major with F♯ at the bottom', vi: 'D trưởng với F♯ ở dưới cùng' },
       others: [
         { en: 'D major, then F♯ major', vi: 'D trưởng, rồi F♯ trưởng' },

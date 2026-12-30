@@ -18,10 +18,10 @@ export const chordsInAKey: Lesson = {
     {
       id: 'take-one-skip-one',
       kind: 'learn',
-      title: { en: 'Take one, skip one', vi: 'Lấy một nốt, bỏ một nốt' },
+      title: { en: 'Take one, skip one', vi: 'Lấy một nốt, bỏ qua một nốt' },
       text: {
         en: 'To build a [chord](chord) from a [key](musicKey), start on any note of its [scale](scale) and take every other note. Start on F, skip G, take A, skip B, take C. F A C is an F [major](major) chord, made only of notes from the key of C major.',
-        vi: 'Để dựng [hợp âm](chord) từ một [giọng](musicKey), bắt đầu ở nốt bất kỳ trong [gam](scale) rồi cứ lấy một nốt, bỏ một nốt. Bắt đầu ở F, bỏ G, lấy A, bỏ B, lấy C. F A C là hợp âm F [trưởng](major), chỉ gồm các nốt của giọng C trưởng.',
+        vi: 'Để dựng [hợp âm](chord) từ một [giọng](musicKey), bắt đầu ở nốt bất kỳ trong [gam](scale) rồi cứ lấy một nốt, bỏ qua một nốt. Bắt đầu ở F, bỏ qua G, lấy A, bỏ qua B, lấy C. F A C là hợp âm F [trưởng](major), chỉ gồm các nốt của giọng C trưởng.',
       },
       music: 'F4 A4 C5 F4+A4+C5',
       home: 'C',
@@ -29,10 +29,10 @@ export const chordsInAKey: Lesson = {
     {
       id: 'build-a-chord-on-every-note-of',
       kind: 'learn',
-      title: { en: 'Build a [chord](chord) on every note of the [scale](scale)', vi: 'Dựng [hợp âm](chord) trên từng nốt của [gam](scale)' },
+      title: { en: 'Build a [chord](chord) on every note of the [scale](scale)', vi: 'Dựng [hợp âm](chord) trên từng bậc của [gam](scale)' },
       text: {
         en: 'Use only notes from C [major](major). You get seven chords, and they already sound like a family.',
-        vi: 'Chỉ dùng các nốt của gam C [trưởng](major). Bạn được bảy hợp âm, và chúng nghe đã như một gia đình.',
+        vi: 'Chỉ dùng các nốt của gam C [trưởng](major). Bạn được bảy hợp âm, và chúng nghe hợp nhau như một gia đình.',
       },
       music: 'C4+E4+G4 D4+F4+A4 E4+G4+B4 F4+A4+C5 G4+B4+D5 A4+C5+E5 B4+D5+F5',
       home: 'C',
@@ -53,7 +53,7 @@ export const chordsInAKey: Lesson = {
       id: 'play-the-chord-on-d-in-c-major',
       kind: 'play',
       title: { en: 'Play the [chord](chord) built on D in the [key](musicKey) of C [major](major)', vi: 'Chơi [hợp âm](chord) dựng trên D trong [giọng](musicKey) C [trưởng](major)' },
-      text: { en: 'Start on D, then take one, skip one.', vi: 'Bắt đầu ở D, rồi cứ lấy một nốt, bỏ một nốt.' },
+      text: { en: 'Start on D, then take one, skip one.', vi: 'Bắt đầu ở D, rồi cứ lấy một nốt, bỏ qua một nốt.' },
       want: 'D4+F4+A4',
       home: 'C',
       explain: {

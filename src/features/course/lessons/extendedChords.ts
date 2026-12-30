@@ -7,7 +7,7 @@ export const extendedChords: Lesson = {
     {
       id: 'keep-stacking-thirds',
       kind: 'learn',
-      title: { en: 'Keep stacking [thirds](third) past the [seventh](seventh)', vi: 'Chồng tiếp [quãng 3](third) qua [nốt thứ bảy](seventh)' },
+      title: { en: 'Keep stacking [thirds](third) past the [seventh](seventh)', vi: 'Chồng tiếp [quãng 3](third) lên trên [nốt thứ bảy](seventh)' },
       text: {
         en: 'After 1 3 5 7 come 9, 11 and 13. They are the second, fourth and sixth notes one [octave](octave) up. After 13 you are back at the [root](root).',
         vi: 'Sau 1 3 5 7 là 9, 11 và 13. Đó là nốt thứ hai, thứ tư và thứ sáu cao hơn một [quãng 8](octave). Sau 13 là quay lại [nốt gốc](root).',
@@ -39,7 +39,7 @@ export const extendedChords: Lesson = {
       title: { en: 'Cm11 and C13', vi: 'Cm11 và C13' },
       text: {
         en: 'The 11th suits [minor](minor) [chords](chord): over a [major third](majorThird) it clashes, so players raise it to ♯11. The 13th sweetens a [V](romanNumeral) chord.',
-        vi: 'Nốt 11 hợp với [hợp âm](chord) [thứ](minor): trên [quãng 3 trưởng](majorThird) nó bị chọi, nên người ta nâng thành ♯11. Nốt 13 làm hợp âm [V](romanNumeral) ngọt hơn.',
+        vi: 'Nốt 11 hợp với [hợp âm](chord) [thứ](minor): trên [quãng 3 trưởng](majorThird) nó nghe chỏi, nên người ta nâng thành ♯11. Nốt 13 làm hợp âm [V](romanNumeral) ngọt hơn.',
       },
       music: 'C4+Eb4+G4+Bb4+D5+F5 C4+E4+G4+Bb4+D5+A5',
       home: 'C',

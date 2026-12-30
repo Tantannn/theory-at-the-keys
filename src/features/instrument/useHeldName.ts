@@ -1,7 +1,7 @@
 import type { Text } from '@/core/i18n/text'
 import { chordName, identifyChord } from '@/core/theory/chords'
 import { nameOfPitch, prettyName } from '@/core/theory/pitch'
-import { useHeldKeys } from './useInstrumentInput'
+import { useHeldKeys } from './playing/useInstrumentInput'
 
 const NOTES_IN_CHORD = 3
 

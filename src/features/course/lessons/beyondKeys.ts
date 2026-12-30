@@ -2,7 +2,7 @@ import type { Lesson } from '../types'
 
 export const beyondKeys: Lesson = {
   id: 'beyond-keys',
-  title: { en: 'Harmony without a home', vi: 'Hòa âm không có nhà' },
+  title: { en: 'Harmony without a home', vi: 'Hòa âm không có điểm tựa' },
   steps: [
     {
       id: 'chords-as-color',
@@ -10,7 +10,7 @@ export const beyondKeys: Lesson = {
       title: { en: '[Chords](chord) as color, not direction', vi: '[Hợp âm](chord) là màu sắc, không phải hướng đi' },
       text: {
         en: 'Around 1900 Debussy slid one chord shape up and down with no [V](romanNumeral) to I. The chords belong to no single [key](musicKey). This is called planing.',
-        vi: 'Khoảng năm 1900, Debussy trượt nguyên một thế hợp âm lên xuống mà không có [V](romanNumeral) về I. Các hợp âm không thuộc cùng một [giọng](musicKey) nào. Cách này gọi là planing (trượt song song).',
+        vi: 'Khoảng năm 1900, Debussy di chuyển cả một thế hợp âm lên xuống mà không cần tiến hành từ [V](romanNumeral) về I. Các hợp âm không cùng thuộc một [giọng](musicKey) nào. Kỹ thuật này được gọi là planing (di chuyển hợp âm song song).',
       },
       music: 'C4+E4+G4 D4+F#4+A4 E4+G#4+B4 D4+F#4+A4 Bb3+D4+F4',
       tempoMs: 900,
@@ -18,10 +18,10 @@ export const beyondKeys: Lesson = {
     {
       id: 'the-whole-tone-scale',
       kind: 'learn',
-      title: { en: 'The whole-tone [scale](scale) has no pull at all', vi: '[Gam](scale) toàn cung không có lực hút nào' },
+      title: { en: 'The whole-tone [scale](scale) has no pull at all', vi: '[Gam](scale) toàn cung không có lực hút' },
       text: {
         en: 'Six [whole steps](wholeStep) and no [half steps](halfStep), so no note feels like [home](homeNote). Films use it for dreams.',
-        vi: 'Sáu bước [một cung](wholeStep), không có [nửa cung](halfStep) nào, nên không nốt nào nghe như [nhà](homeNote). Phim hay dùng nó cho cảnh mơ.',
+        vi: 'Gam này gồm sáu bước [một cung](wholeStep), không có [nửa cung](halfStep) nào, vì vậy không có nốt nào tạo cảm giác như [nốt chủ](homeNote). Phim thường dùng gam này cho những cảnh mơ hồ, huyền ảo.',
       },
       music: 'C4 D4 E4 F#4 G#4 A#4 C5',
       picture: { kind: 'ruler' },

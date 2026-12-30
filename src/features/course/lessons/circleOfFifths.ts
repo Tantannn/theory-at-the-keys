@@ -10,7 +10,7 @@ export const circleOfFifths: Lesson = {
       title: { en: 'Go up a [fifth](fifth), gain one [sharp](sharp)', vi: 'Lên một [quãng 5](fifth), thêm một [dấu thăng](sharp)' },
       text: {
         en: 'C has none, G has one, D has two. Clockwise adds sharps. Anticlockwise adds [flats](flat). Press a key to hear its home [chord](chord).',
-        vi: 'C không có dấu nào, G có một, D có hai. Đi theo chiều kim đồng hồ thì thêm thăng. Đi ngược lại thì thêm [giáng](flat). Bấm một giọng để nghe [hợp âm](chord) chủ của nó.',
+        vi: 'C không có dấu nào, G có một, D có hai. Đi theo chiều kim đồng hồ thì thêm dấu thăng. Đi ngược lại thì thêm [dấu giáng](flat). Bấm một giọng để nghe [hợp âm](chord) chủ của nó.',
       },
       music: 'C4+E4+G4 G4+B4+D5 D4+F#4+A4',
       picture: { kind: 'circle' },
@@ -18,7 +18,7 @@ export const circleOfFifths: Lesson = {
     {
       id: 'neighbors-sound-good-together',
       kind: 'learn',
-      title: { en: 'Neighbors sound good together', vi: 'Hàng xóm nghe hợp nhau' },
+      title: { en: 'Neighbors sound good together', vi: 'Các giọng cạnh nhau nghe hợp nhau' },
       text: {
         en: 'Next door to C are F and G: its [IV](romanNumeral) and V. Next door to any key you find that [key](musicKey)’s IV and V.',
         vi: 'Hai bên C là F và G: chính là [IV](romanNumeral) và V của nó. Với [giọng](musicKey) nào cũng vậy, hai ô bên cạnh là IV và V.',

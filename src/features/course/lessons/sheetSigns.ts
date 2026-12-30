@@ -72,14 +72,14 @@ export const sheetSigns: Lesson = {
       title: { en: 'A dot below or above means short', vi: 'Dấu chấm ở trên hoặc dưới nghĩa là chơi ngắn' },
       text: {
         en: '[Staccato](staccato): let go at once, like a hot key. The [beat](beat) does not get faster. The > sign is an accent: play that note louder.',
-        vi: '[Staccato](staccato) (nảy): nhả ra ngay như chạm phím nóng. [Phách](beat) không nhanh lên. Dấu > là dấu nhấn: chơi nốt đó mạnh hơn.',
+        vi: '[Staccato](staccato) (nảy): nhả ra ngay như chạm phím nóng. [Phách](beat) vẫn giữ nguyên tốc độ. Dấu > là dấu nhấn: chơi nốt đó mạnh hơn.',
       },
       score: { right: 'C4:2s D4:2s E4:2s F4:2s | G4:4a E4:4', beatsPerBar: 4 },
     },
     {
       id: 'what-does-this-dot-do',
       kind: 'quiz',
-      title: { en: 'What do these dots tell you?', vi: 'Các dấu chấm này báo điều gì?' },
+      title: { en: 'What do these dots tell you?', vi: 'Các dấu chấm này cho biết điều gì?' },
       picture: { kind: 'sheet', score: { right: 'G4:2s A4:2s B4:2s C5:2s', beatsPerBar: 4 } },
       answer: { en: 'Play each note short', vi: 'Chơi mỗi nốt thật ngắn' },
       others: [
@@ -97,7 +97,7 @@ export const sheetSigns: Lesson = {
       title: { en: 'Curves: a [slur](slur) connects, a [tie](tie) holds', vi: 'Đường cong: [dấu luyến](slur) thì liền tiếng, [dấu nối](tie) thì giữ' },
       text: {
         en: 'A curve over different notes is a slur: play them smoothly, with no gap. A curve between two of the same note is a tie: play once and hold for both.',
-        vi: 'Đường cong qua các nốt khác nhau là dấu luyến: chơi liền, không hở tiếng. Đường cong giữa hai nốt giống nhau là dấu nối: chơi một lần rồi giữ cho cả hai.',
+        vi: 'Đường cong qua các nốt khác nhau là dấu luyến: chơi liền tiếng, không ngắt. Đường cong giữa hai nốt giống nhau là dấu nối: chơi một lần rồi giữ cho cả hai.',
       },
       score: { right: '(C5:2 D5:2 E5:2 F5:2) | G5:4- G5:4', beatsPerBar: 4 },
     },
@@ -116,7 +116,7 @@ export const sheetSigns: Lesson = {
       title: { en: '8va: play it an [octave](octave) higher', vi: '8va: chơi cao hơn một [quãng 8](octave)' },
       text: {
         en: 'It saves a stack of tiny lines above the [staff](staff). Every note under the dashed line moves up to the next key with the same name. Under a staff, 8vb means an octave lower.',
-        vi: 'Ký hiệu này đỡ phải viết nhiều dòng kẻ phụ phía trên [khuông](staff). Mọi nốt dưới đường gạch đứt được chơi ở phím cùng tên cao hơn kế tiếp. Nếu ghi 8vb ở dưới khuông thì chơi thấp hơn một quãng 8.',
+        vi: 'Nhờ ký hiệu này, người viết không cần thêm nhiều dòng kẻ phụ phía trên [khuông](staff). Mọi nốt dưới đường nét đứt được chơi ở phím cùng tên kế tiếp, cao hơn. Nếu ghi 8vb ở dưới khuông thì chơi thấp hơn một quãng 8.',
       },
       score: { right: 'C5:2 D5:2 E5:2 F5:2 | 8va[ G5:2 A5:2 B5:4 ]', beatsPerBar: 4 },
     },

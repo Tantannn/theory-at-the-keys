@@ -10,7 +10,7 @@ export const borrowedChords: Lesson = {
       title: { en: 'A [major](major) [key](musicKey) can borrow from its [minor](minor) twin', vi: '[Giọng](musicKey) [trưởng](major) có thể mượn từ giọng [thứ](minor) cùng tên' },
       text: {
         en: 'C major and C minor share a [home](homeNote), so [chords](chord) can cross over. F turns into Fm, a sad shade just before home. This is also called modal interchange.',
-        vi: 'C trưởng và C thứ có chung [nốt chủ](homeNote), nên [hợp âm](chord) có thể qua lại. F đổi thành Fm, một thoáng buồn ngay trước khi về nhà. Cách này còn gọi là trao đổi điệu thức.',
+        vi: 'C trưởng và C thứ có chung [nốt chủ](homeNote), nên [hợp âm](chord) có thể mượn qua lại. F đổi thành Fm, một thoáng buồn ngay trước khi về hợp âm chủ. Cách này còn gọi là trao đổi điệu thức.',
       },
       music: 'C4+E4+G4 F4+A4+C5 F4+Ab4+C5 C4+E4+G4',
       tempoMs: 1100,

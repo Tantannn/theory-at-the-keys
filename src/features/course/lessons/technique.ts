@@ -14,7 +14,7 @@ export const technique: Lesson = {
       title: { en: 'Legato: pass the weight from finger to finger', vi: 'Legato: chuyển trọng lượng từ ngón này sang ngón kia' },
       text: {
         en: 'Let the arm rest on one finger, then hand that weight to the next, like walking. Lift the old key only as the new one goes down. The numbers are fingers.',
-        vi: 'Để cánh tay tựa lên một ngón, rồi chuyển trọng lượng sang ngón kế, giống như bước đi. Chỉ nhả phím cũ khi phím mới xuống. Các số là số ngón.',
+        vi: 'Để cánh tay tựa lên một ngón tay, sau đó chuyển trọng lượng sang ngón kế tiếp, giống như khi bước đi. Chỉ nhấc ngón tay khỏi phím cũ khi phím mới đã được nhấn xuống. Các con số cho biết dùng ngón nào.',
       },
       score: { right: '(C4:2^1 D4:2^2 E4:2^3 F4:2^4 | G4:2^5 F4:2^4 E4:2^3 D4:2^2 | C4:8^1)', beatsPerBar: 4 },
     },
@@ -24,7 +24,7 @@ export const technique: Lesson = {
       title: { en: '[Scales](scale): smooth over the thumb', vi: 'Chạy [gam](scale): qua ngón cái thật êm' },
       text: {
         en: 'Nobody should hear where the thumb passes under. Start slowly, one hand at a time, every note the same loudness.',
-        vi: 'Người nghe không được nhận ra chỗ luồn ngón cái. Bắt đầu chậm, từng tay một, mọi nốt to bằng nhau.',
+        vi: 'Đừng để người nghe nhận ra chỗ luồn ngón cái. Bắt đầu chậm, tập từng tay, giữ mọi nốt to đều nhau.',
       },
       score: {
         right: 'C4:1^1 D4:1^2 E4:1^3 F4:1^1 G4:1^2 A4:1^3 B4:1^4 C5:1^5 | B4:1^4 A4:1^3 G4:1^2 F4:1^1 E4:1^3 D4:1^2 C4:2^1',
@@ -37,7 +37,7 @@ export const technique: Lesson = {
       title: { en: 'Arpeggios: a [chord](chord), one note at a time', vi: 'Arpeggio (rải): [hợp âm](chord) chơi từng nốt' },
       text: {
         en: 'The jumps are wider than in a [scale](scale), so let the whole arm travel sideways with the hand instead of stretching.',
-        vi: 'Khoảng cách rộng hơn chạy [gam](scale), nên hãy để cả cánh tay đi ngang theo bàn tay thay vì cố với ngón.',
+        vi: 'Khoảng cách rộng hơn chạy [gam](scale), nên hãy để cả cánh tay đi ngang theo bàn tay thay vì cố vươn ngón.',
       },
       score: {
         right: 'C4:1^1 E4:1^2 G4:1^3 C5:1^1 E5:1^2 G5:1^3 E5:1^2 C5:1^1 | G4:1^3 E4:1^2 C4:2^1 r:4',
@@ -69,7 +69,7 @@ export const technique: Lesson = {
       ],
       explain: {
         en: 'Your hands learn whatever you repeat, mistakes too. Then go up in small steps, about 4 clicks a minute.',
-        vi: 'Tay bạn học thuộc mọi thứ bạn lặp lại, kể cả lỗi sai. Sau đó tăng từng chút một, khoảng 4 nhịp mỗi phút.',
+        vi: 'Tay bạn học thuộc mọi thứ bạn lặp lại, kể cả lỗi sai. Sau đó tăng từng chút một, khoảng 4 phách mỗi phút.',
       },
     },
     {

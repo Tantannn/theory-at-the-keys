@@ -7,7 +7,7 @@ export const progressions: Lesson = {
     {
       id: 'i-is-home-iv-leaves-v-wants',
       kind: 'learn',
-      title: { en: '[I](romanNumeral) is [home](homeNote), IV leaves, V wants to return', vi: '[I](romanNumeral) là [nhà](homeNote), IV rời đi, V muốn quay về' },
+      title: { en: '[I](romanNumeral) is [home](homeNote), IV leaves, V wants to return', vi: '[I](romanNumeral) là [hợp âm chủ](homeNote), IV rời đi, V muốn quay về' },
       text: {
         en: 'The V [chord](chord) contains the note just below home. It leans toward I. That pull drives most of the music you know.',
         vi: '[Hợp âm](chord) V chứa nốt ngay dưới nốt chủ, nên nó bị hút về I. Lực hút đó dẫn dắt hầu hết âm nhạc bạn từng nghe.',
@@ -19,7 +19,7 @@ export const progressions: Lesson = {
     {
       id: 'did-these-chords-make-it-home',
       kind: 'quiz',
-      title: { en: 'Did these [chords](chord) make it [home](homeNote)?', vi: 'Các [hợp âm](chord) này đã về đến [nhà](homeNote) chưa?' },
+      title: { en: 'Did these [chords](chord) make it [home](homeNote)?', vi: 'Các [hợp âm](chord) này đã về đến [hợp âm chủ](homeNote) chưa?' },
       ear: 'C4+E4+G4 F4+A4+C5 G4+B4+D5',
       answer: { en: 'No, they stop on V', vi: 'Chưa, chúng dừng ở V' },
       others: [{ en: 'Yes, they end on I', vi: 'Rồi, chúng kết ở I' }],
